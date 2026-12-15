@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#804 feat(ui): tokens, webfonts, the kit primitives and the stylesheet split](https://github.com/dpologdvinity/daydaze/pull/804)
+
+Merged 2026-12-15 04:54 UTC. [1 screenshot](pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/README.md)
+
+<a href="pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/"><img src="pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/hud-city.jpg" alt="hud-city.jpg"></a>
+
 ## [#750 feat(graphics): add height fog, light shafts, splashes, dust, and film camera](https://github.com/dpologdvinity/daydaze/pull/750)
 
 Merged 2026-12-15 04:12 UTC. [4 screenshots](pr-750-feat-graphics-add-height-fog-light-shaft/README.md)
