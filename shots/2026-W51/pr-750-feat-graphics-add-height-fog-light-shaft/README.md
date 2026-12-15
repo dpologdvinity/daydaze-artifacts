@@ -4,6 +4,8 @@ https://github.com/dpologdvinity/daydaze/pull/750
 
 Merged 2026-12-15 04:12 UTC as `c1d7f4c`. [All weeks](../../../README.md)
 
+Issues: [#290](https://github.com/dpologdvinity/daydaze/issues/290)
+
 Previous: [#754 feat(debug): dose buttons, strain picker and clear in the debug panel](../../2026-W51/pr-754-feat-debug-dose-buttons-strain-picker-an/README.md) | Next: [#808 fix(city): draw cars' full bodies near the camera on the low tier](../../2026-W51/pr-808-fix-city-draw-cars-full-bodies-near-the/README.md)
 
 ## What this PR did
@@ -29,6 +31,8 @@ Closes [#290](https://github.com/dpologdvinity/daydaze/issues/290).
 
 *graphics-menu*
 
-![speedway-grid](speedway-grid.jpg)
+**speedway-grid**
 
-*speedway-grid*
+| Before | After |
+| --- | --- |
+| <a href="speedway-grid-before.jpg"><img src="speedway-grid-before.jpg" width="320" alt="speedway-grid"></a> | <a href="speedway-grid.jpg"><img src="speedway-grid.jpg" width="320" alt="speedway-grid"></a> |
