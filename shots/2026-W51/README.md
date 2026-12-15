@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#804 feat(ui): tokens, webfonts, the kit primitives and the stylesheet split](https://github.com/dpologdvinity/daydaze/pull/804)
+
+Merged 2026-12-15 04:54 UTC. [1 screenshots](pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/README.md)
+
+<a href="pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/"><img src="pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
+
 ## [#808 fix(city): draw cars' full bodies near the camera on the low tier](https://github.com/dpologdvinity/daydaze/pull/808)
 
 Merged 2026-12-15 04:29 UTC. [1 screenshots](pr-808-fix-city-draw-cars-full-bodies-near-the/README.md)
