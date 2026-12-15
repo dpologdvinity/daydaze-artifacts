@@ -4,13 +4,13 @@
 
 ## [#804 feat(ui): tokens, webfonts, the kit primitives and the stylesheet split](https://github.com/dpologdvinity/daydaze/pull/804)
 
-Merged 2026-12-15 04:54 UTC. [1 screenshots](pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/README.md)
+Merged 2026-12-15 04:54 UTC. [1 screenshot](pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/README.md)
 
 <a href="pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/"><img src="pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
 
 ## [#808 fix(city): draw cars' full bodies near the camera on the low tier](https://github.com/dpologdvinity/daydaze/pull/808)
 
-Merged 2026-12-15 04:29 UTC. [1 screenshots](pr-808-fix-city-draw-cars-full-bodies-near-the/README.md)
+Merged 2026-12-15 04:29 UTC. [1 screenshot](pr-808-fix-city-draw-cars-full-bodies-near-the/README.md)
 
 <a href="pr-808-fix-city-draw-cars-full-bodies-near-the/"><img src="pr-808-fix-city-draw-cars-full-bodies-near-the/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
@@ -22,6 +22,6 @@ Merged 2026-12-15 04:12 UTC. [4 screenshots](pr-750-feat-graphics-add-height-fog
 
 ## [#754 feat(debug): dose buttons, strain picker and clear in the debug panel](https://github.com/dpologdvinity/daydaze/pull/754)
 
-Merged 2026-12-15 03:10 UTC. [1 screenshots](pr-754-feat-debug-dose-buttons-strain-picker-an/README.md)
+Merged 2026-12-15 03:10 UTC. [1 screenshot](pr-754-feat-debug-dose-buttons-strain-picker-an/README.md)
 
 <a href="pr-754-feat-debug-dose-buttons-strain-picker-an/"><img src="pr-754-feat-debug-dose-buttons-strain-picker-an/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
