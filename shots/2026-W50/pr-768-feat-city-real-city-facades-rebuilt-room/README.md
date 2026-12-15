@@ -4,6 +4,8 @@ https://github.com/dpologdvinity/daydaze/pull/768
 
 Merged 2026-12-13 08:29 UTC as `b7ca984`. [All weeks](../../../README.md)
 
+Next: [#750 feat(graphics): add height fog, light shafts, splashes, dust, and film camera](../../2026-W51/pr-750-feat-graphics-add-height-fog-light-shaft/README.md)
+
 ## What this PR did
 
 The real-city branch: the city made to read like a street view, every room rebuilt from real references and the food shops and clubs entered through real storefronts. Plans and handoff: `docs/plans/2026-12-10-real-city-handoff.md`, `docs/plans/2026-12-12-rooms-realism-plan.md`, `docs/plans/2026-12-12-room-references.md`.
