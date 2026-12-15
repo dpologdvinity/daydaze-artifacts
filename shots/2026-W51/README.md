@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#814 perf(city): cull low-tier interiors outside the camera view](https://github.com/dpologdvinity/daydaze/pull/814)
+
+Merged 2026-12-15 07:11 UTC. [1 screenshot](pr-814-perf-city-cull-low-tier-interiors-outsid/README.md)
+
+<a href="pr-814-perf-city-cull-low-tier-interiors-outsid/"><img src="pr-814-perf-city-cull-low-tier-interiors-outsid/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#804 feat(ui): tokens, webfonts, the kit primitives and the stylesheet split](https://github.com/dpologdvinity/daydaze/pull/804)
 
 Merged 2026-12-15 04:54 UTC. [1 screenshot](pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-15 04:29 UTC. [1 screenshot](pr-808-fix-city-draw-cars-full-bodie
 
 Merged 2026-12-15 04:12 UTC. [4 screenshots](pr-750-feat-graphics-add-height-fog-light-shaft/README.md)
 
-<a href="pr-750-feat-graphics-add-height-fog-light-shaft/"><img src="pr-750-feat-graphics-add-height-fog-light-shaft/city-boardwalk-rain.jpg" alt="city-boardwalk-rain.jpg"></a>
+<a href="pr-750-feat-graphics-add-height-fog-light-shaft/"><img src="pr-750-feat-graphics-add-height-fog-light-shaft/city-boardwalk-rain.jpg" width="320" alt="city-boardwalk-rain.jpg"></a>
 
 ## [#754 feat(debug): dose buttons, strain picker and clear in the debug panel](https://github.com/dpologdvinity/daydaze/pull/754)
 

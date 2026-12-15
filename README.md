@@ -8,10 +8,16 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 4 |
+| [2026-W51](shots/2026-W51/) | 5 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#814 perf(city): cull low-tier interiors outside the camera view](https://github.com/dpologdvinity/daydaze/pull/814)
+
+Merged 2026-12-15 07:11 UTC
+
+<a href="shots/2026-W51/pr-814-perf-city-cull-low-tier-interiors-outsid/"><img src="shots/2026-W51/pr-814-perf-city-cull-low-tier-interiors-outsid/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#804 feat(ui): tokens, webfonts, the kit primitives and the stylesheet split](https://github.com/dpologdvinity/daydaze/pull/804)
 
