@@ -4,6 +4,8 @@ https://github.com/dpologdvinity/daydaze/pull/768
 
 Merged 2026-12-13 08:29 UTC as `b7ca984`. [All weeks](../../../README.md)
 
+Issues: [#663](https://github.com/dpologdvinity/daydaze/issues/663), [#665](https://github.com/dpologdvinity/daydaze/issues/665), [#666](https://github.com/dpologdvinity/daydaze/issues/666), [#667](https://github.com/dpologdvinity/daydaze/issues/667), [#669](https://github.com/dpologdvinity/daydaze/issues/669), [#670](https://github.com/dpologdvinity/daydaze/issues/670), [#674](https://github.com/dpologdvinity/daydaze/issues/674)
+
 Next: [#754 feat(debug): dose buttons, strain picker and clear in the debug panel](../../2026-W51/pr-754-feat-debug-dose-buttons-strain-picker-an/README.md)
 
 ## What this PR did
