@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/804
 
 Merged 2026-12-15 04:54 UTC as `9d56fbd`. [All weeks](../../../README.md)
 
-Previous: [#750 feat(graphics): add height fog, light shafts, splashes, dust, and film camera](../../2026-W51/pr-750-feat-graphics-add-height-fog-light-shaft/README.md)
+Previous: [#808 fix(city): draw cars' full bodies near the camera on the low tier](../../2026-W51/pr-808-fix-city-draw-cars-full-bodies-near-the/README.md)
 
 ## What this PR did
 
