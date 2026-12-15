@@ -4,6 +4,8 @@ https://github.com/dpologdvinity/daydaze/pull/804
 
 Merged 2026-12-15 04:54 UTC as `9d56fbd`. [All weeks](../../../README.md)
 
+Issues: [#786](https://github.com/dpologdvinity/daydaze/issues/786), [#787](https://github.com/dpologdvinity/daydaze/issues/787)
+
 Previous: [#808 fix(city): draw cars' full bodies near the camera on the low tier](../../2026-W51/pr-808-fix-city-draw-cars-full-bodies-near-the/README.md)
 
 ## What this PR did
