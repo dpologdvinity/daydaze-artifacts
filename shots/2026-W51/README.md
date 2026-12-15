@@ -7,3 +7,9 @@
 Merged 2026-12-15 04:12 UTC. [4 screenshots](pr-750-feat-graphics-add-height-fog-light-shaft/README.md)
 
 <a href="pr-750-feat-graphics-add-height-fog-light-shaft/"><img src="pr-750-feat-graphics-add-height-fog-light-shaft/city-boardwalk-rain.jpg" alt="city-boardwalk-rain.jpg"></a>
+
+## [#754 feat(debug): dose buttons, strain picker and clear in the debug panel](https://github.com/dpologdvinity/daydaze/pull/754)
+
+Merged 2026-12-15 03:10 UTC. [1 screenshot](pr-754-feat-debug-dose-buttons-strain-picker-an/README.md)
+
+<a href="pr-754-feat-debug-dose-buttons-strain-picker-an/"><img src="pr-754-feat-debug-dose-buttons-strain-picker-an/hud-city.jpg" alt="hud-city.jpg"></a>

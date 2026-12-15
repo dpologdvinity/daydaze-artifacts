@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/768
 
 Merged 2026-12-13 08:29 UTC as `b7ca984`. [All weeks](../../../README.md)
 
-Next: [#750 feat(graphics): add height fog, light shafts, splashes, dust, and film camera](../../2026-W51/pr-750-feat-graphics-add-height-fog-light-shaft/README.md)
+Next: [#754 feat(debug): dose buttons, strain picker and clear in the debug panel](../../2026-W51/pr-754-feat-debug-dose-buttons-strain-picker-an/README.md)
 
 ## What this PR did
 

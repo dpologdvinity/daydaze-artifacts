@@ -1,0 +1,1 @@
+With `?debug=1&adult=1` the debug panel gets a take button for every dose, a strain picker for the weed doses, and a clear-doses button (`clearDoses()` in `high.ts`), so effects can be tried in any room. Dev-only: the panel mounts only with `?debug=1`, and doses still go through `take()`'s tier check.

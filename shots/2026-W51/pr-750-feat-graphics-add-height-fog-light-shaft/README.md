@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/750
 
 Merged 2026-12-15 04:12 UTC as `c1d7f4c`. [All weeks](../../../README.md)
 
-Previous: [#768 feat(city): real city facades, rebuilt rooms and walk-in interiors](../../2026-W50/pr-768-feat-city-real-city-facades-rebuilt-room/README.md)
+Previous: [#754 feat(debug): dose buttons, strain picker and clear in the debug panel](../../2026-W51/pr-754-feat-debug-dose-buttons-strain-picker-an/README.md)
 
 ## What this PR did
 
