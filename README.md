@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 1 |
+| [2026-W51](shots/2026-W51/) | 2 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
@@ -18,6 +18,12 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 Merged 2026-12-15 04:29 UTC
 
 <a href="shots/2026-W51/pr-808-fix-city-draw-cars-full-bodies-near-the/"><img src="shots/2026-W51/pr-808-fix-city-draw-cars-full-bodies-near-the/city-day.jpg" width="320" alt="city-day.jpg"></a>
+
+### [#750 feat(graphics): add height fog, light shafts, splashes, dust, and film camera](https://github.com/dpologdvinity/daydaze/pull/750)
+
+Merged 2026-12-15 04:12 UTC
+
+<a href="shots/2026-W51/pr-750-feat-graphics-add-height-fog-light-shaft/"><img src="shots/2026-W51/pr-750-feat-graphics-add-height-fog-light-shaft/city-boardwalk-rain.jpg" width="320" alt="city-boardwalk-rain.jpg"></a>
 
 ### [#768 feat(city): real city facades, rebuilt rooms and walk-in interiors](https://github.com/dpologdvinity/daydaze/pull/768)
 
