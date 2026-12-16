@@ -8,10 +8,16 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 6 |
+| [2026-W51](shots/2026-W51/) | 7 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#819 feat(ui): horizontal action bar, More popover and sheet, mood on the chat bar](https://github.com/dpologdvinity/daydaze/pull/819)
+
+Merged 2026-12-16 10:34 UTC
+
+<a href="shots/2026-W51/pr-819-feat-ui-horizontal-action-bar-more-popov/"><img src="shots/2026-W51/pr-819-feat-ui-horizontal-action-bar-more-popov/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
 
 ### [#816 feat(ui): venue card, top-right cluster and the tile Menu](https://github.com/dpologdvinity/daydaze/pull/816)
 

@@ -6,7 +6,7 @@ Merged 2026-12-16 08:05 UTC as `d6025cb`. [All weeks](../../../README.md)
 
 Issues: [#786](https://github.com/dpologdvinity/daydaze/issues/786), [#788](https://github.com/dpologdvinity/daydaze/issues/788)
 
-Previous: [#814 perf(city): cull low-tier interiors outside the camera view](../../2026-W51/pr-814-perf-city-cull-low-tier-interiors-outsid/README.md)
+Previous: [#814 perf(city): cull low-tier interiors outside the camera view](../../2026-W51/pr-814-perf-city-cull-low-tier-interiors-outsid/README.md) | Next: [#819 feat(ui): horizontal action bar, More popover and sheet, mood on the chat bar](../../2026-W51/pr-819-feat-ui-horizontal-action-bar-more-popov/README.md)
 
 ## What this PR did
 

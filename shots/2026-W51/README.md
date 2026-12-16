@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#819 feat(ui): horizontal action bar, More popover and sheet, mood on the chat bar](https://github.com/dpologdvinity/daydaze/pull/819)
+
+Merged 2026-12-16 10:34 UTC. [6 screenshots](pr-819-feat-ui-horizontal-action-bar-more-popov/README.md)
+
+<a href="pr-819-feat-ui-horizontal-action-bar-more-popov/"><img src="pr-819-feat-ui-horizontal-action-bar-more-popov/hud-city.jpg" alt="hud-city.jpg"></a>
+
 ## [#816 feat(ui): venue card, top-right cluster and the tile Menu](https://github.com/dpologdvinity/daydaze/pull/816)
 
 Merged 2026-12-16 08:05 UTC. [6 screenshots](pr-816-feat-ui-venue-card-top-right-cluster-and/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-15 07:11 UTC. [1 screenshot](pr-814-perf-city-cull-low-tier-inter
 
 Merged 2026-12-15 04:54 UTC. [1 screenshot](pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/README.md)
 
-<a href="pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/"><img src="pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/hud-city.jpg" alt="hud-city.jpg"></a>
+<a href="pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/"><img src="pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
 
 ## [#808 fix(city): draw cars' full bodies near the camera on the low tier](https://github.com/dpologdvinity/daydaze/pull/808)
 
