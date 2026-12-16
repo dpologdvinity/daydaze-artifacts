@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#825 fix(camera): keep the city's wide shot on the player, not the plaza](https://github.com/dpologdvinity/daydaze/pull/825)
+
+Merged 2026-12-16 19:47 UTC. [1 screenshot](pr-825-fix-camera-keep-the-city-s-wide-shot-on/README.md)
+
+<a href="pr-825-fix-camera-keep-the-city-s-wide-shot-on/"><img src="pr-825-fix-camera-keep-the-city-s-wide-shot-on/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#819 feat(ui): horizontal action bar, More popover and sheet, mood on the chat bar](https://github.com/dpologdvinity/daydaze/pull/819)
 
 Merged 2026-12-16 10:34 UTC. [6 screenshots](pr-819-feat-ui-horizontal-action-bar-more-popov/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-16 08:05 UTC. [6 screenshots](pr-816-feat-ui-venue-card-top-right
 
 Merged 2026-12-15 07:11 UTC. [1 screenshot](pr-814-perf-city-cull-low-tier-interiors-outsid/README.md)
 
-<a href="pr-814-perf-city-cull-low-tier-interiors-outsid/"><img src="pr-814-perf-city-cull-low-tier-interiors-outsid/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-814-perf-city-cull-low-tier-interiors-outsid/"><img src="pr-814-perf-city-cull-low-tier-interiors-outsid/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#804 feat(ui): tokens, webfonts, the kit primitives and the stylesheet split](https://github.com/dpologdvinity/daydaze/pull/804)
 

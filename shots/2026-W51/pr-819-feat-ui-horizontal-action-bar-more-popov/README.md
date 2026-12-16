@@ -6,7 +6,7 @@ Merged 2026-12-16 10:34 UTC as `94ca41d`. [All weeks](../../../README.md)
 
 Issues: [#786](https://github.com/dpologdvinity/daydaze/issues/786), [#789](https://github.com/dpologdvinity/daydaze/issues/789)
 
-Previous: [#816 feat(ui): venue card, top-right cluster and the tile Menu](../../2026-W51/pr-816-feat-ui-venue-card-top-right-cluster-and/README.md)
+Previous: [#816 feat(ui): venue card, top-right cluster and the tile Menu](../../2026-W51/pr-816-feat-ui-venue-card-top-right-cluster-and/README.md) | Next: [#825 fix(camera): keep the city's wide shot on the player, not the plaza](../../2026-W51/pr-825-fix-camera-keep-the-city-s-wide-shot-on/README.md)
 
 ## What this PR did
 
