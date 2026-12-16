@@ -6,7 +6,7 @@ Merged 2026-12-15 07:11 UTC as `0517d88`. [All weeks](../../../README.md)
 
 Issues: [#807](https://github.com/dpologdvinity/daydaze/issues/807)
 
-Previous: [#804 feat(ui): tokens, webfonts, the kit primitives and the stylesheet split](../../2026-W51/pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/README.md)
+Previous: [#804 feat(ui): tokens, webfonts, the kit primitives and the stylesheet split](../../2026-W51/pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/README.md) | Next: [#816 feat(ui): venue card, top-right cluster and the tile Menu](../../2026-W51/pr-816-feat-ui-venue-card-top-right-cluster-and/README.md)
 
 ## What this PR did
 
