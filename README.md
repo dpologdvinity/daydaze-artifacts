@@ -8,10 +8,16 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 8 |
+| [2026-W51](shots/2026-W51/) | 9 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#810 feat(city): plan-box stand-ins beyond the low tier's facade radius](https://github.com/dpologdvinity/daydaze/pull/810)
+
+Merged 2026-12-17 01:20 UTC
+
+<a href="shots/2026-W51/pr-810-feat-city-plan-box-stand-ins-beyond-the/"><img src="shots/2026-W51/pr-810-feat-city-plan-box-stand-ins-beyond-the/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#825 fix(camera): keep the city's wide shot on the player, not the plaza](https://github.com/dpologdvinity/daydaze/pull/825)
 

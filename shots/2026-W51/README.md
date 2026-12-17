@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#810 feat(city): plan-box stand-ins beyond the low tier's facade radius](https://github.com/dpologdvinity/daydaze/pull/810)
+
+Merged 2026-12-17 01:20 UTC. [1 screenshot](pr-810-feat-city-plan-box-stand-ins-beyond-the/README.md)
+
+<a href="pr-810-feat-city-plan-box-stand-ins-beyond-the/"><img src="pr-810-feat-city-plan-box-stand-ins-beyond-the/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#825 fix(camera): keep the city's wide shot on the player, not the plaza](https://github.com/dpologdvinity/daydaze/pull/825)
 
 Merged 2026-12-16 19:47 UTC. [1 screenshot](pr-825-fix-camera-keep-the-city-s-wide-shot-on/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-16 10:34 UTC. [6 screenshots](pr-819-feat-ui-horizontal-action-ba
 
 Merged 2026-12-16 08:05 UTC. [6 screenshots](pr-816-feat-ui-venue-card-top-right-cluster-and/README.md)
 
-<a href="pr-816-feat-ui-venue-card-top-right-cluster-and/"><img src="pr-816-feat-ui-venue-card-top-right-cluster-and/city-menu.jpg" alt="city-menu.jpg"></a>
+<a href="pr-816-feat-ui-venue-card-top-right-cluster-and/"><img src="pr-816-feat-ui-venue-card-top-right-cluster-and/city-menu.jpg" width="320" alt="city-menu.jpg"></a>
 
 ## [#814 perf(city): cull low-tier interiors outside the camera view](https://github.com/dpologdvinity/daydaze/pull/814)
 

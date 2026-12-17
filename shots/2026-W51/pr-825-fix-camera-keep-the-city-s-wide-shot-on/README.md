@@ -6,7 +6,7 @@ Merged 2026-12-16 19:47 UTC as `c36d278`. [All weeks](../../../README.md)
 
 Issues: [#797](https://github.com/dpologdvinity/daydaze/issues/797)
 
-Previous: [#819 feat(ui): horizontal action bar, More popover and sheet, mood on the chat bar](../../2026-W51/pr-819-feat-ui-horizontal-action-bar-more-popov/README.md)
+Previous: [#819 feat(ui): horizontal action bar, More popover and sheet, mood on the chat bar](../../2026-W51/pr-819-feat-ui-horizontal-action-bar-more-popov/README.md) | Next: [#810 feat(city): plan-box stand-ins beyond the low tier's facade radius](../../2026-W51/pr-810-feat-city-plan-box-stand-ins-beyond-the/README.md)
 
 ## What this PR did
 
