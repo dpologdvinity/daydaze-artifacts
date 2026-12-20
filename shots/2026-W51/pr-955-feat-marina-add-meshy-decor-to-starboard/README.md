@@ -6,7 +6,7 @@ Merged 2026-12-20 07:35 UTC as `80a55de`. [All weeks](../../../README.md)
 
 Issues: [#873](https://github.com/dpologdvinity/daydaze/issues/873), [#885](https://github.com/dpologdvinity/daydaze/issues/885)
 
-Previous: [#940 fix(speedway): ride cars and the chase camera on the banked road](../../2026-W51/pr-940-fix-speedway-ride-cars-and-the-chase-cam/README.md)
+Previous: [#940 fix(speedway): ride cars and the chase camera on the banked road](../../2026-W51/pr-940-fix-speedway-ride-cars-and-the-chase-cam/README.md) | Next: [#996 feat(art): add Meshy decor to trophy displays](../../2026-W51/pr-996-feat-art-add-meshy-decor-to-trophy-displ/README.md)
 
 ## What this PR did
 

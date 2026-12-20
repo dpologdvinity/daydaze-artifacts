@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#996 feat(art): add Meshy decor to trophy displays](https://github.com/dpologdvinity/daydaze/pull/996)
+
+Merged 2026-12-20 09:28 UTC. [6 screenshots](pr-996-feat-art-add-meshy-decor-to-trophy-displ/README.md)
+
+<a href="pr-996-feat-art-add-meshy-decor-to-trophy-displ/"><img src="pr-996-feat-art-add-meshy-decor-to-trophy-displ/boardwalk-arcade-trophy.jpg" alt="boardwalk-arcade-trophy.jpg"></a>
+
 ## [#955 feat(marina): add Meshy decor to Starboard Marina](https://github.com/dpologdvinity/daydaze/pull/955)
 
 Merged 2026-12-20 07:35 UTC. [4 screenshots](pr-955-feat-marina-add-meshy-decor-to-starboard/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 07:05 UTC. [1 screenshot](pr-940-fix-speedway-ride-cars-and-th
 
 Merged 2026-12-20 06:56 UTC. [6 screenshots](pr-863-feat-city-flash-mob-and-celebrity-sighti/README.md)
 
-<a href="pr-863-feat-city-flash-mob-and-celebrity-sighti/"><img src="pr-863-feat-city-flash-mob-and-celebrity-sighti/city-celebrity.jpg" alt="city-celebrity.jpg"></a>
+<a href="pr-863-feat-city-flash-mob-and-celebrity-sighti/"><img src="pr-863-feat-city-flash-mob-and-celebrity-sighti/city-celebrity.jpg" width="320" alt="city-celebrity.jpg"></a>
 
 ## [#874 feat(city): the Arts District shops, gallery, museum, aquarium and dealership are walk-ins](https://github.com/dpologdvinity/daydaze/pull/874)
 

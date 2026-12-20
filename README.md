@@ -8,10 +8,16 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 17 |
+| [2026-W51](shots/2026-W51/) | 18 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#996 feat(art): add Meshy decor to trophy displays](https://github.com/dpologdvinity/daydaze/pull/996)
+
+Merged 2026-12-20 09:28 UTC
+
+<a href="shots/2026-W51/pr-996-feat-art-add-meshy-decor-to-trophy-displ/"><img src="shots/2026-W51/pr-996-feat-art-add-meshy-decor-to-trophy-displ/boardwalk-arcade-trophy.jpg" width="320" alt="boardwalk-arcade-trophy.jpg"></a>
 
 ### [#955 feat(marina): add Meshy decor to Starboard Marina](https://github.com/dpologdvinity/daydaze/pull/955)
 
@@ -66,9 +72,3 @@ Merged 2026-12-20 02:11 UTC
 Merged 2026-12-17 01:20 UTC
 
 <a href="shots/2026-W51/pr-810-feat-city-plan-box-stand-ins-beyond-the/"><img src="shots/2026-W51/pr-810-feat-city-plan-box-stand-ins-beyond-the/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#825 fix(camera): keep the city's wide shot on the player, not the plaza](https://github.com/dpologdvinity/daydaze/pull/825)
-
-Merged 2026-12-16 19:47 UTC
-
-<a href="shots/2026-W51/pr-825-fix-camera-keep-the-city-s-wide-shot-on/"><img src="shots/2026-W51/pr-825-fix-camera-keep-the-city-s-wide-shot-on/city-day.jpg" width="320" alt="city-day.jpg"></a>
