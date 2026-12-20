@@ -6,7 +6,7 @@ Merged 2026-12-20 12:21 UTC as `df61cc1`. [All weeks](../../../README.md)
 
 Issues: [#873](https://github.com/dpologdvinity/daydaze/issues/873), [#903](https://github.com/dpologdvinity/daydaze/issues/903), [#905](https://github.com/dpologdvinity/daydaze/issues/905), [#907](https://github.com/dpologdvinity/daydaze/issues/907)
 
-Previous: [#997 feat(city): blackout and storm as city events](../../2026-W51/pr-997-feat-city-blackout-and-storm-as-city-eve/README.md)
+Previous: [#997 feat(city): blackout and storm as city events](../../2026-W51/pr-997-feat-city-blackout-and-storm-as-city-eve/README.md) | Next: [#1007 feat(art): add Meshy decor to East District streets (market street, plaza, gate, roofline)](../../2026-W51/pr-1007-feat-art-add-meshy-decor-to-east-distric/README.md)
 
 ## What this PR did
 

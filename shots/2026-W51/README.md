@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1007 feat(art): add Meshy decor to East District streets (market street, plaza, gate, roofline)](https://github.com/dpologdvinity/daydaze/pull/1007)
+
+Merged 2026-12-20 14:55 UTC. [6 screenshots](pr-1007-feat-art-add-meshy-decor-to-east-distric/README.md)
+
+<a href="pr-1007-feat-art-add-meshy-decor-to-east-distric/"><img src="pr-1007-feat-art-add-meshy-decor-to-east-distric/east-district-finial-far.jpg" alt="east-district-finial-far.jpg"></a>
+
 ## [#1004 feat(art): add Meshy decor to Little Manila venues (Kamayan Hall, Halo-Halo Haus, Purple Pandesal)](https://github.com/dpologdvinity/daydaze/pull/1004)
 
 Merged 2026-12-20 12:21 UTC. [6 screenshots](pr-1004-feat-art-add-meshy-decor-to-little-manil/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 11:30 UTC. [6 screenshots](pr-997-feat-city-blackout-and-storm
 
 Merged 2026-12-20 10:30 UTC. [6 screenshots](pr-988-feat-art-add-meshy-decor-to-nightlife-a/README.md)
 
-<a href="pr-988-feat-art-add-meshy-decor-to-nightlife-a/"><img src="pr-988-feat-art-add-meshy-decor-to-nightlife-a/club-pulse-booth.jpg" alt="club-pulse-booth.jpg"></a>
+<a href="pr-988-feat-art-add-meshy-decor-to-nightlife-a/"><img src="pr-988-feat-art-add-meshy-decor-to-nightlife-a/club-pulse-booth.jpg" width="320" alt="club-pulse-booth.jpg"></a>
 
 ## [#996 feat(art): add Meshy decor to trophy displays](https://github.com/dpologdvinity/daydaze/pull/996)
 
