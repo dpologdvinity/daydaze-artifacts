@@ -8,10 +8,16 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 20 |
+| [2026-W51](shots/2026-W51/) | 21 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1004 feat(art): add Meshy decor to Little Manila venues (Kamayan Hall, Halo-Halo Haus, Purple Pandesal)](https://github.com/dpologdvinity/daydaze/pull/1004)
+
+Merged 2026-12-20 12:21 UTC
+
+<a href="shots/2026-W51/pr-1004-feat-art-add-meshy-decor-to-little-manil/"><img src="shots/2026-W51/pr-1004-feat-art-add-meshy-decor-to-little-manil/halo-halo-haus-crown.jpg" width="320" alt="halo-halo-haus-crown.jpg"></a>
 
 ### [#997 feat(city): blackout and storm as city events](https://github.com/dpologdvinity/daydaze/pull/997)
 
@@ -66,9 +72,3 @@ Merged 2026-12-20 06:54 UTC
 Merged 2026-12-20 06:19 UTC
 
 <a href="shots/2026-W51/pr-862-feat-events-game-show-night-with-a-buzze/"><img src="shots/2026-W51/pr-862-feat-events-game-show-night-with-a-buzze/game-show-night-hotel-rooftop.jpg" width="320" alt="game-show-night-hotel-rooftop.jpg"></a>
-
-### [#953 feat(city): cop career: Precinct patrol shift, Police ranks, Street XP](https://github.com/dpologdvinity/daydaze/pull/953)
-
-Merged 2026-12-20 06:12 UTC
-
-<a href="shots/2026-W51/pr-953-feat-city-cop-career-precinct-patrol-shi/"><img src="shots/2026-W51/pr-953-feat-city-cop-career-precinct-patrol-shi/careers-menu.jpg" width="320" alt="careers-menu.jpg"></a>

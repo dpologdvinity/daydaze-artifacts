@@ -6,7 +6,7 @@ Merged 2026-12-20 11:30 UTC as `8ba31bd`. [All weeks](../../../README.md)
 
 Issues: [#514](https://github.com/dpologdvinity/daydaze/issues/514)
 
-Previous: [#988 feat(art): add Meshy decor to nightlife A (Club Pulse, Orbit, Violet Hour, La Noche)](../../2026-W51/pr-988-feat-art-add-meshy-decor-to-nightlife-a/README.md)
+Previous: [#988 feat(art): add Meshy decor to nightlife A (Club Pulse, Orbit, Violet Hour, La Noche)](../../2026-W51/pr-988-feat-art-add-meshy-decor-to-nightlife-a/README.md) | Next: [#1004 feat(art): add Meshy decor to Little Manila venues (Kamayan Hall, Halo-Halo Haus, Purple Pandesal)](../../2026-W51/pr-1004-feat-art-add-meshy-decor-to-little-manil/README.md)
 
 ## What this PR did
 

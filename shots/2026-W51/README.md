@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1004 feat(art): add Meshy decor to Little Manila venues (Kamayan Hall, Halo-Halo Haus, Purple Pandesal)](https://github.com/dpologdvinity/daydaze/pull/1004)
+
+Merged 2026-12-20 12:21 UTC. [6 screenshots](pr-1004-feat-art-add-meshy-decor-to-little-manil/README.md)
+
+<a href="pr-1004-feat-art-add-meshy-decor-to-little-manil/"><img src="pr-1004-feat-art-add-meshy-decor-to-little-manil/halo-halo-haus-crown.jpg" alt="halo-halo-haus-crown.jpg"></a>
+
 ## [#997 feat(city): blackout and storm as city events](https://github.com/dpologdvinity/daydaze/pull/997)
 
 Merged 2026-12-20 11:30 UTC. [6 screenshots](pr-997-feat-city-blackout-and-storm-as-city-eve/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 10:30 UTC. [6 screenshots](pr-988-feat-art-add-meshy-decor-to-
 
 Merged 2026-12-20 09:28 UTC. [6 screenshots](pr-996-feat-art-add-meshy-decor-to-trophy-displ/README.md)
 
-<a href="pr-996-feat-art-add-meshy-decor-to-trophy-displ/"><img src="pr-996-feat-art-add-meshy-decor-to-trophy-displ/boardwalk-arcade-trophy.jpg" alt="boardwalk-arcade-trophy.jpg"></a>
+<a href="pr-996-feat-art-add-meshy-decor-to-trophy-displ/"><img src="pr-996-feat-art-add-meshy-decor-to-trophy-displ/boardwalk-arcade-trophy.jpg" width="320" alt="boardwalk-arcade-trophy.jpg"></a>
 
 ## [#955 feat(marina): add Meshy decor to Starboard Marina](https://github.com/dpologdvinity/daydaze/pull/955)
 
