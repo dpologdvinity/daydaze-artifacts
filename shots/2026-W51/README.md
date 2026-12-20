@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#988 feat(art): add Meshy decor to nightlife A (Club Pulse, Orbit, Violet Hour, La Noche)](https://github.com/dpologdvinity/daydaze/pull/988)
+
+Merged 2026-12-20 10:30 UTC. [6 screenshots](pr-988-feat-art-add-meshy-decor-to-nightlife-a/README.md)
+
+<a href="pr-988-feat-art-add-meshy-decor-to-nightlife-a/"><img src="pr-988-feat-art-add-meshy-decor-to-nightlife-a/club-pulse-booth.jpg" alt="club-pulse-booth.jpg"></a>
+
 ## [#996 feat(art): add Meshy decor to trophy displays](https://github.com/dpologdvinity/daydaze/pull/996)
 
 Merged 2026-12-20 09:28 UTC. [6 screenshots](pr-996-feat-art-add-meshy-decor-to-trophy-displ/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 07:35 UTC. [4 screenshots](pr-955-feat-marina-add-meshy-decor-
 
 Merged 2026-12-20 07:05 UTC. [1 screenshot](pr-940-fix-speedway-ride-cars-and-the-chase-cam/README.md)
 
-<a href="pr-940-fix-speedway-ride-cars-and-the-chase-cam/"><img src="pr-940-fix-speedway-ride-cars-and-the-chase-cam/speedway-grid.jpg" alt="speedway-grid.jpg"></a>
+<a href="pr-940-fix-speedway-ride-cars-and-the-chase-cam/"><img src="pr-940-fix-speedway-ride-cars-and-the-chase-cam/speedway-grid.jpg" width="320" alt="speedway-grid.jpg"></a>
 
 ## [#863 feat(city): flash mob and celebrity sighting as joinable city events](https://github.com/dpologdvinity/daydaze/pull/863)
 

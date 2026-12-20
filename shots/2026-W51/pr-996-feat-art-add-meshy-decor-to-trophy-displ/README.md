@@ -6,7 +6,7 @@ Merged 2026-12-20 09:28 UTC as `ef8197d`. [All weeks](../../../README.md)
 
 Issues: [#928](https://github.com/dpologdvinity/daydaze/issues/928), [#929](https://github.com/dpologdvinity/daydaze/issues/929), [#930](https://github.com/dpologdvinity/daydaze/issues/930), [#931](https://github.com/dpologdvinity/daydaze/issues/931), [#932](https://github.com/dpologdvinity/daydaze/issues/932), [#933](https://github.com/dpologdvinity/daydaze/issues/933)
 
-Previous: [#955 feat(marina): add Meshy decor to Starboard Marina](../../2026-W51/pr-955-feat-marina-add-meshy-decor-to-starboard/README.md)
+Previous: [#955 feat(marina): add Meshy decor to Starboard Marina](../../2026-W51/pr-955-feat-marina-add-meshy-decor-to-starboard/README.md) | Next: [#988 feat(art): add Meshy decor to nightlife A (Club Pulse, Orbit, Violet Hour, La Noche)](../../2026-W51/pr-988-feat-art-add-meshy-decor-to-nightlife-a/README.md)
 
 ## What this PR did
 
