@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1010 feat(art): add Meshy decor to skyline A (Arcade Square, Glass Tower, Museum, Exchange Block)](https://github.com/dpologdvinity/daydaze/pull/1010)
+
+Merged 2026-12-20 16:37 UTC. [6 screenshots](pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/README.md)
+
+<a href="pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/"><img src="pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/arcade-square-bay.jpg" alt="arcade-square-bay.jpg"></a>
+
 ## [#1007 feat(art): add Meshy decor to East District streets (market street, plaza, gate, roofline)](https://github.com/dpologdvinity/daydaze/pull/1007)
 
 Merged 2026-12-20 14:55 UTC. [6 screenshots](pr-1007-feat-art-add-meshy-decor-to-east-distric/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 12:21 UTC. [6 screenshots](pr-1004-feat-art-add-meshy-decor-to
 
 Merged 2026-12-20 11:30 UTC. [6 screenshots](pr-997-feat-city-blackout-and-storm-as-city-eve/README.md)
 
-<a href="pr-997-feat-city-blackout-and-storm-as-city-eve/"><img src="pr-997-feat-city-blackout-and-storm-as-city-eve/city-blackout.jpg" alt="city-blackout.jpg"></a>
+<a href="pr-997-feat-city-blackout-and-storm-as-city-eve/"><img src="pr-997-feat-city-blackout-and-storm-as-city-eve/city-blackout.jpg" width="320" alt="city-blackout.jpg"></a>
 
 ## [#988 feat(art): add Meshy decor to nightlife A (Club Pulse, Orbit, Violet Hour, La Noche)](https://github.com/dpologdvinity/daydaze/pull/988)
 

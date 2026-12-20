@@ -6,7 +6,7 @@ Merged 2026-12-20 14:55 UTC as `72c8032`. [All weeks](../../../README.md)
 
 Issues: [#901](https://github.com/dpologdvinity/daydaze/issues/901), [#902](https://github.com/dpologdvinity/daydaze/issues/902), [#908](https://github.com/dpologdvinity/daydaze/issues/908), [#910](https://github.com/dpologdvinity/daydaze/issues/910)
 
-Previous: [#1004 feat(art): add Meshy decor to Little Manila venues (Kamayan Hall, Halo-Halo Haus, Purple Pandesal)](../../2026-W51/pr-1004-feat-art-add-meshy-decor-to-little-manil/README.md)
+Previous: [#1004 feat(art): add Meshy decor to Little Manila venues (Kamayan Hall, Halo-Halo Haus, Purple Pandesal)](../../2026-W51/pr-1004-feat-art-add-meshy-decor-to-little-manil/README.md) | Next: [#1010 feat(art): add Meshy decor to skyline A (Arcade Square, Glass Tower, Museum, Exchange Block)](../../2026-W51/pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/README.md)
 
 ## What this PR did
 

@@ -8,10 +8,16 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 22 |
+| [2026-W51](shots/2026-W51/) | 23 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1010 feat(art): add Meshy decor to skyline A (Arcade Square, Glass Tower, Museum, Exchange Block)](https://github.com/dpologdvinity/daydaze/pull/1010)
+
+Merged 2026-12-20 16:37 UTC
+
+<a href="shots/2026-W51/pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/"><img src="shots/2026-W51/pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/arcade-square-bay.jpg" width="320" alt="arcade-square-bay.jpg"></a>
 
 ### [#1007 feat(art): add Meshy decor to East District streets (market street, plaza, gate, roofline)](https://github.com/dpologdvinity/daydaze/pull/1007)
 
@@ -66,9 +72,3 @@ Merged 2026-12-20 06:56 UTC
 Merged 2026-12-20 06:55 UTC
 
 <a href="shots/2026-W51/pr-874-feat-city-the-arts-district-shops-galler/"><img src="shots/2026-W51/pr-874-feat-city-the-arts-district-shops-galler/aquarium.jpg" width="320" alt="aquarium.jpg"></a>
-
-### [#937 fix(city): spot shots stand on the sidewalk, square to the door, clear of poles](https://github.com/dpologdvinity/daydaze/pull/937)
-
-Merged 2026-12-20 06:54 UTC
-
-<a href="shots/2026-W51/pr-937-fix-city-spot-shots-stand-on-the-sidewal/"><img src="shots/2026-W51/pr-937-fix-city-spot-shots-stand-on-the-sidewal/city-day.jpg" width="320" alt="city-day.jpg"></a>
