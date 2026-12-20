@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#981 fix(city): fix speckled shop glass and repeat photos from #869](https://github.com/dpologdvinity/daydaze/pull/981)
+
+Merged 2026-12-20 23:42 UTC. [1 screenshot](pr-981-fix-city-fix-speckled-shop-glass-and-rep/README.md)
+
+<a href="pr-981-fix-city-fix-speckled-shop-glass-and-rep/"><img src="pr-981-fix-city-fix-speckled-shop-glass-and-rep/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#982 feat(avatar): add a visual character appearance editor](https://github.com/dpologdvinity/daydaze/pull/982)
 
 Merged 2026-12-20 23:33 UTC. [6 screenshots](pr-982-feat-avatar-add-a-visual-character-appea/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 23:30 UTC. [4 screenshots](pr-864-feat-net-derive-the-venue-fr
 
 Merged 2026-12-20 16:37 UTC. [6 screenshots](pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/README.md)
 
-<a href="pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/"><img src="pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/arcade-square-bay.jpg" alt="arcade-square-bay.jpg"></a>
+<a href="pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/"><img src="pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/arcade-square-bay.jpg" width="320" alt="arcade-square-bay.jpg"></a>
 
 ## [#1007 feat(art): add Meshy decor to East District streets (market street, plaza, gate, roofline)](https://github.com/dpologdvinity/daydaze/pull/1007)
 

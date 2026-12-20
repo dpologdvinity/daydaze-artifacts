@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/982
 
 Merged 2026-12-20 23:33 UTC as `05d7bb4`. [All weeks](../../../README.md)
 
-Previous: [#864 feat(net): derive the venue from position for presence, visits and panels (#668)](../../2026-W51/pr-864-feat-net-derive-the-venue-from-position/README.md)
+Previous: [#864 feat(net): derive the venue from position for presence, visits and panels (#668)](../../2026-W51/pr-864-feat-net-derive-the-venue-from-position/README.md) | Next: [#981 fix(city): fix speckled shop glass and repeat photos from #869](../../2026-W51/pr-981-fix-city-fix-speckled-shop-glass-and-rep/README.md)
 
 ## What this PR did
 
