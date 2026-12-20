@@ -6,7 +6,7 @@ Merged 2026-12-20 07:05 UTC as `e38ae51`. [All weeks](../../../README.md)
 
 Issues: [#798](https://github.com/dpologdvinity/daydaze/issues/798)
 
-Previous: [#863 feat(city): flash mob and celebrity sighting as joinable city events](../../2026-W51/pr-863-feat-city-flash-mob-and-celebrity-sighti/README.md)
+Previous: [#863 feat(city): flash mob and celebrity sighting as joinable city events](../../2026-W51/pr-863-feat-city-flash-mob-and-celebrity-sighti/README.md) | Next: [#955 feat(marina): add Meshy decor to Starboard Marina](../../2026-W51/pr-955-feat-marina-add-meshy-decor-to-starboard/README.md)
 
 ## What this PR did
 

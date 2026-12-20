@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#955 feat(marina): add Meshy decor to Starboard Marina](https://github.com/dpologdvinity/daydaze/pull/955)
+
+Merged 2026-12-20 07:35 UTC. [4 screenshots](pr-955-feat-marina-add-meshy-decor-to-starboard/README.md)
+
+<a href="pr-955-feat-marina-add-meshy-decor-to-starboard/"><img src="pr-955-feat-marina-add-meshy-decor-to-starboard/marina-dock-decor.jpg" alt="marina-dock-decor.jpg"></a>
+
 ## [#940 fix(speedway): ride cars and the chase camera on the banked road](https://github.com/dpologdvinity/daydaze/pull/940)
 
 Merged 2026-12-20 07:05 UTC. [1 screenshot](pr-940-fix-speedway-ride-cars-and-the-chase-cam/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 06:56 UTC. [6 screenshots](pr-863-feat-city-flash-mob-and-cele
 
 Merged 2026-12-20 06:55 UTC. [2 screenshots](pr-874-feat-city-the-arts-district-shops-galler/README.md)
 
-<a href="pr-874-feat-city-the-arts-district-shops-galler/"><img src="pr-874-feat-city-the-arts-district-shops-galler/aquarium.jpg" alt="aquarium.jpg"></a>
+<a href="pr-874-feat-city-the-arts-district-shops-galler/"><img src="pr-874-feat-city-the-arts-district-shops-galler/aquarium.jpg" width="320" alt="aquarium.jpg"></a>
 
 ## [#937 fix(city): spot shots stand on the sidewalk, square to the door, clear of poles](https://github.com/dpologdvinity/daydaze/pull/937)
 

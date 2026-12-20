@@ -8,10 +8,16 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 16 |
+| [2026-W51](shots/2026-W51/) | 17 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#955 feat(marina): add Meshy decor to Starboard Marina](https://github.com/dpologdvinity/daydaze/pull/955)
+
+Merged 2026-12-20 07:35 UTC
+
+<a href="shots/2026-W51/pr-955-feat-marina-add-meshy-decor-to-starboard/"><img src="shots/2026-W51/pr-955-feat-marina-add-meshy-decor-to-starboard/marina-dock-decor.jpg" width="320" alt="marina-dock-decor.jpg"></a>
 
 ### [#940 fix(speedway): ride cars and the chase camera on the banked road](https://github.com/dpologdvinity/daydaze/pull/940)
 
@@ -66,9 +72,3 @@ Merged 2026-12-17 01:20 UTC
 Merged 2026-12-16 19:47 UTC
 
 <a href="shots/2026-W51/pr-825-fix-camera-keep-the-city-s-wide-shot-on/"><img src="shots/2026-W51/pr-825-fix-camera-keep-the-city-s-wide-shot-on/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#819 feat(ui): horizontal action bar, More popover and sheet, mood on the chat bar](https://github.com/dpologdvinity/daydaze/pull/819)
-
-Merged 2026-12-16 10:34 UTC
-
-<a href="shots/2026-W51/pr-819-feat-ui-horizontal-action-bar-more-popov/"><img src="shots/2026-W51/pr-819-feat-ui-horizontal-action-bar-more-popov/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
