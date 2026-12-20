@@ -6,7 +6,7 @@ Merged 2026-12-20 07:05 UTC as `e38ae51`. [All weeks](../../../README.md)
 
 Issues: [#798](https://github.com/dpologdvinity/daydaze/issues/798)
 
-Previous: [#937 fix(city): spot shots stand on the sidewalk, square to the door, clear of poles](../../2026-W51/pr-937-fix-city-spot-shots-stand-on-the-sidewal/README.md)
+Previous: [#874 feat(city): the Arts District shops, gallery, museum, aquarium and dealership are walk-ins](../../2026-W51/pr-874-feat-city-the-arts-district-shops-galler/README.md)
 
 ## What this PR did
 

@@ -6,7 +6,7 @@ Merged 2026-12-20 06:54 UTC as `8331ad8`. [All weeks](../../../README.md)
 
 Issues: [#811](https://github.com/dpologdvinity/daydaze/issues/811)
 
-Previous: [#862 feat(events): game-show night with a buzzer-and-wheel round](../../2026-W51/pr-862-feat-events-game-show-night-with-a-buzze/README.md) | Next: [#940 fix(speedway): ride cars and the chase camera on the banked road](../../2026-W51/pr-940-fix-speedway-ride-cars-and-the-chase-cam/README.md)
+Previous: [#862 feat(events): game-show night with a buzzer-and-wheel round](../../2026-W51/pr-862-feat-events-game-show-night-with-a-buzze/README.md) | Next: [#874 feat(city): the Arts District shops, gallery, museum, aquarium and dealership are walk-ins](../../2026-W51/pr-874-feat-city-the-arts-district-shops-galler/README.md)
 
 ## What this PR did
 

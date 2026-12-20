@@ -8,6 +8,12 @@ Merged 2026-12-20 07:05 UTC. [1 screenshot](pr-940-fix-speedway-ride-cars-and-th
 
 <a href="pr-940-fix-speedway-ride-cars-and-the-chase-cam/"><img src="pr-940-fix-speedway-ride-cars-and-the-chase-cam/speedway-grid.jpg" alt="speedway-grid.jpg"></a>
 
+## [#874 feat(city): the Arts District shops, gallery, museum, aquarium and dealership are walk-ins](https://github.com/dpologdvinity/daydaze/pull/874)
+
+Merged 2026-12-20 06:55 UTC. [2 screenshots](pr-874-feat-city-the-arts-district-shops-galler/README.md)
+
+<a href="pr-874-feat-city-the-arts-district-shops-galler/"><img src="pr-874-feat-city-the-arts-district-shops-galler/aquarium.jpg" alt="aquarium.jpg"></a>
+
 ## [#937 fix(city): spot shots stand on the sidewalk, square to the door, clear of poles](https://github.com/dpologdvinity/daydaze/pull/937)
 
 Merged 2026-12-20 06:54 UTC. [1 screenshot](pr-937-fix-city-spot-shots-stand-on-the-sidewal/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 06:54 UTC. [1 screenshot](pr-937-fix-city-spot-shots-stand-on-
 
 Merged 2026-12-20 06:19 UTC. [6 screenshots](pr-862-feat-events-game-show-night-with-a-buzze/README.md)
 
-<a href="pr-862-feat-events-game-show-night-with-a-buzze/"><img src="pr-862-feat-events-game-show-night-with-a-buzze/game-show-night-hotel-rooftop.jpg" alt="game-show-night-hotel-rooftop.jpg"></a>
+<a href="pr-862-feat-events-game-show-night-with-a-buzze/"><img src="pr-862-feat-events-game-show-night-with-a-buzze/game-show-night-hotel-rooftop.jpg" width="320" alt="game-show-night-hotel-rooftop.jpg"></a>
 
 ## [#953 feat(city): cop career: Precinct patrol shift, Police ranks, Street XP](https://github.com/dpologdvinity/daydaze/pull/953)
 
