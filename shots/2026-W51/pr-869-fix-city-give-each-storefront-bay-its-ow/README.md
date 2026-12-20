@@ -6,7 +6,7 @@ Merged 2026-12-20 02:11 UTC as `2fd7a80`. [All weeks](../../../README.md)
 
 Issues: [#795](https://github.com/dpologdvinity/daydaze/issues/795)
 
-Previous: [#810 feat(city): plan-box stand-ins beyond the low tier's facade radius](../../2026-W51/pr-810-feat-city-plan-box-stand-ins-beyond-the/README.md)
+Previous: [#810 feat(city): plan-box stand-ins beyond the low tier's facade radius](../../2026-W51/pr-810-feat-city-plan-box-stand-ins-beyond-the/README.md) | Next: [#953 feat(city): cop career: Precinct patrol shift, Police ranks, Street XP](../../2026-W51/pr-953-feat-city-cop-career-precinct-patrol-shi/README.md)
 
 ## What this PR did
 

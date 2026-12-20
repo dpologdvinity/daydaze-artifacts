@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#953 feat(city): cop career: Precinct patrol shift, Police ranks, Street XP](https://github.com/dpologdvinity/daydaze/pull/953)
+
+Merged 2026-12-20 06:12 UTC. [6 screenshots](pr-953-feat-city-cop-career-precinct-patrol-shi/README.md)
+
+<a href="pr-953-feat-city-cop-career-precinct-patrol-shi/"><img src="pr-953-feat-city-cop-career-precinct-patrol-shi/careers-menu.jpg" alt="careers-menu.jpg"></a>
+
 ## [#869 fix(city): give each storefront bay its own shop interior photo](https://github.com/dpologdvinity/daydaze/pull/869)
 
 Merged 2026-12-20 02:11 UTC. [1 screenshot](pr-869-fix-city-give-each-storefront-bay-its-ow/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-17 01:20 UTC. [1 screenshot](pr-810-feat-city-plan-box-stand-ins-
 
 Merged 2026-12-16 19:47 UTC. [1 screenshot](pr-825-fix-camera-keep-the-city-s-wide-shot-on/README.md)
 
-<a href="pr-825-fix-camera-keep-the-city-s-wide-shot-on/"><img src="pr-825-fix-camera-keep-the-city-s-wide-shot-on/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-825-fix-camera-keep-the-city-s-wide-shot-on/"><img src="pr-825-fix-camera-keep-the-city-s-wide-shot-on/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#819 feat(ui): horizontal action bar, More popover and sheet, mood on the chat bar](https://github.com/dpologdvinity/daydaze/pull/819)
 

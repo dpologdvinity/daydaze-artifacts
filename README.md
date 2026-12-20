@@ -8,10 +8,16 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 10 |
+| [2026-W51](shots/2026-W51/) | 11 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#953 feat(city): cop career: Precinct patrol shift, Police ranks, Street XP](https://github.com/dpologdvinity/daydaze/pull/953)
+
+Merged 2026-12-20 06:12 UTC
+
+<a href="shots/2026-W51/pr-953-feat-city-cop-career-precinct-patrol-shi/"><img src="shots/2026-W51/pr-953-feat-city-cop-career-precinct-patrol-shi/careers-menu.jpg" width="320" alt="careers-menu.jpg"></a>
 
 ### [#869 fix(city): give each storefront bay its own shop interior photo](https://github.com/dpologdvinity/daydaze/pull/869)
 
@@ -66,9 +72,3 @@ Merged 2026-12-15 04:29 UTC
 Merged 2026-12-15 04:12 UTC
 
 <a href="shots/2026-W51/pr-750-feat-graphics-add-height-fog-light-shaft/"><img src="shots/2026-W51/pr-750-feat-graphics-add-height-fog-light-shaft/city-boardwalk-rain.jpg" width="320" alt="city-boardwalk-rain.jpg"></a>
-
-### [#754 feat(debug): dose buttons, strain picker and clear in the debug panel](https://github.com/dpologdvinity/daydaze/pull/754)
-
-Merged 2026-12-15 03:10 UTC
-
-<a href="shots/2026-W51/pr-754-feat-debug-dose-buttons-strain-picker-an/"><img src="shots/2026-W51/pr-754-feat-debug-dose-buttons-strain-picker-an/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
