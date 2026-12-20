@@ -6,7 +6,7 @@ Merged 2026-12-20 07:05 UTC as `e38ae51`. [All weeks](../../../README.md)
 
 Issues: [#798](https://github.com/dpologdvinity/daydaze/issues/798)
 
-Previous: [#862 feat(events): game-show night with a buzzer-and-wheel round](../../2026-W51/pr-862-feat-events-game-show-night-with-a-buzze/README.md)
+Previous: [#937 fix(city): spot shots stand on the sidewalk, square to the door, clear of poles](../../2026-W51/pr-937-fix-city-spot-shots-stand-on-the-sidewal/README.md)
 
 ## What this PR did
 

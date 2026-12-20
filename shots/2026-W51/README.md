@@ -8,6 +8,12 @@ Merged 2026-12-20 07:05 UTC. [1 screenshot](pr-940-fix-speedway-ride-cars-and-th
 
 <a href="pr-940-fix-speedway-ride-cars-and-the-chase-cam/"><img src="pr-940-fix-speedway-ride-cars-and-the-chase-cam/speedway-grid.jpg" alt="speedway-grid.jpg"></a>
 
+## [#937 fix(city): spot shots stand on the sidewalk, square to the door, clear of poles](https://github.com/dpologdvinity/daydaze/pull/937)
+
+Merged 2026-12-20 06:54 UTC. [1 screenshot](pr-937-fix-city-spot-shots-stand-on-the-sidewal/README.md)
+
+<a href="pr-937-fix-city-spot-shots-stand-on-the-sidewal/"><img src="pr-937-fix-city-spot-shots-stand-on-the-sidewal/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#862 feat(events): game-show night with a buzzer-and-wheel round](https://github.com/dpologdvinity/daydaze/pull/862)
 
 Merged 2026-12-20 06:19 UTC. [6 screenshots](pr-862-feat-events-game-show-night-with-a-buzze/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 06:19 UTC. [6 screenshots](pr-862-feat-events-game-show-night-
 
 Merged 2026-12-20 06:12 UTC. [6 screenshots](pr-953-feat-city-cop-career-precinct-patrol-shi/README.md)
 
-<a href="pr-953-feat-city-cop-career-precinct-patrol-shi/"><img src="pr-953-feat-city-cop-career-precinct-patrol-shi/careers-menu.jpg" alt="careers-menu.jpg"></a>
+<a href="pr-953-feat-city-cop-career-precinct-patrol-shi/"><img src="pr-953-feat-city-cop-career-precinct-patrol-shi/careers-menu.jpg" width="320" alt="careers-menu.jpg"></a>
 
 ## [#869 fix(city): give each storefront bay its own shop interior photo](https://github.com/dpologdvinity/daydaze/pull/869)
 

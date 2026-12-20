@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 13 |
+| [2026-W51](shots/2026-W51/) | 14 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
@@ -18,6 +18,12 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 Merged 2026-12-20 07:05 UTC
 
 <a href="shots/2026-W51/pr-940-fix-speedway-ride-cars-and-the-chase-cam/"><img src="shots/2026-W51/pr-940-fix-speedway-ride-cars-and-the-chase-cam/speedway-grid.jpg" width="320" alt="speedway-grid.jpg"></a>
+
+### [#937 fix(city): spot shots stand on the sidewalk, square to the door, clear of poles](https://github.com/dpologdvinity/daydaze/pull/937)
+
+Merged 2026-12-20 06:54 UTC
+
+<a href="shots/2026-W51/pr-937-fix-city-spot-shots-stand-on-the-sidewal/"><img src="shots/2026-W51/pr-937-fix-city-spot-shots-stand-on-the-sidewal/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#862 feat(events): game-show night with a buzzer-and-wheel round](https://github.com/dpologdvinity/daydaze/pull/862)
 
@@ -66,9 +72,3 @@ Merged 2026-12-16 08:05 UTC
 Merged 2026-12-15 07:11 UTC
 
 <a href="shots/2026-W51/pr-814-perf-city-cull-low-tier-interiors-outsid/"><img src="shots/2026-W51/pr-814-perf-city-cull-low-tier-interiors-outsid/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#804 feat(ui): tokens, webfonts, the kit primitives and the stylesheet split](https://github.com/dpologdvinity/daydaze/pull/804)
-
-Merged 2026-12-15 04:54 UTC
-
-<a href="shots/2026-W51/pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/"><img src="shots/2026-W51/pr-804-feat-ui-tokens-webfonts-the-kit-primitiv/hud-city.jpg" width="320" alt="hud-city.jpg"></a>

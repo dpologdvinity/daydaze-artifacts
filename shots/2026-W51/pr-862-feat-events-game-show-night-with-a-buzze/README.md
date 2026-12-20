@@ -6,7 +6,7 @@ Merged 2026-12-20 06:19 UTC as `13ddd87`. [All weeks](../../../README.md)
 
 Issues: [#216](https://github.com/dpologdvinity/daydaze/issues/216), [#416](https://github.com/dpologdvinity/daydaze/issues/416)
 
-Previous: [#953 feat(city): cop career: Precinct patrol shift, Police ranks, Street XP](../../2026-W51/pr-953-feat-city-cop-career-precinct-patrol-shi/README.md) | Next: [#940 fix(speedway): ride cars and the chase camera on the banked road](../../2026-W51/pr-940-fix-speedway-ride-cars-and-the-chase-cam/README.md)
+Previous: [#953 feat(city): cop career: Precinct patrol shift, Police ranks, Street XP](../../2026-W51/pr-953-feat-city-cop-career-precinct-patrol-shi/README.md) | Next: [#937 fix(city): spot shots stand on the sidewalk, square to the door, clear of poles](../../2026-W51/pr-937-fix-city-spot-shots-stand-on-the-sidewal/README.md)
 
 ## What this PR did
 
