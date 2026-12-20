@@ -6,7 +6,7 @@ Merged 2026-12-20 06:12 UTC as `451ecdb`. [All weeks](../../../README.md)
 
 Issues: [#400](https://github.com/dpologdvinity/daydaze/issues/400)
 
-Previous: [#869 fix(city): give each storefront bay its own shop interior photo](../../2026-W51/pr-869-fix-city-give-each-storefront-bay-its-ow/README.md)
+Previous: [#869 fix(city): give each storefront bay its own shop interior photo](../../2026-W51/pr-869-fix-city-give-each-storefront-bay-its-ow/README.md) | Next: [#862 feat(events): game-show night with a buzzer-and-wheel round](../../2026-W51/pr-862-feat-events-game-show-night-with-a-buzze/README.md)
 
 ## What this PR did
 
