@@ -1,0 +1,9 @@
+Two new city events (kinds `storm` and `blackout`) for [#259](https://github.com/dpologdvinity/daydaze/issues/259), following the flash mob and celebrity pattern from [#863](https://github.com/dpologdvinity/daydaze/issues/863).
+
+- **Storm**: rare (one chance in three per 3-hour slot, 4 minutes). While live, `useCityWeather` forces storm weather (rain and the dark storm sky build and clear over 20 s); lightning pulses the existing hemisphere light, so no new real lights. Reduced motion: steady storm lighting, no flashes. Join "Ride it out" at Downtown Plaza pays Street XP once per slot.
+- **Blackout**: rare, only in the small hours (22:00 to 04:00 New York; one night in five, 5 minutes). A new `power` factor (0..1, separate from `neon` so the sky and fog do not change) scales only lit things: lit window, sign and lamp materials and glow (`dimForDay`), the sign point lights, and the Fleet's windows. The sign lights turn flickering blue-white emergency lights (same 4 real lights; steady under reduced motion), and a substation cabinet with a beacon marks where to "Help out" (Street XP once per night).
+- Schedules are pure and shared (`storm.ts`, `blackout.ts`), so the server's `applyCityEvent` re-derives liveness from `cityEventAt` unchanged. Handwritten banks (`storm-watcher`, `grid-crew`, 10 lines per situation), `?storm=<s>` / `?blackout=<s>` flags, dev panel skips, docs, and `city-storm` / `city-blackout` shots.
+
+Car headlamps stay on in a blackout on purpose (cars carry their own power), so `lampGain` is unchanged.
+
+Closes [#514](https://github.com/dpologdvinity/daydaze/issues/514)

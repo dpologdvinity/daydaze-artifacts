@@ -6,7 +6,7 @@ Merged 2026-12-20 10:30 UTC as `861e53f`. [All weeks](../../../README.md)
 
 Issues: [#876](https://github.com/dpologdvinity/daydaze/issues/876), [#877](https://github.com/dpologdvinity/daydaze/issues/877), [#879](https://github.com/dpologdvinity/daydaze/issues/879), [#881](https://github.com/dpologdvinity/daydaze/issues/881)
 
-Previous: [#996 feat(art): add Meshy decor to trophy displays](../../2026-W51/pr-996-feat-art-add-meshy-decor-to-trophy-displ/README.md)
+Previous: [#996 feat(art): add Meshy decor to trophy displays](../../2026-W51/pr-996-feat-art-add-meshy-decor-to-trophy-displ/README.md) | Next: [#997 feat(city): blackout and storm as city events](../../2026-W51/pr-997-feat-city-blackout-and-storm-as-city-eve/README.md)
 
 ## What this PR did
 

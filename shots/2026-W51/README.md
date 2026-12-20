@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#997 feat(city): blackout and storm as city events](https://github.com/dpologdvinity/daydaze/pull/997)
+
+Merged 2026-12-20 11:30 UTC. [6 screenshots](pr-997-feat-city-blackout-and-storm-as-city-eve/README.md)
+
+<a href="pr-997-feat-city-blackout-and-storm-as-city-eve/"><img src="pr-997-feat-city-blackout-and-storm-as-city-eve/city-blackout.jpg" alt="city-blackout.jpg"></a>
+
 ## [#988 feat(art): add Meshy decor to nightlife A (Club Pulse, Orbit, Violet Hour, La Noche)](https://github.com/dpologdvinity/daydaze/pull/988)
 
 Merged 2026-12-20 10:30 UTC. [6 screenshots](pr-988-feat-art-add-meshy-decor-to-nightlife-a/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 09:28 UTC. [6 screenshots](pr-996-feat-art-add-meshy-decor-to-
 
 Merged 2026-12-20 07:35 UTC. [4 screenshots](pr-955-feat-marina-add-meshy-decor-to-starboard/README.md)
 
-<a href="pr-955-feat-marina-add-meshy-decor-to-starboard/"><img src="pr-955-feat-marina-add-meshy-decor-to-starboard/marina-dock-decor.jpg" alt="marina-dock-decor.jpg"></a>
+<a href="pr-955-feat-marina-add-meshy-decor-to-starboard/"><img src="pr-955-feat-marina-add-meshy-decor-to-starboard/marina-dock-decor.jpg" width="320" alt="marina-dock-decor.jpg"></a>
 
 ## [#940 fix(speedway): ride cars and the chase camera on the banked road](https://github.com/dpologdvinity/daydaze/pull/940)
 
