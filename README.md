@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 26 |
+| [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
@@ -18,6 +18,12 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 Merged 2026-12-20 23:42 UTC
 
 <a href="shots/2026-W51/pr-981-fix-city-fix-speckled-shop-glass-and-rep/"><img src="shots/2026-W51/pr-981-fix-city-fix-speckled-shop-glass-and-rep/city-day.jpg" width="320" alt="city-day.jpg"></a>
+
+### [#958 feat(gallery): add Meshy mobile and sculpture to Gallery 44](https://github.com/dpologdvinity/daydaze/pull/958)
+
+Merged 2026-12-20 23:42 UTC
+
+<a href="shots/2026-W51/pr-958-feat-gallery-add-meshy-mobile-and-sculpt/"><img src="shots/2026-W51/pr-958-feat-gallery-add-meshy-mobile-and-sculpt/gallery-fold.jpg" width="320" alt="gallery-fold.jpg"></a>
 
 ### [#982 feat(avatar): add a visual character appearance editor](https://github.com/dpologdvinity/daydaze/pull/982)
 
@@ -66,9 +72,3 @@ Merged 2026-12-20 10:30 UTC
 Merged 2026-12-20 09:28 UTC
 
 <a href="shots/2026-W51/pr-996-feat-art-add-meshy-decor-to-trophy-displ/"><img src="shots/2026-W51/pr-996-feat-art-add-meshy-decor-to-trophy-displ/boardwalk-arcade-trophy.jpg" width="320" alt="boardwalk-arcade-trophy.jpg"></a>
-
-### [#955 feat(marina): add Meshy decor to Starboard Marina](https://github.com/dpologdvinity/daydaze/pull/955)
-
-Merged 2026-12-20 07:35 UTC
-
-<a href="shots/2026-W51/pr-955-feat-marina-add-meshy-decor-to-starboard/"><img src="shots/2026-W51/pr-955-feat-marina-add-meshy-decor-to-starboard/marina-dock-decor.jpg" width="320" alt="marina-dock-decor.jpg"></a>

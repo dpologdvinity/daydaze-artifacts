@@ -6,7 +6,7 @@ Merged 2026-12-20 23:42 UTC as `eb9d1c4`. [All weeks](../../../README.md)
 
 Issues: [#795](https://github.com/dpologdvinity/daydaze/issues/795)
 
-Previous: [#982 feat(avatar): add a visual character appearance editor](../../2026-W51/pr-982-feat-avatar-add-a-visual-character-appea/README.md)
+Previous: [#958 feat(gallery): add Meshy mobile and sculpture to Gallery 44](../../2026-W51/pr-958-feat-gallery-add-meshy-mobile-and-sculpt/README.md)
 
 ## What this PR did
 

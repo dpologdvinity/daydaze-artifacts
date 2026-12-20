@@ -8,6 +8,12 @@ Merged 2026-12-20 23:42 UTC. [1 screenshot](pr-981-fix-city-fix-speckled-shop-gl
 
 <a href="pr-981-fix-city-fix-speckled-shop-glass-and-rep/"><img src="pr-981-fix-city-fix-speckled-shop-glass-and-rep/city-day.jpg" alt="city-day.jpg"></a>
 
+## [#958 feat(gallery): add Meshy mobile and sculpture to Gallery 44](https://github.com/dpologdvinity/daydaze/pull/958)
+
+Merged 2026-12-20 23:42 UTC. [3 screenshots](pr-958-feat-gallery-add-meshy-mobile-and-sculpt/README.md)
+
+<a href="pr-958-feat-gallery-add-meshy-mobile-and-sculpt/"><img src="pr-958-feat-gallery-add-meshy-mobile-and-sculpt/gallery-fold.jpg" alt="gallery-fold.jpg"></a>
+
 ## [#982 feat(avatar): add a visual character appearance editor](https://github.com/dpologdvinity/daydaze/pull/982)
 
 Merged 2026-12-20 23:33 UTC. [6 screenshots](pr-982-feat-avatar-add-a-visual-character-appea/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 23:33 UTC. [6 screenshots](pr-982-feat-avatar-add-a-visual-cha
 
 Merged 2026-12-20 23:30 UTC. [4 screenshots](pr-864-feat-net-derive-the-venue-from-position/README.md)
 
-<a href="pr-864-feat-net-derive-the-venue-from-position/"><img src="pr-864-feat-net-derive-the-venue-from-position/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-864-feat-net-derive-the-venue-from-position/"><img src="pr-864-feat-net-derive-the-venue-from-position/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1010 feat(art): add Meshy decor to skyline A (Arcade Square, Glass Tower, Museum, Exchange Block)](https://github.com/dpologdvinity/daydaze/pull/1010)
 
