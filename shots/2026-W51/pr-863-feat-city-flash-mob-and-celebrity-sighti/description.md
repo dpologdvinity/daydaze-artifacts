@@ -1,0 +1,3 @@
+Two new rare city events on the shared clock (#511's pattern): a flash mob and a celebrity sighting in Downtown Plaza. Joining pays Fame XP (new per-kind ladder, server and client agree), with handwritten crowd lines (flash-mobber, fan roles, 40 lines each), instanced crowd scenes, `?flashmob=<s>` / `?celebrity=<s>` holds and dev panel entries.
+
+Refs [#513](https://github.com/dpologdvinity/daydaze/issues/513)

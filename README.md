@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 15 |
+| [2026-W51](shots/2026-W51/) | 16 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
@@ -18,6 +18,12 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 Merged 2026-12-20 07:05 UTC
 
 <a href="shots/2026-W51/pr-940-fix-speedway-ride-cars-and-the-chase-cam/"><img src="shots/2026-W51/pr-940-fix-speedway-ride-cars-and-the-chase-cam/speedway-grid.jpg" width="320" alt="speedway-grid.jpg"></a>
+
+### [#863 feat(city): flash mob and celebrity sighting as joinable city events](https://github.com/dpologdvinity/daydaze/pull/863)
+
+Merged 2026-12-20 06:56 UTC
+
+<a href="shots/2026-W51/pr-863-feat-city-flash-mob-and-celebrity-sighti/"><img src="shots/2026-W51/pr-863-feat-city-flash-mob-and-celebrity-sighti/city-celebrity.jpg" width="320" alt="city-celebrity.jpg"></a>
 
 ### [#874 feat(city): the Arts District shops, gallery, museum, aquarium and dealership are walk-ins](https://github.com/dpologdvinity/daydaze/pull/874)
 
@@ -66,9 +72,3 @@ Merged 2026-12-16 19:47 UTC
 Merged 2026-12-16 10:34 UTC
 
 <a href="shots/2026-W51/pr-819-feat-ui-horizontal-action-bar-more-popov/"><img src="shots/2026-W51/pr-819-feat-ui-horizontal-action-bar-more-popov/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
-
-### [#816 feat(ui): venue card, top-right cluster and the tile Menu](https://github.com/dpologdvinity/daydaze/pull/816)
-
-Merged 2026-12-16 08:05 UTC
-
-<a href="shots/2026-W51/pr-816-feat-ui-venue-card-top-right-cluster-and/"><img src="shots/2026-W51/pr-816-feat-ui-venue-card-top-right-cluster-and/city-menu.jpg" width="320" alt="city-menu.jpg"></a>

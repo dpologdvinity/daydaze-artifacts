@@ -8,6 +8,12 @@ Merged 2026-12-20 07:05 UTC. [1 screenshot](pr-940-fix-speedway-ride-cars-and-th
 
 <a href="pr-940-fix-speedway-ride-cars-and-the-chase-cam/"><img src="pr-940-fix-speedway-ride-cars-and-the-chase-cam/speedway-grid.jpg" alt="speedway-grid.jpg"></a>
 
+## [#863 feat(city): flash mob and celebrity sighting as joinable city events](https://github.com/dpologdvinity/daydaze/pull/863)
+
+Merged 2026-12-20 06:56 UTC. [6 screenshots](pr-863-feat-city-flash-mob-and-celebrity-sighti/README.md)
+
+<a href="pr-863-feat-city-flash-mob-and-celebrity-sighti/"><img src="pr-863-feat-city-flash-mob-and-celebrity-sighti/city-celebrity.jpg" alt="city-celebrity.jpg"></a>
+
 ## [#874 feat(city): the Arts District shops, gallery, museum, aquarium and dealership are walk-ins](https://github.com/dpologdvinity/daydaze/pull/874)
 
 Merged 2026-12-20 06:55 UTC. [2 screenshots](pr-874-feat-city-the-arts-district-shops-galler/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 06:55 UTC. [2 screenshots](pr-874-feat-city-the-arts-district-
 
 Merged 2026-12-20 06:54 UTC. [1 screenshot](pr-937-fix-city-spot-shots-stand-on-the-sidewal/README.md)
 
-<a href="pr-937-fix-city-spot-shots-stand-on-the-sidewal/"><img src="pr-937-fix-city-spot-shots-stand-on-the-sidewal/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-937-fix-city-spot-shots-stand-on-the-sidewal/"><img src="pr-937-fix-city-spot-shots-stand-on-the-sidewal/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#862 feat(events): game-show night with a buzzer-and-wheel round](https://github.com/dpologdvinity/daydaze/pull/862)
 

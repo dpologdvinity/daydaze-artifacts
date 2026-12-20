@@ -6,7 +6,7 @@ Merged 2026-12-20 06:55 UTC as `40429a2`. [All weeks](../../../README.md)
 
 Issues: [#663](https://github.com/dpologdvinity/daydaze/issues/663), [#671](https://github.com/dpologdvinity/daydaze/issues/671)
 
-Previous: [#937 fix(city): spot shots stand on the sidewalk, square to the door, clear of poles](../../2026-W51/pr-937-fix-city-spot-shots-stand-on-the-sidewal/README.md) | Next: [#940 fix(speedway): ride cars and the chase camera on the banked road](../../2026-W51/pr-940-fix-speedway-ride-cars-and-the-chase-cam/README.md)
+Previous: [#937 fix(city): spot shots stand on the sidewalk, square to the door, clear of poles](../../2026-W51/pr-937-fix-city-spot-shots-stand-on-the-sidewal/README.md) | Next: [#863 feat(city): flash mob and celebrity sighting as joinable city events](../../2026-W51/pr-863-feat-city-flash-mob-and-celebrity-sighti/README.md)
 
 ## What this PR did
 
