@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#940 fix(speedway): ride cars and the chase camera on the banked road](https://github.com/dpologdvinity/daydaze/pull/940)
+
+Merged 2026-12-20 07:05 UTC. [1 screenshot](pr-940-fix-speedway-ride-cars-and-the-chase-cam/README.md)
+
+<a href="pr-940-fix-speedway-ride-cars-and-the-chase-cam/"><img src="pr-940-fix-speedway-ride-cars-and-the-chase-cam/speedway-grid.jpg" alt="speedway-grid.jpg"></a>
+
 ## [#862 feat(events): game-show night with a buzzer-and-wheel round](https://github.com/dpologdvinity/daydaze/pull/862)
 
 Merged 2026-12-20 06:19 UTC. [6 screenshots](pr-862-feat-events-game-show-night-with-a-buzze/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 06:12 UTC. [6 screenshots](pr-953-feat-city-cop-career-precinc
 
 Merged 2026-12-20 02:11 UTC. [1 screenshot](pr-869-fix-city-give-each-storefront-bay-its-ow/README.md)
 
-<a href="pr-869-fix-city-give-each-storefront-bay-its-ow/"><img src="pr-869-fix-city-give-each-storefront-bay-its-ow/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-869-fix-city-give-each-storefront-bay-its-ow/"><img src="pr-869-fix-city-give-each-storefront-bay-its-ow/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#810 feat(city): plan-box stand-ins beyond the low tier's facade radius](https://github.com/dpologdvinity/daydaze/pull/810)
 
