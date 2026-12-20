@@ -1,0 +1,5 @@
+Adds a development-only Character Lab linked from the wardrobe (`/?lab=character`). The standalone studio reuses the game's actual avatar and supports fitting hair, clothes, independent jewelry slots, and local GLBs with move/rotate/resize handles and numeric controls; color, transparency and material editing; body/face proportions and bone scaling; motion previews; undo/redo; named presets; settings import/export; and screenshots.
+
+**Save to code** validates and writes only `src/client/avatar/appearance.json`, with revision checks. The game renderer consumes the asset overrides and proportion baselines. Imported files remain local, with fitting settings in exports, until they go through the normal asset pipeline. The studio UI and writer are excluded from production.
+
+Instructions are in the lab's **How to use** panel and `docs/character-lab.md`.

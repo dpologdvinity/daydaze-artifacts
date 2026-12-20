@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#982 feat(avatar): add a visual character appearance editor](https://github.com/dpologdvinity/daydaze/pull/982)
+
+Merged 2026-12-20 23:33 UTC. [6 screenshots](pr-982-feat-avatar-add-a-visual-character-appea/README.md)
+
+<a href="pr-982-feat-avatar-add-a-visual-character-appea/"><img src="pr-982-feat-avatar-add-a-visual-character-appea/closet-glasses.jpg" alt="closet-glasses.jpg"></a>
+
 ## [#864 feat(net): derive the venue from position for presence, visits and panels (#668)](https://github.com/dpologdvinity/daydaze/pull/864)
 
 Merged 2026-12-20 23:30 UTC. [4 screenshots](pr-864-feat-net-derive-the-venue-from-position/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 16:37 UTC. [6 screenshots](pr-1010-feat-art-add-meshy-decor-to
 
 Merged 2026-12-20 14:55 UTC. [6 screenshots](pr-1007-feat-art-add-meshy-decor-to-east-distric/README.md)
 
-<a href="pr-1007-feat-art-add-meshy-decor-to-east-distric/"><img src="pr-1007-feat-art-add-meshy-decor-to-east-distric/east-district-finial-far.jpg" alt="east-district-finial-far.jpg"></a>
+<a href="pr-1007-feat-art-add-meshy-decor-to-east-distric/"><img src="pr-1007-feat-art-add-meshy-decor-to-east-distric/east-district-finial-far.jpg" width="320" alt="east-district-finial-far.jpg"></a>
 
 ## [#1004 feat(art): add Meshy decor to Little Manila venues (Kamayan Hall, Halo-Halo Haus, Purple Pandesal)](https://github.com/dpologdvinity/daydaze/pull/1004)
 

@@ -6,7 +6,7 @@ Merged 2026-12-20 23:30 UTC as `ad8282d`. [All weeks](../../../README.md)
 
 Issues: [#668](https://github.com/dpologdvinity/daydaze/issues/668)
 
-Previous: [#1010 feat(art): add Meshy decor to skyline A (Arcade Square, Glass Tower, Museum, Exchange Block)](../../2026-W51/pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/README.md)
+Previous: [#1010 feat(art): add Meshy decor to skyline A (Arcade Square, Glass Tower, Museum, Exchange Block)](../../2026-W51/pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/README.md) | Next: [#982 feat(avatar): add a visual character appearance editor](../../2026-W51/pr-982-feat-avatar-add-a-visual-character-appea/README.md)
 
 ## What this PR did
 

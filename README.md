@@ -8,10 +8,16 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 24 |
+| [2026-W51](shots/2026-W51/) | 25 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#982 feat(avatar): add a visual character appearance editor](https://github.com/dpologdvinity/daydaze/pull/982)
+
+Merged 2026-12-20 23:33 UTC
+
+<a href="shots/2026-W51/pr-982-feat-avatar-add-a-visual-character-appea/"><img src="shots/2026-W51/pr-982-feat-avatar-add-a-visual-character-appea/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>
 
 ### [#864 feat(net): derive the venue from position for presence, visits and panels (#668)](https://github.com/dpologdvinity/daydaze/pull/864)
 
@@ -66,9 +72,3 @@ Merged 2026-12-20 07:35 UTC
 Merged 2026-12-20 07:05 UTC
 
 <a href="shots/2026-W51/pr-940-fix-speedway-ride-cars-and-the-chase-cam/"><img src="shots/2026-W51/pr-940-fix-speedway-ride-cars-and-the-chase-cam/speedway-grid.jpg" width="320" alt="speedway-grid.jpg"></a>
-
-### [#863 feat(city): flash mob and celebrity sighting as joinable city events](https://github.com/dpologdvinity/daydaze/pull/863)
-
-Merged 2026-12-20 06:56 UTC
-
-<a href="shots/2026-W51/pr-863-feat-city-flash-mob-and-celebrity-sighti/"><img src="shots/2026-W51/pr-863-feat-city-flash-mob-and-celebrity-sighti/city-celebrity.jpg" width="320" alt="city-celebrity.jpg"></a>
