@@ -1,0 +1,3 @@
+Every storefront window showed the same CLOSED sign and shelf. The shop glass vertex color's blue channel (which the shader hashes to pick one of ten photographed interiors in the atlas) was always 0, so every bay hashed to the same cells. `paneTint` now takes a per-bay photo key (blue), and the shader hashes it unquantized (the color is linearized, so the old `floor(b*50)` would have collapsed most keys).
+
+Closes [#795](https://github.com/dpologdvinity/daydaze/issues/795)

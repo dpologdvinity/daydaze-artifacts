@@ -8,10 +8,16 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 9 |
+| [2026-W51](shots/2026-W51/) | 10 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#869 fix(city): give each storefront bay its own shop interior photo](https://github.com/dpologdvinity/daydaze/pull/869)
+
+Merged 2026-12-20 02:11 UTC
+
+<a href="shots/2026-W51/pr-869-fix-city-give-each-storefront-bay-its-ow/"><img src="shots/2026-W51/pr-869-fix-city-give-each-storefront-bay-its-ow/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#810 feat(city): plan-box stand-ins beyond the low tier's facade radius](https://github.com/dpologdvinity/daydaze/pull/810)
 
@@ -66,9 +72,3 @@ Merged 2026-12-15 04:12 UTC
 Merged 2026-12-15 03:10 UTC
 
 <a href="shots/2026-W51/pr-754-feat-debug-dose-buttons-strain-picker-an/"><img src="shots/2026-W51/pr-754-feat-debug-dose-buttons-strain-picker-an/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
-
-### [#768 feat(city): real city facades, rebuilt rooms and walk-in interiors](https://github.com/dpologdvinity/daydaze/pull/768)
-
-Merged 2026-12-13 08:29 UTC
-
-<a href="shots/2026-W50/pr-768-feat-city-real-city-facades-rebuilt-room/"><img src="shots/2026-W50/pr-768-feat-city-real-city-facades-rebuilt-room/arcade-bar.jpg" width="320" alt="arcade-bar.jpg"></a>

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#869 fix(city): give each storefront bay its own shop interior photo](https://github.com/dpologdvinity/daydaze/pull/869)
+
+Merged 2026-12-20 02:11 UTC. [1 screenshot](pr-869-fix-city-give-each-storefront-bay-its-ow/README.md)
+
+<a href="pr-869-fix-city-give-each-storefront-bay-its-ow/"><img src="pr-869-fix-city-give-each-storefront-bay-its-ow/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#810 feat(city): plan-box stand-ins beyond the low tier's facade radius](https://github.com/dpologdvinity/daydaze/pull/810)
 
 Merged 2026-12-17 01:20 UTC. [1 screenshot](pr-810-feat-city-plan-box-stand-ins-beyond-the/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-16 19:47 UTC. [1 screenshot](pr-825-fix-camera-keep-the-city-s-wi
 
 Merged 2026-12-16 10:34 UTC. [6 screenshots](pr-819-feat-ui-horizontal-action-bar-more-popov/README.md)
 
-<a href="pr-819-feat-ui-horizontal-action-bar-more-popov/"><img src="pr-819-feat-ui-horizontal-action-bar-more-popov/hud-city.jpg" alt="hud-city.jpg"></a>
+<a href="pr-819-feat-ui-horizontal-action-bar-more-popov/"><img src="pr-819-feat-ui-horizontal-action-bar-more-popov/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
 
 ## [#816 feat(ui): venue card, top-right cluster and the tile Menu](https://github.com/dpologdvinity/daydaze/pull/816)
 

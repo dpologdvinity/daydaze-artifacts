@@ -6,7 +6,7 @@ Merged 2026-12-17 01:20 UTC as `4266eee`. [All weeks](../../../README.md)
 
 Issues: [#666](https://github.com/dpologdvinity/daydaze/issues/666), [#797](https://github.com/dpologdvinity/daydaze/issues/797)
 
-Previous: [#825 fix(camera): keep the city's wide shot on the player, not the plaza](../../2026-W51/pr-825-fix-camera-keep-the-city-s-wide-shot-on/README.md)
+Previous: [#825 fix(camera): keep the city's wide shot on the player, not the plaza](../../2026-W51/pr-825-fix-camera-keep-the-city-s-wide-shot-on/README.md) | Next: [#869 fix(city): give each storefront bay its own shop interior photo](../../2026-W51/pr-869-fix-city-give-each-storefront-bay-its-ow/README.md)
 
 ## What this PR did
 
