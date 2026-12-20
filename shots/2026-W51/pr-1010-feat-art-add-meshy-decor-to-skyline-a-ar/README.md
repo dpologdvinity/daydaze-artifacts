@@ -6,7 +6,7 @@ Merged 2026-12-20 16:37 UTC as `b2f56df`. [All weeks](../../../README.md)
 
 Issues: [#920](https://github.com/dpologdvinity/daydaze/issues/920), [#921](https://github.com/dpologdvinity/daydaze/issues/921), [#922](https://github.com/dpologdvinity/daydaze/issues/922), [#923](https://github.com/dpologdvinity/daydaze/issues/923)
 
-Previous: [#1007 feat(art): add Meshy decor to East District streets (market street, plaza, gate, roofline)](../../2026-W51/pr-1007-feat-art-add-meshy-decor-to-east-distric/README.md)
+Previous: [#1007 feat(art): add Meshy decor to East District streets (market street, plaza, gate, roofline)](../../2026-W51/pr-1007-feat-art-add-meshy-decor-to-east-distric/README.md) | Next: [#864 feat(net): derive the venue from position for presence, visits and panels (#668)](../../2026-W51/pr-864-feat-net-derive-the-venue-from-position/README.md)
 
 ## What this PR did
 

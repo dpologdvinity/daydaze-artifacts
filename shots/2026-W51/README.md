@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#864 feat(net): derive the venue from position for presence, visits and panels (#668)](https://github.com/dpologdvinity/daydaze/pull/864)
+
+Merged 2026-12-20 23:30 UTC. [4 screenshots](pr-864-feat-net-derive-the-venue-from-position/README.md)
+
+<a href="pr-864-feat-net-derive-the-venue-from-position/"><img src="pr-864-feat-net-derive-the-venue-from-position/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1010 feat(art): add Meshy decor to skyline A (Arcade Square, Glass Tower, Museum, Exchange Block)](https://github.com/dpologdvinity/daydaze/pull/1010)
 
 Merged 2026-12-20 16:37 UTC. [6 screenshots](pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-20 14:55 UTC. [6 screenshots](pr-1007-feat-art-add-meshy-decor-to
 
 Merged 2026-12-20 12:21 UTC. [6 screenshots](pr-1004-feat-art-add-meshy-decor-to-little-manil/README.md)
 
-<a href="pr-1004-feat-art-add-meshy-decor-to-little-manil/"><img src="pr-1004-feat-art-add-meshy-decor-to-little-manil/halo-halo-haus-crown.jpg" alt="halo-halo-haus-crown.jpg"></a>
+<a href="pr-1004-feat-art-add-meshy-decor-to-little-manil/"><img src="pr-1004-feat-art-add-meshy-decor-to-little-manil/halo-halo-haus-crown.jpg" width="320" alt="halo-halo-haus-crown.jpg"></a>
 
 ## [#997 feat(city): blackout and storm as city events](https://github.com/dpologdvinity/daydaze/pull/997)
 

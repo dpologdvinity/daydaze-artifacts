@@ -8,10 +8,16 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W51](shots/2026-W51/) | 23 |
+| [2026-W51](shots/2026-W51/) | 24 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#864 feat(net): derive the venue from position for presence, visits and panels (#668)](https://github.com/dpologdvinity/daydaze/pull/864)
+
+Merged 2026-12-20 23:30 UTC
+
+<a href="shots/2026-W51/pr-864-feat-net-derive-the-venue-from-position/"><img src="shots/2026-W51/pr-864-feat-net-derive-the-venue-from-position/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1010 feat(art): add Meshy decor to skyline A (Arcade Square, Glass Tower, Museum, Exchange Block)](https://github.com/dpologdvinity/daydaze/pull/1010)
 
@@ -66,9 +72,3 @@ Merged 2026-12-20 07:05 UTC
 Merged 2026-12-20 06:56 UTC
 
 <a href="shots/2026-W51/pr-863-feat-city-flash-mob-and-celebrity-sighti/"><img src="shots/2026-W51/pr-863-feat-city-flash-mob-and-celebrity-sighti/city-celebrity.jpg" width="320" alt="city-celebrity.jpg"></a>
-
-### [#874 feat(city): the Arts District shops, gallery, museum, aquarium and dealership are walk-ins](https://github.com/dpologdvinity/daydaze/pull/874)
-
-Merged 2026-12-20 06:55 UTC
-
-<a href="shots/2026-W51/pr-874-feat-city-the-arts-district-shops-galler/"><img src="shots/2026-W51/pr-874-feat-city-the-arts-district-shops-galler/aquarium.jpg" width="320" alt="aquarium.jpg"></a>
