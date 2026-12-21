@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1181 feat(shop): list every shoe in the dev dressing room](https://github.com/dpologdvinity/daydaze/pull/1181)
+
+Merged 2026-12-21 22:40 UTC. [1 screenshot](pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/README.md)
+
+<a href="pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/"><img src="pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/shop-panel.jpg" alt="shop-panel.jpg"></a>
+
 ## [#1178 fix(avatar): hide the skin a garment covers instead of sinking the body](https://github.com/dpologdvinity/daydaze/pull/1178)
 
 Merged 2026-12-21 22:33 UTC. [5 screenshots](pr-1178-fix-avatar-hide-the-skin-a-garment-cover/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 22:05 UTC. [1 screenshot](pr-1175-fix-avatar-level-the-dressin
 
 Merged 2026-12-21 20:40 UTC. [1 screenshot](pr-1163-feat-avatar-rebuild-the-makehuman-braids/README.md)
 
-<a href="pr-1163-feat-avatar-rebuild-the-makehuman-braids/"><img src="pr-1163-feat-avatar-rebuild-the-makehuman-braids/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1163-feat-avatar-rebuild-the-makehuman-braids/"><img src="pr-1163-feat-avatar-rebuild-the-makehuman-braids/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1161 feat(avatar): keep a refit hair's own textures; hime-cut and straight-bangs at full detail](https://github.com/dpologdvinity/daydaze/pull/1161)
 

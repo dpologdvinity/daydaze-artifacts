@@ -6,7 +6,7 @@ Merged 2026-12-21 22:33 UTC as `b38f87f`. [All weeks](../../../README.md)
 
 Issues: [#1100](https://github.com/dpologdvinity/daydaze/issues/1100)
 
-Previous: [#1175 fix(avatar): level the dressing-room doll's head so the face shows](../../2026-W52/pr-1175-fix-avatar-level-the-dressing-room-doll/README.md)
+Previous: [#1175 fix(avatar): level the dressing-room doll's head so the face shows](../../2026-W52/pr-1175-fix-avatar-level-the-dressing-room-doll/README.md) | Next: [#1181 feat(shop): list every shoe in the dev dressing room](../../2026-W52/pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/README.md)
 
 ## What this PR did
 

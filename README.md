@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 21 |
+| [2026-W52](shots/2026-W52/) | 22 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1181 feat(shop): list every shoe in the dev dressing room](https://github.com/dpologdvinity/daydaze/pull/1181)
+
+Merged 2026-12-21 22:40 UTC
+
+<a href="shots/2026-W52/pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/"><img src="shots/2026-W52/pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/shop-panel.jpg" width="320" alt="shop-panel.jpg"></a>
 
 ### [#1178 fix(avatar): hide the skin a garment covers instead of sinking the body](https://github.com/dpologdvinity/daydaze/pull/1178)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 11:01 UTC
 Merged 2026-12-21 10:48 UTC
 
 <a href="shots/2026-W52/pr-1110-fix-avatar-hold-the-dressing-room-doll-s/"><img src="shots/2026-W52/pr-1110-fix-avatar-hold-the-dressing-room-doll-s/plaza.jpg" width="320" alt="plaza.jpg"></a>
-
-### [#827 feat(ui): adopt shared panel, sheet and card frames](https://github.com/dpologdvinity/daydaze/pull/827)
-
-Merged 2026-12-21 07:22 UTC
-
-<a href="shots/2026-W52/pr-827-feat-ui-adopt-shared-panel-sheet-and-car/"><img src="shots/2026-W52/pr-827-feat-ui-adopt-shared-panel-sheet-and-car/city-day.jpg" width="320" alt="city-day.jpg"></a>
