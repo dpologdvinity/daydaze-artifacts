@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 5 |
+| [2026-W52](shots/2026-W52/) | 6 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1099 fix(city): pin the clock in the dev panel storm skip test](https://github.com/dpologdvinity/daydaze/pull/1099)
+
+Merged 2026-12-21 05:37 UTC
+
+<a href="shots/2026-W52/pr-1099-fix-city-pin-the-clock-in-the-dev-panel/"><img src="shots/2026-W52/pr-1099-fix-city-pin-the-clock-in-the-dev-panel/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1101 fix(ui): zoom the closet camera on the head for the hair tab](https://github.com/dpologdvinity/daydaze/pull/1101)
 
@@ -67,9 +73,3 @@ Merged 2026-12-20 23:33 UTC
 Merged 2026-12-20 23:30 UTC
 
 <a href="shots/2026-W51/pr-864-feat-net-derive-the-venue-from-position/"><img src="shots/2026-W51/pr-864-feat-net-derive-the-venue-from-position/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1010 feat(art): add Meshy decor to skyline A (Arcade Square, Glass Tower, Museum, Exchange Block)](https://github.com/dpologdvinity/daydaze/pull/1010)
-
-Merged 2026-12-20 16:37 UTC
-
-<a href="shots/2026-W51/pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/"><img src="shots/2026-W51/pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/arcade-square-bay.jpg" width="320" alt="arcade-square-bay.jpg"></a>

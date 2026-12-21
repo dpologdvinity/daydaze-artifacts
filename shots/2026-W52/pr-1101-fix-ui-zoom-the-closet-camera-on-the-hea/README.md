@@ -6,7 +6,7 @@ Merged 2026-12-21 05:34 UTC as `c943956`. [All weeks](../../../README.md)
 
 Issues: [#1113](https://github.com/dpologdvinity/daydaze/issues/1113)
 
-Previous: [#1021 feat(art): land the remaining Meshy venue decor together](../../2026-W52/pr-1021-feat-art-land-the-remaining-meshy-venue/README.md)
+Previous: [#1021 feat(art): land the remaining Meshy venue decor together](../../2026-W52/pr-1021-feat-art-land-the-remaining-meshy-venue/README.md) | Next: [#1099 fix(city): pin the clock in the dev panel storm skip test](../../2026-W52/pr-1099-fix-city-pin-the-clock-in-the-dev-panel/README.md)
 
 ## What this PR did
 

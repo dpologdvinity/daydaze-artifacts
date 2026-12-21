@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1099 fix(city): pin the clock in the dev panel storm skip test](https://github.com/dpologdvinity/daydaze/pull/1099)
+
+Merged 2026-12-21 05:37 UTC. [1 screenshot](pr-1099-fix-city-pin-the-clock-in-the-dev-panel/README.md)
+
+<a href="pr-1099-fix-city-pin-the-clock-in-the-dev-panel/"><img src="pr-1099-fix-city-pin-the-clock-in-the-dev-panel/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1101 fix(ui): zoom the closet camera on the head for the hair tab](https://github.com/dpologdvinity/daydaze/pull/1101)
 
 Merged 2026-12-21 05:34 UTC. [6 screenshots](pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 04:19 UTC. [6 screenshots](pr-1021-feat-art-land-the-remaining
 
 Merged 2026-12-21 03:01 UTC. [1 screenshot](pr-1059-fix-ci-attach-spot-shots-to-prs-that-cha/README.md)
 
-<a href="pr-1059-fix-ci-attach-spot-shots-to-prs-that-cha/"><img src="pr-1059-fix-ci-attach-spot-shots-to-prs-that-cha/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1059-fix-ci-attach-spot-shots-to-prs-that-cha/"><img src="pr-1059-fix-ci-attach-spot-shots-to-prs-that-cha/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1060 fix(city): hide moving traffic in still spot shots](https://github.com/dpologdvinity/daydaze/pull/1060)
 
