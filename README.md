@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 9 |
+| [2026-W52](shots/2026-W52/) | 10 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1083 feat(net): Go to friend lands inside walk-in venues, with a two-player online test](https://github.com/dpologdvinity/daydaze/pull/1083)
+
+Merged 2026-12-21 06:40 UTC
+
+<a href="shots/2026-W52/pr-1083-feat-net-go-to-friend-lands-inside-walk/"><img src="shots/2026-W52/pr-1083-feat-net-go-to-friend-lands-inside-walk/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1003 test(e2e): the museum tour and seal show keep the camera by the venue in the city](https://github.com/dpologdvinity/daydaze/pull/1003)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 02:17 UTC
 Merged 2026-12-21 00:51 UTC
 
 <a href="shots/2026-W52/pr-1000-fix-city-keep-spot-shots-clear-of-regula/"><img src="shots/2026-W52/pr-1000-fix-city-keep-spot-shots-clear-of-regula/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#981 fix(city): fix speckled shop glass and repeat photos from #869](https://github.com/dpologdvinity/daydaze/pull/981)
-
-Merged 2026-12-20 23:42 UTC
-
-<a href="shots/2026-W51/pr-981-fix-city-fix-speckled-shop-glass-and-rep/"><img src="shots/2026-W51/pr-981-fix-city-fix-speckled-shop-glass-and-rep/city-day.jpg" width="320" alt="city-day.jpg"></a>

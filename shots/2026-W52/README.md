@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1083 feat(net): Go to friend lands inside walk-in venues, with a two-player online test](https://github.com/dpologdvinity/daydaze/pull/1083)
+
+Merged 2026-12-21 06:40 UTC. [4 screenshots](pr-1083-feat-net-go-to-friend-lands-inside-walk/README.md)
+
+<a href="pr-1083-feat-net-go-to-friend-lands-inside-walk/"><img src="pr-1083-feat-net-go-to-friend-lands-inside-walk/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1003 test(e2e): the museum tour and seal show keep the camera by the venue in the city](https://github.com/dpologdvinity/daydaze/pull/1003)
 
 Merged 2026-12-21 06:36 UTC. [1 screenshot](pr-1003-test-e2e-the-museum-tour-and-seal-show-k/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 06:16 UTC. [1 screenshot](pr-1076-fix-city-keep-spot-shots-cle
 
 Merged 2026-12-21 05:52 UTC. [1 screenshot](pr-1096-fix-ui-peer-card-is-clipped-at-the-right/README.md)
 
-<a href="pr-1096-fix-ui-peer-card-is-clipped-at-the-right/"><img src="pr-1096-fix-ui-peer-card-is-clipped-at-the-right/hud-city.jpg" alt="hud-city.jpg"></a>
+<a href="pr-1096-fix-ui-peer-card-is-clipped-at-the-right/"><img src="pr-1096-fix-ui-peer-card-is-clipped-at-the-right/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
 
 ## [#1099 fix(city): pin the clock in the dev panel storm skip test](https://github.com/dpologdvinity/daydaze/pull/1099)
 

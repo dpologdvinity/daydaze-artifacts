@@ -6,7 +6,7 @@ Merged 2026-12-21 06:36 UTC as `96c6006`. [All weeks](../../../README.md)
 
 Issues: [#671](https://github.com/dpologdvinity/daydaze/issues/671), [#1077](https://github.com/dpologdvinity/daydaze/issues/1077)
 
-Previous: [#1076 fix(city): keep spot shots clear of corner street-name poles and street props](../../2026-W52/pr-1076-fix-city-keep-spot-shots-clear-of-corner/README.md)
+Previous: [#1076 fix(city): keep spot shots clear of corner street-name poles and street props](../../2026-W52/pr-1076-fix-city-keep-spot-shots-clear-of-corner/README.md) | Next: [#1083 feat(net): Go to friend lands inside walk-in venues, with a two-player online test](../../2026-W52/pr-1083-feat-net-go-to-friend-lands-inside-walk/README.md)
 
 ## What this PR did
 
