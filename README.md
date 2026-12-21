@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 22 |
+| [2026-W52](shots/2026-W52/) | 23 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1180 feat(avatar): pan the dressing room and character lab views with the arrow keys](https://github.com/dpologdvinity/daydaze/pull/1180)
+
+Merged 2026-12-21 22:43 UTC
+
+<a href="shots/2026-W52/pr-1180-feat-avatar-pan-the-dressing-room-and-ch/"><img src="shots/2026-W52/pr-1180-feat-avatar-pan-the-dressing-room-and-ch/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>
 
 ### [#1181 feat(shop): list every shoe in the dev dressing room](https://github.com/dpologdvinity/daydaze/pull/1181)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 11:45 UTC
 Merged 2026-12-21 11:01 UTC
 
 <a href="shots/2026-W52/pr-945-perf-city-price-the-meshy-street-props-i/"><img src="shots/2026-W52/pr-945-perf-city-price-the-meshy-street-props-i/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1110 fix(avatar): hold the dressing-room doll still](https://github.com/dpologdvinity/daydaze/pull/1110)
-
-Merged 2026-12-21 10:48 UTC
-
-<a href="shots/2026-W52/pr-1110-fix-avatar-hold-the-dressing-room-doll-s/"><img src="shots/2026-W52/pr-1110-fix-avatar-hold-the-dressing-room-doll-s/plaza.jpg" width="320" alt="plaza.jpg"></a>

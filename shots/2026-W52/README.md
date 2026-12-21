@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1180 feat(avatar): pan the dressing room and character lab views with the arrow keys](https://github.com/dpologdvinity/daydaze/pull/1180)
+
+Merged 2026-12-21 22:43 UTC. [3 screenshots](pr-1180-feat-avatar-pan-the-dressing-room-and-ch/README.md)
+
+<a href="pr-1180-feat-avatar-pan-the-dressing-room-and-ch/"><img src="pr-1180-feat-avatar-pan-the-dressing-room-and-ch/closet-mirror.jpg" alt="closet-mirror.jpg"></a>
+
 ## [#1181 feat(shop): list every shoe in the dev dressing room](https://github.com/dpologdvinity/daydaze/pull/1181)
 
 Merged 2026-12-21 22:40 UTC. [1 screenshot](pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 22:33 UTC. [5 screenshots](pr-1178-fix-avatar-hide-the-skin-a-
 
 Merged 2026-12-21 22:05 UTC. [1 screenshot](pr-1175-fix-avatar-level-the-dressing-room-doll/README.md)
 
-<a href="pr-1175-fix-avatar-level-the-dressing-room-doll/"><img src="pr-1175-fix-avatar-level-the-dressing-room-doll/plaza.jpg" alt="plaza.jpg"></a>
+<a href="pr-1175-fix-avatar-level-the-dressing-room-doll/"><img src="pr-1175-fix-avatar-level-the-dressing-room-doll/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ## [#1163 feat(avatar): rebuild the MakeHuman braids and culturalibre hair with their own textures](https://github.com/dpologdvinity/daydaze/pull/1163)
 

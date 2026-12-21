@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1181
 
 Merged 2026-12-21 22:40 UTC as `9fcea78`. [All weeks](../../../README.md)
 
-Previous: [#1178 fix(avatar): hide the skin a garment covers instead of sinking the body](../../2026-W52/pr-1178-fix-avatar-hide-the-skin-a-garment-cover/README.md)
+Previous: [#1178 fix(avatar): hide the skin a garment covers instead of sinking the body](../../2026-W52/pr-1178-fix-avatar-hide-the-skin-a-garment-cover/README.md) | Next: [#1180 feat(avatar): pan the dressing room and character lab views with the arrow keys](../../2026-W52/pr-1180-feat-avatar-pan-the-dressing-room-and-ch/README.md)
 
 ## What this PR did
 
