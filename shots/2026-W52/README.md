@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1021 feat(art): land the remaining Meshy venue decor together](https://github.com/dpologdvinity/daydaze/pull/1021)
+
+Merged 2026-12-21 04:19 UTC. [6 screenshots](pr-1021-feat-art-land-the-remaining-meshy-venue/README.md)
+
+<a href="pr-1021-feat-art-land-the-remaining-meshy-venue/"><img src="pr-1021-feat-art-land-the-remaining-meshy-venue/back-room-fireplace.jpg" alt="back-room-fireplace.jpg"></a>
+
 ## [#1059 fix(ci): attach spot shots to PRs that change spot placement](https://github.com/dpologdvinity/daydaze/pull/1059)
 
 Merged 2026-12-21 03:01 UTC. [1 screenshot](pr-1059-fix-ci-attach-spot-shots-to-prs-that-cha/README.md)
@@ -18,4 +24,4 @@ Merged 2026-12-21 02:17 UTC. [1 screenshot](pr-1060-fix-city-hide-moving-traffic
 
 Merged 2026-12-21 00:51 UTC. [1 screenshot](pr-1000-fix-city-keep-spot-shots-clear-of-regula/README.md)
 
-<a href="pr-1000-fix-city-keep-spot-shots-clear-of-regula/"><img src="pr-1000-fix-city-keep-spot-shots-clear-of-regula/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1000-fix-city-keep-spot-shots-clear-of-regula/"><img src="pr-1000-fix-city-keep-spot-shots-clear-of-regula/city-day.jpg" width="320" alt="city-day.jpg"></a>

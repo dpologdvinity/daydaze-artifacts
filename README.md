@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 3 |
+| [2026-W52](shots/2026-W52/) | 4 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1021 feat(art): land the remaining Meshy venue decor together](https://github.com/dpologdvinity/daydaze/pull/1021)
+
+Merged 2026-12-21 04:19 UTC
+
+<a href="shots/2026-W52/pr-1021-feat-art-land-the-remaining-meshy-venue/"><img src="shots/2026-W52/pr-1021-feat-art-land-the-remaining-meshy-venue/back-room-fireplace.jpg" width="320" alt="back-room-fireplace.jpg"></a>
 
 ### [#1059 fix(ci): attach spot shots to PRs that change spot placement](https://github.com/dpologdvinity/daydaze/pull/1059)
 
@@ -67,9 +73,3 @@ Merged 2026-12-20 16:37 UTC
 Merged 2026-12-20 14:55 UTC
 
 <a href="shots/2026-W51/pr-1007-feat-art-add-meshy-decor-to-east-distric/"><img src="shots/2026-W51/pr-1007-feat-art-add-meshy-decor-to-east-distric/east-district-finial-far.jpg" width="320" alt="east-district-finial-far.jpg"></a>
-
-### [#1004 feat(art): add Meshy decor to Little Manila venues (Kamayan Hall, Halo-Halo Haus, Purple Pandesal)](https://github.com/dpologdvinity/daydaze/pull/1004)
-
-Merged 2026-12-20 12:21 UTC
-
-<a href="shots/2026-W51/pr-1004-feat-art-add-meshy-decor-to-little-manil/"><img src="shots/2026-W51/pr-1004-feat-art-add-meshy-decor-to-little-manil/halo-halo-haus-crown.jpg" width="320" alt="halo-halo-haus-crown.jpg"></a>

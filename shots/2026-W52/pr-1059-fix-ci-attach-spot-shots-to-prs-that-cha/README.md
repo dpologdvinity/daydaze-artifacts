@@ -6,7 +6,7 @@ Merged 2026-12-21 03:01 UTC as `43333e7`. [All weeks](../../../README.md)
 
 Issues: [#1042](https://github.com/dpologdvinity/daydaze/issues/1042)
 
-Previous: [#1060 fix(city): hide moving traffic in still spot shots](../../2026-W52/pr-1060-fix-city-hide-moving-traffic-in-still-sp/README.md)
+Previous: [#1060 fix(city): hide moving traffic in still spot shots](../../2026-W52/pr-1060-fix-city-hide-moving-traffic-in-still-sp/README.md) | Next: [#1021 feat(art): land the remaining Meshy venue decor together](../../2026-W52/pr-1021-feat-art-land-the-remaining-meshy-venue/README.md)
 
 ## What this PR did
 
