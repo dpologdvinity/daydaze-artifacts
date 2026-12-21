@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/979
 
 Merged 2026-12-21 07:13 UTC as `8bdebeb`. [All weeks](../../../README.md)
 
-Previous: [#1083 feat(net): Go to friend lands inside walk-in venues, with a two-player online test](../../2026-W52/pr-1083-feat-net-go-to-friend-lands-inside-walk/README.md)
+Previous: [#1083 feat(net): Go to friend lands inside walk-in venues, with a two-player online test](../../2026-W52/pr-1083-feat-net-go-to-friend-lands-inside-walk/README.md) | Next: [#827 feat(ui): adopt shared panel, sheet and card frames](../../2026-W52/pr-827-feat-ui-adopt-shared-panel-sheet-and-car/README.md)
 
 ## What this PR did
 

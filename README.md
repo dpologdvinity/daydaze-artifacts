@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 11 |
+| [2026-W52](shots/2026-W52/) | 12 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#827 feat(ui): adopt shared panel, sheet and card frames](https://github.com/dpologdvinity/daydaze/pull/827)
+
+Merged 2026-12-21 07:22 UTC
+
+<a href="shots/2026-W52/pr-827-feat-ui-adopt-shared-panel-sheet-and-car/"><img src="shots/2026-W52/pr-827-feat-ui-adopt-shared-panel-sheet-and-car/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#979 feat(avatar): save and restore named character looks](https://github.com/dpologdvinity/daydaze/pull/979)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 04:19 UTC
 Merged 2026-12-21 03:01 UTC
 
 <a href="shots/2026-W52/pr-1059-fix-ci-attach-spot-shots-to-prs-that-cha/"><img src="shots/2026-W52/pr-1059-fix-ci-attach-spot-shots-to-prs-that-cha/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1060 fix(city): hide moving traffic in still spot shots](https://github.com/dpologdvinity/daydaze/pull/1060)
-
-Merged 2026-12-21 02:17 UTC
-
-<a href="shots/2026-W52/pr-1060-fix-city-hide-moving-traffic-in-still-sp/"><img src="shots/2026-W52/pr-1060-fix-city-hide-moving-traffic-in-still-sp/city-day.jpg" width="320" alt="city-day.jpg"></a>

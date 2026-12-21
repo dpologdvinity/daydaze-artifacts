@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#827 feat(ui): adopt shared panel, sheet and card frames](https://github.com/dpologdvinity/daydaze/pull/827)
+
+Merged 2026-12-21 07:22 UTC. [6 screenshots](pr-827-feat-ui-adopt-shared-panel-sheet-and-car/README.md)
+
+<a href="pr-827-feat-ui-adopt-shared-panel-sheet-and-car/"><img src="pr-827-feat-ui-adopt-shared-panel-sheet-and-car/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#979 feat(avatar): save and restore named character looks](https://github.com/dpologdvinity/daydaze/pull/979)
 
 Merged 2026-12-21 07:13 UTC. [6 screenshots](pr-979-feat-avatar-save-and-restore-named-chara/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 06:40 UTC. [4 screenshots](pr-1083-feat-net-go-to-friend-lands
 
 Merged 2026-12-21 06:36 UTC. [1 screenshot](pr-1003-test-e2e-the-museum-tour-and-seal-show-k/README.md)
 
-<a href="pr-1003-test-e2e-the-museum-tour-and-seal-show-k/"><img src="pr-1003-test-e2e-the-museum-tour-and-seal-show-k/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1003-test-e2e-the-museum-tour-and-seal-show-k/"><img src="pr-1003-test-e2e-the-museum-tour-and-seal-show-k/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1076 fix(city): keep spot shots clear of corner street-name poles and street props](https://github.com/dpologdvinity/daydaze/pull/1076)
 
