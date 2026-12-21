@@ -6,7 +6,7 @@ Merged 2026-12-21 06:16 UTC as `d09d5fa`. [All weeks](../../../README.md)
 
 Issues: [#1044](https://github.com/dpologdvinity/daydaze/issues/1044)
 
-Previous: [#1096 fix(ui): peer card is clipped at the right edge of a 1280px viewport](../../2026-W52/pr-1096-fix-ui-peer-card-is-clipped-at-the-right/README.md)
+Previous: [#1096 fix(ui): peer card is clipped at the right edge of a 1280px viewport](../../2026-W52/pr-1096-fix-ui-peer-card-is-clipped-at-the-right/README.md) | Next: [#1003 test(e2e): the museum tour and seal show keep the camera by the venue in the city](../../2026-W52/pr-1003-test-e2e-the-museum-tour-and-seal-show-k/README.md)
 
 ## What this PR did
 

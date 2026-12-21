@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1003 test(e2e): the museum tour and seal show keep the camera by the venue in the city](https://github.com/dpologdvinity/daydaze/pull/1003)
+
+Merged 2026-12-21 06:36 UTC. [1 screenshot](pr-1003-test-e2e-the-museum-tour-and-seal-show-k/README.md)
+
+<a href="pr-1003-test-e2e-the-museum-tour-and-seal-show-k/"><img src="pr-1003-test-e2e-the-museum-tour-and-seal-show-k/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1076 fix(city): keep spot shots clear of corner street-name poles and street props](https://github.com/dpologdvinity/daydaze/pull/1076)
 
 Merged 2026-12-21 06:16 UTC. [1 screenshot](pr-1076-fix-city-keep-spot-shots-clear-of-corner/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 05:52 UTC. [1 screenshot](pr-1096-fix-ui-peer-card-is-clipped-
 
 Merged 2026-12-21 05:37 UTC. [1 screenshot](pr-1099-fix-city-pin-the-clock-in-the-dev-panel/README.md)
 
-<a href="pr-1099-fix-city-pin-the-clock-in-the-dev-panel/"><img src="pr-1099-fix-city-pin-the-clock-in-the-dev-panel/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1099-fix-city-pin-the-clock-in-the-dev-panel/"><img src="pr-1099-fix-city-pin-the-clock-in-the-dev-panel/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1101 fix(ui): zoom the closet camera on the head for the hair tab](https://github.com/dpologdvinity/daydaze/pull/1101)
 
