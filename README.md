@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 7 |
+| [2026-W52](shots/2026-W52/) | 8 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1076 fix(city): keep spot shots clear of corner street-name poles and street props](https://github.com/dpologdvinity/daydaze/pull/1076)
+
+Merged 2026-12-21 06:16 UTC
+
+<a href="shots/2026-W52/pr-1076-fix-city-keep-spot-shots-clear-of-corner/"><img src="shots/2026-W52/pr-1076-fix-city-keep-spot-shots-clear-of-corner/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1096 fix(ui): peer card is clipped at the right edge of a 1280px viewport](https://github.com/dpologdvinity/daydaze/pull/1096)
 
@@ -67,9 +73,3 @@ Merged 2026-12-20 23:42 UTC
 Merged 2026-12-20 23:42 UTC
 
 <a href="shots/2026-W51/pr-958-feat-gallery-add-meshy-mobile-and-sculpt/"><img src="shots/2026-W51/pr-958-feat-gallery-add-meshy-mobile-and-sculpt/gallery-fold.jpg" width="320" alt="gallery-fold.jpg"></a>
-
-### [#982 feat(avatar): add a visual character appearance editor](https://github.com/dpologdvinity/daydaze/pull/982)
-
-Merged 2026-12-20 23:33 UTC
-
-<a href="shots/2026-W51/pr-982-feat-avatar-add-a-visual-character-appea/"><img src="shots/2026-W51/pr-982-feat-avatar-add-a-visual-character-appea/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>

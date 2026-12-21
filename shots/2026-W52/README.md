@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1076 fix(city): keep spot shots clear of corner street-name poles and street props](https://github.com/dpologdvinity/daydaze/pull/1076)
+
+Merged 2026-12-21 06:16 UTC. [1 screenshot](pr-1076-fix-city-keep-spot-shots-clear-of-corner/README.md)
+
+<a href="pr-1076-fix-city-keep-spot-shots-clear-of-corner/"><img src="pr-1076-fix-city-keep-spot-shots-clear-of-corner/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1096 fix(ui): peer card is clipped at the right edge of a 1280px viewport](https://github.com/dpologdvinity/daydaze/pull/1096)
 
 Merged 2026-12-21 05:52 UTC. [1 screenshot](pr-1096-fix-ui-peer-card-is-clipped-at-the-right/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 05:37 UTC. [1 screenshot](pr-1099-fix-city-pin-the-clock-in-th
 
 Merged 2026-12-21 05:34 UTC. [6 screenshots](pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/README.md)
 
-<a href="pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/"><img src="pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/city-walk-in-karaoke.jpg" alt="city-walk-in-karaoke.jpg"></a>
+<a href="pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/"><img src="pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/city-walk-in-karaoke.jpg" width="320" alt="city-walk-in-karaoke.jpg"></a>
 
 ## [#1021 feat(art): land the remaining Meshy venue decor together](https://github.com/dpologdvinity/daydaze/pull/1021)
 

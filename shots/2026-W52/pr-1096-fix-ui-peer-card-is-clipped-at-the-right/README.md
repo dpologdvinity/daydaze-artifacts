@@ -6,7 +6,7 @@ Merged 2026-12-21 05:52 UTC as `cf2bd58`. [All weeks](../../../README.md)
 
 Issues: [#1089](https://github.com/dpologdvinity/daydaze/issues/1089)
 
-Previous: [#1099 fix(city): pin the clock in the dev panel storm skip test](../../2026-W52/pr-1099-fix-city-pin-the-clock-in-the-dev-panel/README.md)
+Previous: [#1099 fix(city): pin the clock in the dev panel storm skip test](../../2026-W52/pr-1099-fix-city-pin-the-clock-in-the-dev-panel/README.md) | Next: [#1076 fix(city): keep spot shots clear of corner street-name poles and street props](../../2026-W52/pr-1076-fix-city-keep-spot-shots-clear-of-corner/README.md)
 
 ## What this PR did
 
