@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1059 fix(ci): attach spot shots to PRs that change spot placement](https://github.com/dpologdvinity/daydaze/pull/1059)
+
+Merged 2026-12-21 03:01 UTC. [1 screenshot](pr-1059-fix-ci-attach-spot-shots-to-prs-that-cha/README.md)
+
+<a href="pr-1059-fix-ci-attach-spot-shots-to-prs-that-cha/"><img src="pr-1059-fix-ci-attach-spot-shots-to-prs-that-cha/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1060 fix(city): hide moving traffic in still spot shots](https://github.com/dpologdvinity/daydaze/pull/1060)
 
 Merged 2026-12-21 02:17 UTC. [1 screenshot](pr-1060-fix-city-hide-moving-traffic-in-still-sp/README.md)

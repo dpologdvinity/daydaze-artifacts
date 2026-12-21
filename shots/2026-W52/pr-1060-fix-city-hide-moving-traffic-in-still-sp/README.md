@@ -6,7 +6,7 @@ Merged 2026-12-21 02:17 UTC as `54832e8`. [All weeks](../../../README.md)
 
 Issues: [#1045](https://github.com/dpologdvinity/daydaze/issues/1045)
 
-Previous: [#1000 fix(city): keep spot shots clear of regulation poles](../../2026-W52/pr-1000-fix-city-keep-spot-shots-clear-of-regula/README.md)
+Previous: [#1000 fix(city): keep spot shots clear of regulation poles](../../2026-W52/pr-1000-fix-city-keep-spot-shots-clear-of-regula/README.md) | Next: [#1059 fix(ci): attach spot shots to PRs that change spot placement](../../2026-W52/pr-1059-fix-ci-attach-spot-shots-to-prs-that-cha/README.md)
 
 ## What this PR did
 
