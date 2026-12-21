@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 4 |
+| [2026-W52](shots/2026-W52/) | 5 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1101 fix(ui): zoom the closet camera on the head for the hair tab](https://github.com/dpologdvinity/daydaze/pull/1101)
+
+Merged 2026-12-21 05:34 UTC
+
+<a href="shots/2026-W52/pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/"><img src="shots/2026-W52/pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/city-walk-in-karaoke.jpg" width="320" alt="city-walk-in-karaoke.jpg"></a>
 
 ### [#1021 feat(art): land the remaining Meshy venue decor together](https://github.com/dpologdvinity/daydaze/pull/1021)
 
@@ -67,9 +73,3 @@ Merged 2026-12-20 23:30 UTC
 Merged 2026-12-20 16:37 UTC
 
 <a href="shots/2026-W51/pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/"><img src="shots/2026-W51/pr-1010-feat-art-add-meshy-decor-to-skyline-a-ar/arcade-square-bay.jpg" width="320" alt="arcade-square-bay.jpg"></a>
-
-### [#1007 feat(art): add Meshy decor to East District streets (market street, plaza, gate, roofline)](https://github.com/dpologdvinity/daydaze/pull/1007)
-
-Merged 2026-12-20 14:55 UTC
-
-<a href="shots/2026-W51/pr-1007-feat-art-add-meshy-decor-to-east-distric/"><img src="shots/2026-W51/pr-1007-feat-art-add-meshy-decor-to-east-distric/east-district-finial-far.jpg" width="320" alt="east-district-finial-far.jpg"></a>

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1101 fix(ui): zoom the closet camera on the head for the hair tab](https://github.com/dpologdvinity/daydaze/pull/1101)
+
+Merged 2026-12-21 05:34 UTC. [6 screenshots](pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/README.md)
+
+<a href="pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/"><img src="pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/city-walk-in-karaoke.jpg" alt="city-walk-in-karaoke.jpg"></a>
+
 ## [#1021 feat(art): land the remaining Meshy venue decor together](https://github.com/dpologdvinity/daydaze/pull/1021)
 
 Merged 2026-12-21 04:19 UTC. [6 screenshots](pr-1021-feat-art-land-the-remaining-meshy-venue/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 03:01 UTC. [1 screenshot](pr-1059-fix-ci-attach-spot-shots-to-
 
 Merged 2026-12-21 02:17 UTC. [1 screenshot](pr-1060-fix-city-hide-moving-traffic-in-still-sp/README.md)
 
-<a href="pr-1060-fix-city-hide-moving-traffic-in-still-sp/"><img src="pr-1060-fix-city-hide-moving-traffic-in-still-sp/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1060-fix-city-hide-moving-traffic-in-still-sp/"><img src="pr-1060-fix-city-hide-moving-traffic-in-still-sp/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1000 fix(city): keep spot shots clear of regulation poles](https://github.com/dpologdvinity/daydaze/pull/1000)
 
