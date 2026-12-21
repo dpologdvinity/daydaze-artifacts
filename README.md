@@ -8,10 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
+| [2026-W52](shots/2026-W52/) | 1 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1000 fix(city): keep spot shots clear of regulation poles](https://github.com/dpologdvinity/daydaze/pull/1000)
+
+Merged 2026-12-21 00:51 UTC
+
+<a href="shots/2026-W52/pr-1000-fix-city-keep-spot-shots-clear-of-regula/"><img src="shots/2026-W52/pr-1000-fix-city-keep-spot-shots-clear-of-regula/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#981 fix(city): fix speckled shop glass and repeat photos from #869](https://github.com/dpologdvinity/daydaze/pull/981)
 
@@ -66,9 +73,3 @@ Merged 2026-12-20 11:30 UTC
 Merged 2026-12-20 10:30 UTC
 
 <a href="shots/2026-W51/pr-988-feat-art-add-meshy-decor-to-nightlife-a/"><img src="shots/2026-W51/pr-988-feat-art-add-meshy-decor-to-nightlife-a/club-pulse-booth.jpg" width="320" alt="club-pulse-booth.jpg"></a>
-
-### [#996 feat(art): add Meshy decor to trophy displays](https://github.com/dpologdvinity/daydaze/pull/996)
-
-Merged 2026-12-20 09:28 UTC
-
-<a href="shots/2026-W51/pr-996-feat-art-add-meshy-decor-to-trophy-displ/"><img src="shots/2026-W51/pr-996-feat-art-add-meshy-decor-to-trophy-displ/boardwalk-arcade-trophy.jpg" width="320" alt="boardwalk-arcade-trophy.jpg"></a>
