@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1179 feat(avatar): freeze the dressing-room doll's pose with a button](https://github.com/dpologdvinity/daydaze/pull/1179)
+
+Merged 2026-12-21 23:55 UTC. [6 screenshots](pr-1179-feat-avatar-freeze-the-dressing-room-dol/README.md)
+
+<a href="pr-1179-feat-avatar-freeze-the-dressing-room-dol/"><img src="pr-1179-feat-avatar-freeze-the-dressing-room-dol/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1185 feat(avatar): character lab view tools](https://github.com/dpologdvinity/daydaze/pull/1185)
 
 Merged 2026-12-21 23:44 UTC. [1 screenshot](pr-1185-feat-avatar-character-lab-view-tools/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 22:49 UTC. [1 screenshot](pr-1177-feat-avatar-hide-clothes-in-
 
 Merged 2026-12-21 22:49 UTC. [5 screenshots](pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/README.md)
 
-<a href="pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/"><img src="pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+<a href="pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/"><img src="pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ## [#1180 feat(avatar): pan the dressing room and character lab views with the arrow keys](https://github.com/dpologdvinity/daydaze/pull/1180)
 

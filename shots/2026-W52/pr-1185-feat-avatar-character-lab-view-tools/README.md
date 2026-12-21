@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1185
 
 Merged 2026-12-21 23:44 UTC as `18b60da`. [All weeks](../../../README.md)
 
-Previous: [#1177 feat(avatar): hide clothes in the character lab to see the bare body](../../2026-W52/pr-1177-feat-avatar-hide-clothes-in-the-characte/README.md)
+Previous: [#1177 feat(avatar): hide clothes in the character lab to see the bare body](../../2026-W52/pr-1177-feat-avatar-hide-clothes-in-the-characte/README.md) | Next: [#1179 feat(avatar): freeze the dressing-room doll's pose with a button](../../2026-W52/pr-1179-feat-avatar-freeze-the-dressing-room-dol/README.md)
 
 ## What this PR did
 

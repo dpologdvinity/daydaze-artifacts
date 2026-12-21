@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 26 |
+| [2026-W52](shots/2026-W52/) | 27 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1179 feat(avatar): freeze the dressing-room doll's pose with a button](https://github.com/dpologdvinity/daydaze/pull/1179)
+
+Merged 2026-12-21 23:55 UTC
+
+<a href="shots/2026-W52/pr-1179-feat-avatar-freeze-the-dressing-room-dol/"><img src="shots/2026-W52/pr-1179-feat-avatar-freeze-the-dressing-room-dol/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1185 feat(avatar): character lab view tools](https://github.com/dpologdvinity/daydaze/pull/1185)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 20:40 UTC
 Merged 2026-12-21 17:47 UTC
 
 <a href="shots/2026-W52/pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/"><img src="shots/2026-W52/pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/plaza.jpg" width="320" alt="plaza.jpg"></a>
-
-### [#1153 fix(city): park wildlife count no longer waits on the animals' models](https://github.com/dpologdvinity/daydaze/pull/1153)
-
-Merged 2026-12-21 16:31 UTC
-
-<a href="shots/2026-W52/pr-1153-fix-city-park-wildlife-count-no-longer-w/"><img src="shots/2026-W52/pr-1153-fix-city-park-wildlife-count-no-longer-w/city-day.jpg" width="320" alt="city-day.jpg"></a>

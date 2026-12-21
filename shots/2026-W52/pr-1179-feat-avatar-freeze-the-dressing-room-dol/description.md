@@ -1,0 +1,1 @@
+A **Freeze pose** button under the dressing room's "Drag to rotate" hint stops the preview doll's clip and sway so it can be inspected still; it turns into **Resume movement**. State lives in `App` and is passed to `World` -> `DressingStudio` -> `HumanDoll` (new optional `frozen` prop, which skips `updateAnimation`). It resets on reload and does not touch the saved look.
