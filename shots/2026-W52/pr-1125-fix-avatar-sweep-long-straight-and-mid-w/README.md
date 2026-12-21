@@ -6,7 +6,7 @@ Merged 2026-12-21 14:13 UTC as `bd2846d`. [All weeks](../../../README.md)
 
 Issues: [#1102](https://github.com/dpologdvinity/daydaze/issues/1102)
 
-Previous: [#943 feat(city): mount walk-in interiors by what the camera can see](../../2026-W52/pr-943-feat-city-mount-walk-in-interiors-by-wha/README.md)
+Previous: [#943 feat(city): mount walk-in interiors by what the camera can see](../../2026-W52/pr-943-feat-city-mount-walk-in-interiors-by-wha/README.md) | Next: [#1153 fix(city): park wildlife count no longer waits on the animals' models](../../2026-W52/pr-1153-fix-city-park-wildlife-count-no-longer-w/README.md)
 
 ## What this PR did
 

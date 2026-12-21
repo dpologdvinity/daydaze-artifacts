@@ -1,0 +1,3 @@
+The park's wildlife flaked on loaded CI shards (#1093). Root cause: `ParkWildlife` sat inside the city's big park `Suspense` (trees, furniture, crowds, El line). When the player came near the park its animals' GLB models suspended and hid the whole boundary, and the `data-wildlife` count (set in an effect) waited with them. `data-wildlife` is only the count of animals to draw, so it should never wait on models or on unrelated siblings. Now `ParkWildlife` mounts outside the shared boundary and the creatures have their own `Suspense`. This also stops trees and furniture blinking out when the player first comes near the park.
+
+Closes [#1093](https://github.com/dpologdvinity/daydaze/issues/1093)
