@@ -1,0 +1,1 @@
+The dressing-room doll fidgeted (look-around, arms folded) and turned its head to follow the orbiting camera. Adds a `still` prop to `HumanDoll`: calm idles only, no camera gaze. Set by `DressingStudio`; nothing else changes.

@@ -6,7 +6,7 @@ Merged 2026-12-21 07:22 UTC as `e380cad`. [All weeks](../../../README.md)
 
 Issues: [#790](https://github.com/dpologdvinity/daydaze/issues/790)
 
-Previous: [#979 feat(avatar): save and restore named character looks](../../2026-W52/pr-979-feat-avatar-save-and-restore-named-chara/README.md)
+Previous: [#979 feat(avatar): save and restore named character looks](../../2026-W52/pr-979-feat-avatar-save-and-restore-named-chara/README.md) | Next: [#1110 fix(avatar): hold the dressing-room doll still](../../2026-W52/pr-1110-fix-avatar-hold-the-dressing-room-doll-s/README.md)
 
 ## What this PR did
 

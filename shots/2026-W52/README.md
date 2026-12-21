@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1110 fix(avatar): hold the dressing-room doll still](https://github.com/dpologdvinity/daydaze/pull/1110)
+
+Merged 2026-12-21 10:48 UTC. [1 screenshot](pr-1110-fix-avatar-hold-the-dressing-room-doll-s/README.md)
+
+<a href="pr-1110-fix-avatar-hold-the-dressing-room-doll-s/"><img src="pr-1110-fix-avatar-hold-the-dressing-room-doll-s/plaza.jpg" alt="plaza.jpg"></a>
+
 ## [#827 feat(ui): adopt shared panel, sheet and card frames](https://github.com/dpologdvinity/daydaze/pull/827)
 
 Merged 2026-12-21 07:22 UTC. [6 screenshots](pr-827-feat-ui-adopt-shared-panel-sheet-and-car/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 07:13 UTC. [6 screenshots](pr-979-feat-avatar-save-and-restore
 
 Merged 2026-12-21 06:40 UTC. [4 screenshots](pr-1083-feat-net-go-to-friend-lands-inside-walk/README.md)
 
-<a href="pr-1083-feat-net-go-to-friend-lands-inside-walk/"><img src="pr-1083-feat-net-go-to-friend-lands-inside-walk/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1083-feat-net-go-to-friend-lands-inside-walk/"><img src="pr-1083-feat-net-go-to-friend-lands-inside-walk/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1003 test(e2e): the museum tour and seal show keep the camera by the venue in the city](https://github.com/dpologdvinity/daydaze/pull/1003)
 
