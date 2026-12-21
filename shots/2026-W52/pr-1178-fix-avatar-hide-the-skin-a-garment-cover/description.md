@@ -1,0 +1,7 @@
+The owner's rule: **clothes fit the body, never the other way around.** Until now every worn garment reshaped the doll: its `tuck_<garment>` body key sank the covered skin up to 3 cm (45% of the body's thickness) and collapsed covered leg skin onto the leg axis, so the body came out disfigured wherever the cloth did not hide the sunk skin (hems, necklines, waistbands, poses, the far LOD).
+
+The skin shader now reads the same per-garment tuck as a **cover mask**: a vertex whose summed tuck offset is at least `TUCK_HIDE` (4 mm) is discarded in the fragment shader (color, depth and distance passes, like the prosthetic-leg hide). The body's vertices never move. No doll rebuild: the keys already fade to zero over the centimeter inside each garment's edge, so the skin at the edge stays. Sheer and fishnet tights already carry no tuck, so the legs show through them as before.
+
+The rule is now in `AGENTS.md` (Rules). Follow-ups for [#1100](https://github.com/dpologdvinity/daydaze/issues/1100) change direction: the Blender side should compute the mask directly and fit cloth outward (ease, skin weights), not deepen any sink.
+
+Refs [#1100](https://github.com/dpologdvinity/daydaze/issues/1100). The remaining shortcut (a depth threshold instead of a true cover mask, so a few mm of bare skin past a hem that touches the body can be hidden) is [#1182](https://github.com/dpologdvinity/daydaze/issues/1182).

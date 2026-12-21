@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1178 fix(avatar): hide the skin a garment covers instead of sinking the body](https://github.com/dpologdvinity/daydaze/pull/1178)
+
+Merged 2026-12-21 22:33 UTC. [5 screenshots](pr-1178-fix-avatar-hide-the-skin-a-garment-cover/README.md)
+
+<a href="pr-1178-fix-avatar-hide-the-skin-a-garment-cover/"><img src="pr-1178-fix-avatar-hide-the-skin-a-garment-cover/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+
 ## [#1175 fix(avatar): level the dressing-room doll's head so the face shows](https://github.com/dpologdvinity/daydaze/pull/1175)
 
 Merged 2026-12-21 22:05 UTC. [1 screenshot](pr-1175-fix-avatar-level-the-dressing-room-doll/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 20:40 UTC. [1 screenshot](pr-1163-feat-avatar-rebuild-the-make
 
 Merged 2026-12-21 17:47 UTC. [1 screenshot](pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/README.md)
 
-<a href="pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/"><img src="pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/plaza.jpg" alt="plaza.jpg"></a>
+<a href="pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/"><img src="pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ## [#1153 fix(city): park wildlife count no longer waits on the animals' models](https://github.com/dpologdvinity/daydaze/pull/1153)
 

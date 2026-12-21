@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1175
 
 Merged 2026-12-21 22:05 UTC as `15bba3e`. [All weeks](../../../README.md)
 
-Previous: [#1163 feat(avatar): rebuild the MakeHuman braids and culturalibre hair with their own textures](../../2026-W52/pr-1163-feat-avatar-rebuild-the-makehuman-braids/README.md)
+Previous: [#1163 feat(avatar): rebuild the MakeHuman braids and culturalibre hair with their own textures](../../2026-W52/pr-1163-feat-avatar-rebuild-the-makehuman-braids/README.md) | Next: [#1178 fix(avatar): hide the skin a garment covers instead of sinking the body](../../2026-W52/pr-1178-fix-avatar-hide-the-skin-a-garment-cover/README.md)
 
 ## What this PR did
 
