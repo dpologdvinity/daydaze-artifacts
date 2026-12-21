@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1180
 
 Merged 2026-12-21 22:43 UTC as `3faff31`. [All weeks](../../../README.md)
 
-Previous: [#1181 feat(shop): list every shoe in the dev dressing room](../../2026-W52/pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/README.md)
+Previous: [#1181 feat(shop): list every shoe in the dev dressing room](../../2026-W52/pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/README.md) | Next: [#1177 feat(avatar): hide clothes in the character lab to see the bare body](../../2026-W52/pr-1177-feat-avatar-hide-clothes-in-the-characte/README.md)
 
 ## What this PR did
 

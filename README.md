@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 23 |
+| [2026-W52](shots/2026-W52/) | 24 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1177 feat(avatar): hide clothes in the character lab to see the bare body](https://github.com/dpologdvinity/daydaze/pull/1177)
+
+Merged 2026-12-21 22:49 UTC
+
+<a href="shots/2026-W52/pr-1177-feat-avatar-hide-clothes-in-the-characte/"><img src="shots/2026-W52/pr-1177-feat-avatar-hide-clothes-in-the-characte/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ### [#1180 feat(avatar): pan the dressing room and character lab views with the arrow keys](https://github.com/dpologdvinity/daydaze/pull/1180)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 14:13 UTC
 Merged 2026-12-21 11:45 UTC
 
 <a href="shots/2026-W52/pr-943-feat-city-mount-walk-in-interiors-by-wha/"><img src="shots/2026-W52/pr-943-feat-city-mount-walk-in-interiors-by-wha/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#945 perf(city): price the Meshy street props in the low-tier budget and give them lighter twins](https://github.com/dpologdvinity/daydaze/pull/945)
-
-Merged 2026-12-21 11:01 UTC
-
-<a href="shots/2026-W52/pr-945-perf-city-price-the-meshy-street-props-i/"><img src="shots/2026-W52/pr-945-perf-city-price-the-meshy-street-props-i/city-day.jpg" width="320" alt="city-day.jpg"></a>

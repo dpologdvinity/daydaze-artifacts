@@ -1,0 +1,3 @@
+A **Hide clothes (bare body)** checkbox in the Character Lab toolbar takes off every garment and the shoes, and drops the body's tucks under them, so the body can be inspected alone (and how clothes sit on it, by toggling). Hair and jewelry stay. Preview only: the look, session and saved source are untouched.
+
+Implemented as an optional `bare` prop on `HumanDoll` (`partsFor(look, swim, bare)`); nothing in the game passes it, and the lab is development-only.

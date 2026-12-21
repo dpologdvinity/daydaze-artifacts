@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1177 feat(avatar): hide clothes in the character lab to see the bare body](https://github.com/dpologdvinity/daydaze/pull/1177)
+
+Merged 2026-12-21 22:49 UTC. [1 screenshot](pr-1177-feat-avatar-hide-clothes-in-the-characte/README.md)
+
+<a href="pr-1177-feat-avatar-hide-clothes-in-the-characte/"><img src="pr-1177-feat-avatar-hide-clothes-in-the-characte/plaza.jpg" alt="plaza.jpg"></a>
+
 ## [#1180 feat(avatar): pan the dressing room and character lab views with the arrow keys](https://github.com/dpologdvinity/daydaze/pull/1180)
 
 Merged 2026-12-21 22:43 UTC. [3 screenshots](pr-1180-feat-avatar-pan-the-dressing-room-and-ch/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 22:40 UTC. [1 screenshot](pr-1181-feat-shop-list-every-shoe-in
 
 Merged 2026-12-21 22:33 UTC. [5 screenshots](pr-1178-fix-avatar-hide-the-skin-a-garment-cover/README.md)
 
-<a href="pr-1178-fix-avatar-hide-the-skin-a-garment-cover/"><img src="pr-1178-fix-avatar-hide-the-skin-a-garment-cover/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+<a href="pr-1178-fix-avatar-hide-the-skin-a-garment-cover/"><img src="pr-1178-fix-avatar-hide-the-skin-a-garment-cover/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ## [#1175 fix(avatar): level the dressing-room doll's head so the face shows](https://github.com/dpologdvinity/daydaze/pull/1175)
 
