@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1125 fix(avatar): sweep long-straight and mid-wavy hair back off the eyes](https://github.com/dpologdvinity/daydaze/pull/1125)
+
+Merged 2026-12-21 14:13 UTC. [1 screenshot](pr-1125-fix-avatar-sweep-long-straight-and-mid-w/README.md)
+
+<a href="pr-1125-fix-avatar-sweep-long-straight-and-mid-w/"><img src="pr-1125-fix-avatar-sweep-long-straight-and-mid-w/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#943 feat(city): mount walk-in interiors by what the camera can see](https://github.com/dpologdvinity/daydaze/pull/943)
 
 Merged 2026-12-21 11:45 UTC. [3 screenshots](pr-943-feat-city-mount-walk-in-interiors-by-wha/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 11:01 UTC. [1 screenshot](pr-945-perf-city-price-the-meshy-str
 
 Merged 2026-12-21 10:48 UTC. [1 screenshot](pr-1110-fix-avatar-hold-the-dressing-room-doll-s/README.md)
 
-<a href="pr-1110-fix-avatar-hold-the-dressing-room-doll-s/"><img src="pr-1110-fix-avatar-hold-the-dressing-room-doll-s/plaza.jpg" alt="plaza.jpg"></a>
+<a href="pr-1110-fix-avatar-hold-the-dressing-room-doll-s/"><img src="pr-1110-fix-avatar-hold-the-dressing-room-doll-s/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ## [#827 feat(ui): adopt shared panel, sheet and card frames](https://github.com/dpologdvinity/daydaze/pull/827)
 

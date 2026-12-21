@@ -6,7 +6,7 @@ Merged 2026-12-21 11:45 UTC as `5b24982`. [All weeks](../../../README.md)
 
 Issues: [#666](https://github.com/dpologdvinity/daydaze/issues/666)
 
-Previous: [#945 perf(city): price the Meshy street props in the low-tier budget and give them lighter twins](../../2026-W52/pr-945-perf-city-price-the-meshy-street-props-i/README.md)
+Previous: [#945 perf(city): price the Meshy street props in the low-tier budget and give them lighter twins](../../2026-W52/pr-945-perf-city-price-the-meshy-street-props-i/README.md) | Next: [#1125 fix(avatar): sweep long-straight and mid-wavy hair back off the eyes](../../2026-W52/pr-1125-fix-avatar-sweep-long-straight-and-mid-w/README.md)
 
 ## What this PR did
 

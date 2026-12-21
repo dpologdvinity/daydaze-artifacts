@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 15 |
+| [2026-W52](shots/2026-W52/) | 16 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1125 fix(avatar): sweep long-straight and mid-wavy hair back off the eyes](https://github.com/dpologdvinity/daydaze/pull/1125)
+
+Merged 2026-12-21 14:13 UTC
+
+<a href="shots/2026-W52/pr-1125-fix-avatar-sweep-long-straight-and-mid-w/"><img src="shots/2026-W52/pr-1125-fix-avatar-sweep-long-straight-and-mid-w/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#943 feat(city): mount walk-in interiors by what the camera can see](https://github.com/dpologdvinity/daydaze/pull/943)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 06:16 UTC
 Merged 2026-12-21 05:52 UTC
 
 <a href="shots/2026-W52/pr-1096-fix-ui-peer-card-is-clipped-at-the-right/"><img src="shots/2026-W52/pr-1096-fix-ui-peer-card-is-clipped-at-the-right/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
-
-### [#1099 fix(city): pin the clock in the dev panel storm skip test](https://github.com/dpologdvinity/daydaze/pull/1099)
-
-Merged 2026-12-21 05:37 UTC
-
-<a href="shots/2026-W52/pr-1099-fix-city-pin-the-clock-in-the-dev-panel/"><img src="shots/2026-W52/pr-1099-fix-city-pin-the-clock-in-the-dev-panel/city-day.jpg" width="320" alt="city-day.jpg"></a>
