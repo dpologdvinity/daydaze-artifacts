@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#979 feat(avatar): save and restore named character looks](https://github.com/dpologdvinity/daydaze/pull/979)
+
+Merged 2026-12-21 07:13 UTC. [6 screenshots](pr-979-feat-avatar-save-and-restore-named-chara/README.md)
+
+<a href="pr-979-feat-avatar-save-and-restore-named-chara/"><img src="pr-979-feat-avatar-save-and-restore-named-chara/closet-glasses.jpg" alt="closet-glasses.jpg"></a>
+
 ## [#1083 feat(net): Go to friend lands inside walk-in venues, with a two-player online test](https://github.com/dpologdvinity/daydaze/pull/1083)
 
 Merged 2026-12-21 06:40 UTC. [4 screenshots](pr-1083-feat-net-go-to-friend-lands-inside-walk/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 06:36 UTC. [1 screenshot](pr-1003-test-e2e-the-museum-tour-and
 
 Merged 2026-12-21 06:16 UTC. [1 screenshot](pr-1076-fix-city-keep-spot-shots-clear-of-corner/README.md)
 
-<a href="pr-1076-fix-city-keep-spot-shots-clear-of-corner/"><img src="pr-1076-fix-city-keep-spot-shots-clear-of-corner/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1076-fix-city-keep-spot-shots-clear-of-corner/"><img src="pr-1076-fix-city-keep-spot-shots-clear-of-corner/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1096 fix(ui): peer card is clipped at the right edge of a 1280px viewport](https://github.com/dpologdvinity/daydaze/pull/1096)
 

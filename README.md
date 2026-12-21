@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 10 |
+| [2026-W52](shots/2026-W52/) | 11 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#979 feat(avatar): save and restore named character looks](https://github.com/dpologdvinity/daydaze/pull/979)
+
+Merged 2026-12-21 07:13 UTC
+
+<a href="shots/2026-W52/pr-979-feat-avatar-save-and-restore-named-chara/"><img src="shots/2026-W52/pr-979-feat-avatar-save-and-restore-named-chara/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>
 
 ### [#1083 feat(net): Go to friend lands inside walk-in venues, with a two-player online test](https://github.com/dpologdvinity/daydaze/pull/1083)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 03:01 UTC
 Merged 2026-12-21 02:17 UTC
 
 <a href="shots/2026-W52/pr-1060-fix-city-hide-moving-traffic-in-still-sp/"><img src="shots/2026-W52/pr-1060-fix-city-hide-moving-traffic-in-still-sp/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1000 fix(city): keep spot shots clear of regulation poles](https://github.com/dpologdvinity/daydaze/pull/1000)
-
-Merged 2026-12-21 00:51 UTC
-
-<a href="shots/2026-W52/pr-1000-fix-city-keep-spot-shots-clear-of-regula/"><img src="shots/2026-W52/pr-1000-fix-city-keep-spot-shots-clear-of-regula/city-day.jpg" width="320" alt="city-day.jpg"></a>

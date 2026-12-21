@@ -1,0 +1,3 @@
+The dressing room saved garments but could not keep a complete character. Add Saved looks on every customization tab, with named snapshots covering face, hair, makeup, accessories, body sliders, clothing and swimwear. Players can load, replace or delete up to 12 looks, and snapshots survive reloads. Loading respects wardrobe ownership.
+
+Existing clothing-only outfits and older saves continue to work. Stored snapshots are validated individually so a corrupt entry does not discard other closet data.

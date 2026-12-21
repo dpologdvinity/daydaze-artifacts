@@ -6,7 +6,7 @@ Merged 2026-12-21 06:40 UTC as `3d593e5`. [All weeks](../../../README.md)
 
 Issues: [#668](https://github.com/dpologdvinity/daydaze/issues/668)
 
-Previous: [#1003 test(e2e): the museum tour and seal show keep the camera by the venue in the city](../../2026-W52/pr-1003-test-e2e-the-museum-tour-and-seal-show-k/README.md)
+Previous: [#1003 test(e2e): the museum tour and seal show keep the camera by the venue in the city](../../2026-W52/pr-1003-test-e2e-the-museum-tour-and-seal-show-k/README.md) | Next: [#979 feat(avatar): save and restore named character looks](../../2026-W52/pr-979-feat-avatar-save-and-restore-named-chara/README.md)
 
 ## What this PR did
 
