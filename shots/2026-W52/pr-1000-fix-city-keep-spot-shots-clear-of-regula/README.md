@@ -6,7 +6,7 @@ Merged 2026-12-21 00:51 UTC as `73d6ed5`. [All weeks](../../../README.md)
 
 Issues: [#811](https://github.com/dpologdvinity/daydaze/issues/811)
 
-Previous: [#981 fix(city): fix speckled shop glass and repeat photos from #869](../../2026-W51/pr-981-fix-city-fix-speckled-shop-glass-and-rep/README.md)
+Previous: [#981 fix(city): fix speckled shop glass and repeat photos from #869](../../2026-W51/pr-981-fix-city-fix-speckled-shop-glass-and-rep/README.md) | Next: [#1060 fix(city): hide moving traffic in still spot shots](../../2026-W52/pr-1060-fix-city-hide-moving-traffic-in-still-sp/README.md)
 
 ## What this PR did
 
