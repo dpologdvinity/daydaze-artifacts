@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1163 feat(avatar): rebuild the MakeHuman braids and culturalibre hair with their own textures](https://github.com/dpologdvinity/daydaze/pull/1163)
+
+Merged 2026-12-21 20:40 UTC. [1 screenshot](pr-1163-feat-avatar-rebuild-the-makehuman-braids/README.md)
+
+<a href="pr-1163-feat-avatar-rebuild-the-makehuman-braids/"><img src="pr-1163-feat-avatar-rebuild-the-makehuman-braids/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1161 feat(avatar): keep a refit hair's own textures; hime-cut and straight-bangs at full detail](https://github.com/dpologdvinity/daydaze/pull/1161)
 
 Merged 2026-12-21 17:47 UTC. [1 screenshot](pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 16:31 UTC. [1 screenshot](pr-1153-fix-city-park-wildlife-count
 
 Merged 2026-12-21 14:13 UTC. [1 screenshot](pr-1125-fix-avatar-sweep-long-straight-and-mid-w/README.md)
 
-<a href="pr-1125-fix-avatar-sweep-long-straight-and-mid-w/"><img src="pr-1125-fix-avatar-sweep-long-straight-and-mid-w/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1125-fix-avatar-sweep-long-straight-and-mid-w/"><img src="pr-1125-fix-avatar-sweep-long-straight-and-mid-w/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#943 feat(city): mount walk-in interiors by what the camera can see](https://github.com/dpologdvinity/daydaze/pull/943)
 

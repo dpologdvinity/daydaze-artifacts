@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 18 |
+| [2026-W52](shots/2026-W52/) | 19 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1163 feat(avatar): rebuild the MakeHuman braids and culturalibre hair with their own textures](https://github.com/dpologdvinity/daydaze/pull/1163)
+
+Merged 2026-12-21 20:40 UTC
+
+<a href="shots/2026-W52/pr-1163-feat-avatar-rebuild-the-makehuman-braids/"><img src="shots/2026-W52/pr-1163-feat-avatar-rebuild-the-makehuman-braids/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1161 feat(avatar): keep a refit hair's own textures; hime-cut and straight-bangs at full detail](https://github.com/dpologdvinity/daydaze/pull/1161)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 07:13 UTC
 Merged 2026-12-21 06:40 UTC
 
 <a href="shots/2026-W52/pr-1083-feat-net-go-to-friend-lands-inside-walk/"><img src="shots/2026-W52/pr-1083-feat-net-go-to-friend-lands-inside-walk/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1003 test(e2e): the museum tour and seal show keep the camera by the venue in the city](https://github.com/dpologdvinity/daydaze/pull/1003)
-
-Merged 2026-12-21 06:36 UTC
-
-<a href="shots/2026-W52/pr-1003-test-e2e-the-museum-tour-and-seal-show-k/"><img src="shots/2026-W52/pr-1003-test-e2e-the-museum-tour-and-seal-show-k/city-day.jpg" width="320" alt="city-day.jpg"></a>

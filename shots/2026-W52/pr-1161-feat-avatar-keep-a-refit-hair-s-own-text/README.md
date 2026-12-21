@@ -6,7 +6,7 @@ Merged 2026-12-21 17:47 UTC as `2a5f211`. [All weeks](../../../README.md)
 
 Issues: [#1127](https://github.com/dpologdvinity/daydaze/issues/1127)
 
-Previous: [#1153 fix(city): park wildlife count no longer waits on the animals' models](../../2026-W52/pr-1153-fix-city-park-wildlife-count-no-longer-w/README.md)
+Previous: [#1153 fix(city): park wildlife count no longer waits on the animals' models](../../2026-W52/pr-1153-fix-city-park-wildlife-count-no-longer-w/README.md) | Next: [#1163 feat(avatar): rebuild the MakeHuman braids and culturalibre hair with their own textures](../../2026-W52/pr-1163-feat-avatar-rebuild-the-makehuman-braids/README.md)
 
 ## What this PR did
 
