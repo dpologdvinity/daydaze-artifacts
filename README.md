@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 13 |
+| [2026-W52](shots/2026-W52/) | 14 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#945 perf(city): price the Meshy street props in the low-tier budget and give them lighter twins](https://github.com/dpologdvinity/daydaze/pull/945)
+
+Merged 2026-12-21 11:01 UTC
+
+<a href="shots/2026-W52/pr-945-perf-city-price-the-meshy-street-props-i/"><img src="shots/2026-W52/pr-945-perf-city-price-the-meshy-street-props-i/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1110 fix(avatar): hold the dressing-room doll still](https://github.com/dpologdvinity/daydaze/pull/1110)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 05:37 UTC
 Merged 2026-12-21 05:34 UTC
 
 <a href="shots/2026-W52/pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/"><img src="shots/2026-W52/pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/city-walk-in-karaoke.jpg" width="320" alt="city-walk-in-karaoke.jpg"></a>
-
-### [#1021 feat(art): land the remaining Meshy venue decor together](https://github.com/dpologdvinity/daydaze/pull/1021)
-
-Merged 2026-12-21 04:19 UTC
-
-<a href="shots/2026-W52/pr-1021-feat-art-land-the-remaining-meshy-venue/"><img src="shots/2026-W52/pr-1021-feat-art-land-the-remaining-meshy-venue/back-room-fireplace.jpg" width="320" alt="back-room-fireplace.jpg"></a>

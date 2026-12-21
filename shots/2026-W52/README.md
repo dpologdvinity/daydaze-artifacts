@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#945 perf(city): price the Meshy street props in the low-tier budget and give them lighter twins](https://github.com/dpologdvinity/daydaze/pull/945)
+
+Merged 2026-12-21 11:01 UTC. [1 screenshot](pr-945-perf-city-price-the-meshy-street-props-i/README.md)
+
+<a href="pr-945-perf-city-price-the-meshy-street-props-i/"><img src="pr-945-perf-city-price-the-meshy-street-props-i/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1110 fix(avatar): hold the dressing-room doll still](https://github.com/dpologdvinity/daydaze/pull/1110)
 
 Merged 2026-12-21 10:48 UTC. [1 screenshot](pr-1110-fix-avatar-hold-the-dressing-room-doll-s/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 07:22 UTC. [6 screenshots](pr-827-feat-ui-adopt-shared-panel-s
 
 Merged 2026-12-21 07:13 UTC. [6 screenshots](pr-979-feat-avatar-save-and-restore-named-chara/README.md)
 
-<a href="pr-979-feat-avatar-save-and-restore-named-chara/"><img src="pr-979-feat-avatar-save-and-restore-named-chara/closet-glasses.jpg" alt="closet-glasses.jpg"></a>
+<a href="pr-979-feat-avatar-save-and-restore-named-chara/"><img src="pr-979-feat-avatar-save-and-restore-named-chara/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>
 
 ## [#1083 feat(net): Go to friend lands inside walk-in venues, with a two-player online test](https://github.com/dpologdvinity/daydaze/pull/1083)
 

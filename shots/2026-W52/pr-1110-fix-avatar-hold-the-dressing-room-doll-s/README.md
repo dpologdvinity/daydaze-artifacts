@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1110
 
 Merged 2026-12-21 10:48 UTC as `ab19336`. [All weeks](../../../README.md)
 
-Previous: [#827 feat(ui): adopt shared panel, sheet and card frames](../../2026-W52/pr-827-feat-ui-adopt-shared-panel-sheet-and-car/README.md)
+Previous: [#827 feat(ui): adopt shared panel, sheet and card frames](../../2026-W52/pr-827-feat-ui-adopt-shared-panel-sheet-and-car/README.md) | Next: [#945 perf(city): price the Meshy street props in the low-tier budget and give them lighter twins](../../2026-W52/pr-945-perf-city-price-the-meshy-street-props-i/README.md)
 
 ## What this PR did
 
