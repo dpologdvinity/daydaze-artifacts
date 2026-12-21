@@ -6,7 +6,7 @@ Merged 2026-12-21 11:01 UTC as `1f1a5e4`. [All weeks](../../../README.md)
 
 Issues: [#772](https://github.com/dpologdvinity/daydaze/issues/772)
 
-Previous: [#1110 fix(avatar): hold the dressing-room doll still](../../2026-W52/pr-1110-fix-avatar-hold-the-dressing-room-doll-s/README.md)
+Previous: [#1110 fix(avatar): hold the dressing-room doll still](../../2026-W52/pr-1110-fix-avatar-hold-the-dressing-room-doll-s/README.md) | Next: [#943 feat(city): mount walk-in interiors by what the camera can see](../../2026-W52/pr-943-feat-city-mount-walk-in-interiors-by-wha/README.md)
 
 ## What this PR did
 

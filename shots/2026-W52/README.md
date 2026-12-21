@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#943 feat(city): mount walk-in interiors by what the camera can see](https://github.com/dpologdvinity/daydaze/pull/943)
+
+Merged 2026-12-21 11:45 UTC. [3 screenshots](pr-943-feat-city-mount-walk-in-interiors-by-wha/README.md)
+
+<a href="pr-943-feat-city-mount-walk-in-interiors-by-wha/"><img src="pr-943-feat-city-mount-walk-in-interiors-by-wha/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#945 perf(city): price the Meshy street props in the low-tier budget and give them lighter twins](https://github.com/dpologdvinity/daydaze/pull/945)
 
 Merged 2026-12-21 11:01 UTC. [1 screenshot](pr-945-perf-city-price-the-meshy-street-props-i/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 10:48 UTC. [1 screenshot](pr-1110-fix-avatar-hold-the-dressing
 
 Merged 2026-12-21 07:22 UTC. [6 screenshots](pr-827-feat-ui-adopt-shared-panel-sheet-and-car/README.md)
 
-<a href="pr-827-feat-ui-adopt-shared-panel-sheet-and-car/"><img src="pr-827-feat-ui-adopt-shared-panel-sheet-and-car/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-827-feat-ui-adopt-shared-panel-sheet-and-car/"><img src="pr-827-feat-ui-adopt-shared-panel-sheet-and-car/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#979 feat(avatar): save and restore named character looks](https://github.com/dpologdvinity/daydaze/pull/979)
 

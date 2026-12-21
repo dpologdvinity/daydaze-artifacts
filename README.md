@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 14 |
+| [2026-W52](shots/2026-W52/) | 15 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#943 feat(city): mount walk-in interiors by what the camera can see](https://github.com/dpologdvinity/daydaze/pull/943)
+
+Merged 2026-12-21 11:45 UTC
+
+<a href="shots/2026-W52/pr-943-feat-city-mount-walk-in-interiors-by-wha/"><img src="shots/2026-W52/pr-943-feat-city-mount-walk-in-interiors-by-wha/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#945 perf(city): price the Meshy street props in the low-tier budget and give them lighter twins](https://github.com/dpologdvinity/daydaze/pull/945)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 05:52 UTC
 Merged 2026-12-21 05:37 UTC
 
 <a href="shots/2026-W52/pr-1099-fix-city-pin-the-clock-in-the-dev-panel/"><img src="shots/2026-W52/pr-1099-fix-city-pin-the-clock-in-the-dev-panel/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1101 fix(ui): zoom the closet camera on the head for the hair tab](https://github.com/dpologdvinity/daydaze/pull/1101)
-
-Merged 2026-12-21 05:34 UTC
-
-<a href="shots/2026-W52/pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/"><img src="shots/2026-W52/pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/city-walk-in-karaoke.jpg" width="320" alt="city-walk-in-karaoke.jpg"></a>
