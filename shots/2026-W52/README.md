@@ -8,6 +8,12 @@ Merged 2026-12-21 22:49 UTC. [1 screenshot](pr-1177-feat-avatar-hide-clothes-in-
 
 <a href="pr-1177-feat-avatar-hide-clothes-in-the-characte/"><img src="pr-1177-feat-avatar-hide-clothes-in-the-characte/plaza.jpg" alt="plaza.jpg"></a>
 
+## [#1187 Revert "fix(avatar): hide the skin a garment covers instead of sinking the body"](https://github.com/dpologdvinity/daydaze/pull/1187)
+
+Merged 2026-12-21 22:49 UTC. [5 screenshots](pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/README.md)
+
+<a href="pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/"><img src="pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+
 ## [#1180 feat(avatar): pan the dressing room and character lab views with the arrow keys](https://github.com/dpologdvinity/daydaze/pull/1180)
 
 Merged 2026-12-21 22:43 UTC. [3 screenshots](pr-1180-feat-avatar-pan-the-dressing-room-and-ch/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 22:43 UTC. [3 screenshots](pr-1180-feat-avatar-pan-the-dressin
 
 Merged 2026-12-21 22:40 UTC. [1 screenshot](pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/README.md)
 
-<a href="pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/"><img src="pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/shop-panel.jpg" alt="shop-panel.jpg"></a>
+<a href="pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/"><img src="pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/shop-panel.jpg" width="320" alt="shop-panel.jpg"></a>
 
 ## [#1178 fix(avatar): hide the skin a garment covers instead of sinking the body](https://github.com/dpologdvinity/daydaze/pull/1178)
 
