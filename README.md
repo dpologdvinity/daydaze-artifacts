@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 17 |
+| [2026-W52](shots/2026-W52/) | 18 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1161 feat(avatar): keep a refit hair's own textures; hime-cut and straight-bangs at full detail](https://github.com/dpologdvinity/daydaze/pull/1161)
+
+Merged 2026-12-21 17:47 UTC
+
+<a href="shots/2026-W52/pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/"><img src="shots/2026-W52/pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ### [#1153 fix(city): park wildlife count no longer waits on the animals' models](https://github.com/dpologdvinity/daydaze/pull/1153)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 06:40 UTC
 Merged 2026-12-21 06:36 UTC
 
 <a href="shots/2026-W52/pr-1003-test-e2e-the-museum-tour-and-seal-show-k/"><img src="shots/2026-W52/pr-1003-test-e2e-the-museum-tour-and-seal-show-k/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1076 fix(city): keep spot shots clear of corner street-name poles and street props](https://github.com/dpologdvinity/daydaze/pull/1076)
-
-Merged 2026-12-21 06:16 UTC
-
-<a href="shots/2026-W52/pr-1076-fix-city-keep-spot-shots-clear-of-corner/"><img src="shots/2026-W52/pr-1076-fix-city-keep-spot-shots-clear-of-corner/city-day.jpg" width="320" alt="city-day.jpg"></a>

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1161 feat(avatar): keep a refit hair's own textures; hime-cut and straight-bangs at full detail](https://github.com/dpologdvinity/daydaze/pull/1161)
+
+Merged 2026-12-21 17:47 UTC. [1 screenshot](pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/README.md)
+
+<a href="pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/"><img src="pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/plaza.jpg" alt="plaza.jpg"></a>
+
 ## [#1153 fix(city): park wildlife count no longer waits on the animals' models](https://github.com/dpologdvinity/daydaze/pull/1153)
 
 Merged 2026-12-21 16:31 UTC. [1 screenshot](pr-1153-fix-city-park-wildlife-count-no-longer-w/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 14:13 UTC. [1 screenshot](pr-1125-fix-avatar-sweep-long-straig
 
 Merged 2026-12-21 11:45 UTC. [3 screenshots](pr-943-feat-city-mount-walk-in-interiors-by-wha/README.md)
 
-<a href="pr-943-feat-city-mount-walk-in-interiors-by-wha/"><img src="pr-943-feat-city-mount-walk-in-interiors-by-wha/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-943-feat-city-mount-walk-in-interiors-by-wha/"><img src="pr-943-feat-city-mount-walk-in-interiors-by-wha/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#945 perf(city): price the Meshy street props in the low-tier budget and give them lighter twins](https://github.com/dpologdvinity/daydaze/pull/945)
 

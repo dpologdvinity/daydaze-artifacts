@@ -6,7 +6,7 @@ Merged 2026-12-21 16:31 UTC as `d04b4bd`. [All weeks](../../../README.md)
 
 Issues: [#1093](https://github.com/dpologdvinity/daydaze/issues/1093)
 
-Previous: [#1125 fix(avatar): sweep long-straight and mid-wavy hair back off the eyes](../../2026-W52/pr-1125-fix-avatar-sweep-long-straight-and-mid-w/README.md)
+Previous: [#1125 fix(avatar): sweep long-straight and mid-wavy hair back off the eyes](../../2026-W52/pr-1125-fix-avatar-sweep-long-straight-and-mid-w/README.md) | Next: [#1161 feat(avatar): keep a refit hair's own textures; hime-cut and straight-bangs at full detail](../../2026-W52/pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/README.md)
 
 ## What this PR did
 
