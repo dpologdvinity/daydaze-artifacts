@@ -6,7 +6,7 @@ Merged 2026-12-21 05:37 UTC as `006053a`. [All weeks](../../../README.md)
 
 Issues: [#1009](https://github.com/dpologdvinity/daydaze/issues/1009)
 
-Previous: [#1101 fix(ui): zoom the closet camera on the head for the hair tab](../../2026-W52/pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/README.md)
+Previous: [#1101 fix(ui): zoom the closet camera on the head for the hair tab](../../2026-W52/pr-1101-fix-ui-zoom-the-closet-camera-on-the-hea/README.md) | Next: [#1096 fix(ui): peer card is clipped at the right edge of a 1280px viewport](../../2026-W52/pr-1096-fix-ui-peer-card-is-clipped-at-the-right/README.md)
 
 ## What this PR did
 

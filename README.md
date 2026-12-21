@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 6 |
+| [2026-W52](shots/2026-W52/) | 7 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1096 fix(ui): peer card is clipped at the right edge of a 1280px viewport](https://github.com/dpologdvinity/daydaze/pull/1096)
+
+Merged 2026-12-21 05:52 UTC
+
+<a href="shots/2026-W52/pr-1096-fix-ui-peer-card-is-clipped-at-the-right/"><img src="shots/2026-W52/pr-1096-fix-ui-peer-card-is-clipped-at-the-right/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
 
 ### [#1099 fix(city): pin the clock in the dev panel storm skip test](https://github.com/dpologdvinity/daydaze/pull/1099)
 
@@ -67,9 +73,3 @@ Merged 2026-12-20 23:42 UTC
 Merged 2026-12-20 23:33 UTC
 
 <a href="shots/2026-W51/pr-982-feat-avatar-add-a-visual-character-appea/"><img src="shots/2026-W51/pr-982-feat-avatar-add-a-visual-character-appea/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>
-
-### [#864 feat(net): derive the venue from position for presence, visits and panels (#668)](https://github.com/dpologdvinity/daydaze/pull/864)
-
-Merged 2026-12-20 23:30 UTC
-
-<a href="shots/2026-W51/pr-864-feat-net-derive-the-venue-from-position/"><img src="shots/2026-W51/pr-864-feat-net-derive-the-venue-from-position/city-day.jpg" width="320" alt="city-day.jpg"></a>

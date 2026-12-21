@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1096 fix(ui): peer card is clipped at the right edge of a 1280px viewport](https://github.com/dpologdvinity/daydaze/pull/1096)
+
+Merged 2026-12-21 05:52 UTC. [1 screenshot](pr-1096-fix-ui-peer-card-is-clipped-at-the-right/README.md)
+
+<a href="pr-1096-fix-ui-peer-card-is-clipped-at-the-right/"><img src="pr-1096-fix-ui-peer-card-is-clipped-at-the-right/hud-city.jpg" alt="hud-city.jpg"></a>
+
 ## [#1099 fix(city): pin the clock in the dev panel storm skip test](https://github.com/dpologdvinity/daydaze/pull/1099)
 
 Merged 2026-12-21 05:37 UTC. [1 screenshot](pr-1099-fix-city-pin-the-clock-in-the-dev-panel/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 05:34 UTC. [6 screenshots](pr-1101-fix-ui-zoom-the-closet-came
 
 Merged 2026-12-21 04:19 UTC. [6 screenshots](pr-1021-feat-art-land-the-remaining-meshy-venue/README.md)
 
-<a href="pr-1021-feat-art-land-the-remaining-meshy-venue/"><img src="pr-1021-feat-art-land-the-remaining-meshy-venue/back-room-fireplace.jpg" alt="back-room-fireplace.jpg"></a>
+<a href="pr-1021-feat-art-land-the-remaining-meshy-venue/"><img src="pr-1021-feat-art-land-the-remaining-meshy-venue/back-room-fireplace.jpg" width="320" alt="back-room-fireplace.jpg"></a>
 
 ## [#1059 fix(ci): attach spot shots to PRs that change spot placement](https://github.com/dpologdvinity/daydaze/pull/1059)
 
