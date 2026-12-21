@@ -6,7 +6,7 @@ Merged 2026-12-21 20:40 UTC as `37afe48`. [All weeks](../../../README.md)
 
 Issues: [#1126](https://github.com/dpologdvinity/daydaze/issues/1126), [#1156](https://github.com/dpologdvinity/daydaze/issues/1156)
 
-Previous: [#1161 feat(avatar): keep a refit hair's own textures; hime-cut and straight-bangs at full detail](../../2026-W52/pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/README.md)
+Previous: [#1161 feat(avatar): keep a refit hair's own textures; hime-cut and straight-bangs at full detail](../../2026-W52/pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/README.md) | Next: [#1175 fix(avatar): level the dressing-room doll's head so the face shows](../../2026-W52/pr-1175-fix-avatar-level-the-dressing-room-doll/README.md)
 
 ## What this PR did
 

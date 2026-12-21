@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1175 fix(avatar): level the dressing-room doll's head so the face shows](https://github.com/dpologdvinity/daydaze/pull/1175)
+
+Merged 2026-12-21 22:05 UTC. [1 screenshot](pr-1175-fix-avatar-level-the-dressing-room-doll/README.md)
+
+<a href="pr-1175-fix-avatar-level-the-dressing-room-doll/"><img src="pr-1175-fix-avatar-level-the-dressing-room-doll/plaza.jpg" alt="plaza.jpg"></a>
+
 ## [#1163 feat(avatar): rebuild the MakeHuman braids and culturalibre hair with their own textures](https://github.com/dpologdvinity/daydaze/pull/1163)
 
 Merged 2026-12-21 20:40 UTC. [1 screenshot](pr-1163-feat-avatar-rebuild-the-makehuman-braids/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 17:47 UTC. [1 screenshot](pr-1161-feat-avatar-keep-a-refit-hai
 
 Merged 2026-12-21 16:31 UTC. [1 screenshot](pr-1153-fix-city-park-wildlife-count-no-longer-w/README.md)
 
-<a href="pr-1153-fix-city-park-wildlife-count-no-longer-w/"><img src="pr-1153-fix-city-park-wildlife-count-no-longer-w/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1153-fix-city-park-wildlife-count-no-longer-w/"><img src="pr-1153-fix-city-park-wildlife-count-no-longer-w/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1125 fix(avatar): sweep long-straight and mid-wavy hair back off the eyes](https://github.com/dpologdvinity/daydaze/pull/1125)
 

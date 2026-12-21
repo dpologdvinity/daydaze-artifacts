@@ -1,0 +1,1 @@
+In the dressing room the doll is `still`, which skipped the head gaze entirely, so an idle clip's lowered head showed and the face was hard to see. A still doll now brings its head up level (pitch only), without following the orbiting camera (which the earlier hold-still fix removed on purpose).
