@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1185 feat(avatar): character lab view tools](https://github.com/dpologdvinity/daydaze/pull/1185)
+
+Merged 2026-12-21 23:44 UTC. [1 screenshot](pr-1185-feat-avatar-character-lab-view-tools/README.md)
+
+<a href="pr-1185-feat-avatar-character-lab-view-tools/"><img src="pr-1185-feat-avatar-character-lab-view-tools/plaza.jpg" alt="plaza.jpg"></a>
+
 ## [#1177 feat(avatar): hide clothes in the character lab to see the bare body](https://github.com/dpologdvinity/daydaze/pull/1177)
 
 Merged 2026-12-21 22:49 UTC. [1 screenshot](pr-1177-feat-avatar-hide-clothes-in-the-characte/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 22:49 UTC. [5 screenshots](pr-1187-revert-fix-avatar-hide-the-
 
 Merged 2026-12-21 22:43 UTC. [3 screenshots](pr-1180-feat-avatar-pan-the-dressing-room-and-ch/README.md)
 
-<a href="pr-1180-feat-avatar-pan-the-dressing-room-and-ch/"><img src="pr-1180-feat-avatar-pan-the-dressing-room-and-ch/closet-mirror.jpg" alt="closet-mirror.jpg"></a>
+<a href="pr-1180-feat-avatar-pan-the-dressing-room-and-ch/"><img src="pr-1180-feat-avatar-pan-the-dressing-room-and-ch/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>
 
 ## [#1181 feat(shop): list every shoe in the dev dressing room](https://github.com/dpologdvinity/daydaze/pull/1181)
 

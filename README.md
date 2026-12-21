@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 25 |
+| [2026-W52](shots/2026-W52/) | 26 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1185 feat(avatar): character lab view tools](https://github.com/dpologdvinity/daydaze/pull/1185)
+
+Merged 2026-12-21 23:44 UTC
+
+<a href="shots/2026-W52/pr-1185-feat-avatar-character-lab-view-tools/"><img src="shots/2026-W52/pr-1185-feat-avatar-character-lab-view-tools/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ### [#1177 feat(avatar): hide clothes in the character lab to see the bare body](https://github.com/dpologdvinity/daydaze/pull/1177)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 17:47 UTC
 Merged 2026-12-21 16:31 UTC
 
 <a href="shots/2026-W52/pr-1153-fix-city-park-wildlife-count-no-longer-w/"><img src="shots/2026-W52/pr-1153-fix-city-park-wildlife-count-no-longer-w/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1125 fix(avatar): sweep long-straight and mid-wavy hair back off the eyes](https://github.com/dpologdvinity/daydaze/pull/1125)
-
-Merged 2026-12-21 14:13 UTC
-
-<a href="shots/2026-W52/pr-1125-fix-avatar-sweep-long-straight-and-mid-w/"><img src="shots/2026-W52/pr-1125-fix-avatar-sweep-long-straight-and-mid-w/city-day.jpg" width="320" alt="city-day.jpg"></a>

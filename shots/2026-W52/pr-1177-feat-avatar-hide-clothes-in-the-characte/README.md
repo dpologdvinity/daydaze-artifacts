@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1177
 
 Merged 2026-12-21 22:49 UTC as `ae654d6`. [All weeks](../../../README.md)
 
-Previous: [#1187 Revert "fix(avatar): hide the skin a garment covers instead of sinking the body"](../../2026-W52/pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/README.md)
+Previous: [#1187 Revert "fix(avatar): hide the skin a garment covers instead of sinking the body"](../../2026-W52/pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/README.md) | Next: [#1185 feat(avatar): character lab view tools](../../2026-W52/pr-1185-feat-avatar-character-lab-view-tools/README.md)
 
 ## What this PR did
 
