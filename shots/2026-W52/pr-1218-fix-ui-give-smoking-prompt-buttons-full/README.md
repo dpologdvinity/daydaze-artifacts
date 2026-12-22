@@ -6,7 +6,7 @@ Merged 2026-12-22 04:18 UTC as `d6be09b`. [All weeks](../../../README.md)
 
 Issues: [#1064](https://github.com/dpologdvinity/daydaze/issues/1064)
 
-Previous: [#1206 fix(ui): style mirror's Open Character Lab link and clear the tab bar](../../2026-W52/pr-1206-fix-ui-style-mirror-s-open-character-lab/README.md) | Next: [#1212 fix(avatar): fit bangs and top knot to its source mannequin](../../2026-W52/pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/README.md)
+Previous: [#1206 fix(ui): style mirror's Open Character Lab link and clear the tab bar](../../2026-W52/pr-1206-fix-ui-style-mirror-s-open-character-lab/README.md) | Next: [#1211 fix(rooms): keep seal show active across Aquarium remounts](../../2026-W52/pr-1211-fix-rooms-keep-seal-show-active-across-a/README.md)
 
 ## What this PR did
 

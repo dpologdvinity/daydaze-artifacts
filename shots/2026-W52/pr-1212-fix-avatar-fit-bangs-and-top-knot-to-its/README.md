@@ -6,7 +6,7 @@ Merged 2026-12-22 04:26 UTC as `42d43b7`. [All weeks](../../../README.md)
 
 Issues: [#1128](https://github.com/dpologdvinity/daydaze/issues/1128)
 
-Previous: [#1218 fix(ui): give smoking prompt buttons full row and stop repeating vending title](../../2026-W52/pr-1218-fix-ui-give-smoking-prompt-buttons-full/README.md)
+Previous: [#1211 fix(rooms): keep seal show active across Aquarium remounts](../../2026-W52/pr-1211-fix-rooms-keep-seal-show-active-across-a/README.md)
 
 ## What this PR did
 

@@ -8,6 +8,12 @@ Merged 2026-12-22 04:26 UTC. [4 screenshots](pr-1212-fix-avatar-fit-bangs-and-to
 
 <a href="pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/"><img src="pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
 
+## [#1211 fix(rooms): keep seal show active across Aquarium remounts](https://github.com/dpologdvinity/daydaze/pull/1211)
+
+Merged 2026-12-22 04:22 UTC. [1 screenshot](pr-1211-fix-rooms-keep-seal-show-active-across-a/README.md)
+
+<a href="pr-1211-fix-rooms-keep-seal-show-active-across-a/"><img src="pr-1211-fix-rooms-keep-seal-show-active-across-a/aquarium.jpg" alt="aquarium.jpg"></a>
+
 ## [#1218 fix(ui): give smoking prompt buttons full row and stop repeating vending title](https://github.com/dpologdvinity/daydaze/pull/1218)
 
 Merged 2026-12-22 04:18 UTC. [2 screenshots](pr-1218-fix-ui-give-smoking-prompt-buttons-full/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 04:18 UTC. [2 screenshots](pr-1218-fix-ui-give-smoking-prompt-
 
 Merged 2026-12-22 04:00 UTC. [1 screenshot](pr-1206-fix-ui-style-mirror-s-open-character-lab/README.md)
 
-<a href="pr-1206-fix-ui-style-mirror-s-open-character-lab/"><img src="pr-1206-fix-ui-style-mirror-s-open-character-lab/hud-city.jpg" alt="hud-city.jpg"></a>
+<a href="pr-1206-fix-ui-style-mirror-s-open-character-lab/"><img src="pr-1206-fix-ui-style-mirror-s-open-character-lab/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
 
 ## [#1214 fix(city): drop resolved food-bistro-rue exception from KNOWN\_BLOCKED](https://github.com/dpologdvinity/daydaze/pull/1214)
 
