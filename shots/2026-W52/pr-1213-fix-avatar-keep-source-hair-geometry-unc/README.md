@@ -6,7 +6,7 @@ Merged 2026-12-22 04:29 UTC as `a6cd6b2`. [All weeks](../../../README.md)
 
 Issues: [#1126](https://github.com/dpologdvinity/daydaze/issues/1126)
 
-Previous: [#1212 fix(avatar): fit bangs and top knot to its source mannequin](../../2026-W52/pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/README.md)
+Previous: [#1201 fix(skatepark): move exit pad clear of bleachers](../../2026-W52/pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/README.md)
 
 ## What this PR did
 

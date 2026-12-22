@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 37 |
+| [2026-W52](shots/2026-W52/) | 38 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
@@ -19,6 +19,12 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 Merged 2026-12-22 04:29 UTC
 
 <a href="shots/2026-W52/pr-1213-fix-avatar-keep-source-hair-geometry-unc/"><img src="shots/2026-W52/pr-1213-fix-avatar-keep-source-hair-geometry-unc/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
+
+### [#1201 fix(skatepark): move exit pad clear of bleachers](https://github.com/dpologdvinity/daydaze/pull/1201)
+
+Merged 2026-12-22 04:28 UTC
+
+<a href="shots/2026-W52/pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/"><img src="shots/2026-W52/pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/skatepark-trophy.jpg" width="320" alt="skatepark-trophy.jpg"></a>
 
 ### [#1212 fix(avatar): fit bangs and top knot to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1212)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 02:06 UTC
 Merged 2026-12-22 01:45 UTC
 
 <a href="shots/2026-W52/pr-1123-feat-avatar-archive-four-hairstyles-beyo/"><img src="shots/2026-W52/pr-1123-feat-avatar-archive-four-hairstyles-beyo/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>
-
-### [#1186 feat(avatar): split lab meshes into pieces to move and resize](https://github.com/dpologdvinity/daydaze/pull/1186)
-
-Merged 2026-12-22 00:35 UTC
-
-<a href="shots/2026-W52/pr-1186-feat-avatar-split-lab-meshes-into-pieces/"><img src="shots/2026-W52/pr-1186-feat-avatar-split-lab-meshes-into-pieces/plaza.jpg" width="320" alt="plaza.jpg"></a>

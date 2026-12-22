@@ -8,6 +8,12 @@ Merged 2026-12-22 04:29 UTC. [4 screenshots](pr-1213-fix-avatar-keep-source-hair
 
 <a href="pr-1213-fix-avatar-keep-source-hair-geometry-unc/"><img src="pr-1213-fix-avatar-keep-source-hair-geometry-unc/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
 
+## [#1201 fix(skatepark): move exit pad clear of bleachers](https://github.com/dpologdvinity/daydaze/pull/1201)
+
+Merged 2026-12-22 04:28 UTC. [1 screenshot](pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/README.md)
+
+<a href="pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/"><img src="pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/skatepark-trophy.jpg" alt="skatepark-trophy.jpg"></a>
+
 ## [#1212 fix(avatar): fit bangs and top knot to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1212)
 
 Merged 2026-12-22 04:26 UTC. [4 screenshots](pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 04:26 UTC. [4 screenshots](pr-1212-fix-avatar-fit-bangs-and-to
 
 Merged 2026-12-22 04:22 UTC. [1 screenshot](pr-1211-fix-rooms-keep-seal-show-active-across-a/README.md)
 
-<a href="pr-1211-fix-rooms-keep-seal-show-active-across-a/"><img src="pr-1211-fix-rooms-keep-seal-show-active-across-a/aquarium.jpg" alt="aquarium.jpg"></a>
+<a href="pr-1211-fix-rooms-keep-seal-show-active-across-a/"><img src="pr-1211-fix-rooms-keep-seal-show-active-across-a/aquarium.jpg" width="320" alt="aquarium.jpg"></a>
 
 ## [#1204 fix(rooms): brighten Glow Bowl shoe counter and wall on low tier](https://github.com/dpologdvinity/daydaze/pull/1204)
 
