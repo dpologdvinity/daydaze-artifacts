@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 42 |
+| [2026-W52](shots/2026-W52/) | 43 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1222 fix(net): Go to friend walks into the friend's venue when already in the city](https://github.com/dpologdvinity/daydaze/pull/1222)
+
+Merged 2026-12-22 05:30 UTC
+
+<a href="shots/2026-W52/pr-1222-fix-net-go-to-friend-walks-into-the-frie/"><img src="shots/2026-W52/pr-1222-fix-net-go-to-friend-walks-into-the-frie/friends-panel.jpg" width="320" alt="friends-panel.jpg"></a>
 
 ### [#1203 fix(avatar): fit curled high pony to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1203)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 04:22 UTC
 Merged 2026-12-22 04:18 UTC
 
 <a href="shots/2026-W52/pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/"><img src="shots/2026-W52/pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/bowling-trophy.jpg" width="320" alt="bowling-trophy.jpg"></a>
-
-### [#1218 fix(ui): give smoking prompt buttons full row and stop repeating vending title](https://github.com/dpologdvinity/daydaze/pull/1218)
-
-Merged 2026-12-22 04:18 UTC
-
-<a href="shots/2026-W52/pr-1218-fix-ui-give-smoking-prompt-buttons-full/"><img src="shots/2026-W52/pr-1218-fix-ui-give-smoking-prompt-buttons-full/city-day.jpg" width="320" alt="city-day.jpg"></a>

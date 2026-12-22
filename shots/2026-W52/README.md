@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1222 fix(net): Go to friend walks into the friend's venue when already in the city](https://github.com/dpologdvinity/daydaze/pull/1222)
+
+Merged 2026-12-22 05:30 UTC. [1 screenshot](pr-1222-fix-net-go-to-friend-walks-into-the-frie/README.md)
+
+<a href="pr-1222-fix-net-go-to-friend-walks-into-the-frie/"><img src="pr-1222-fix-net-go-to-friend-walks-into-the-frie/friends-panel.jpg" alt="friends-panel.jpg"></a>
+
 ## [#1203 fix(avatar): fit curled high pony to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1203)
 
 Merged 2026-12-22 05:06 UTC. [4 screenshots](pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 05:03 UTC. [6 screenshots](pr-1192-feat-avatar-more-eyeliner-l
 
 Merged 2026-12-22 04:55 UTC. [5 screenshots](pr-1202-fix-city-keep-furniture-and-street-trees/README.md)
 
-<a href="pr-1202-fix-city-keep-furniture-and-street-trees/"><img src="pr-1202-fix-city-keep-furniture-and-street-trees/spot-aquarium.jpg" alt="spot-aquarium.jpg"></a>
+<a href="pr-1202-fix-city-keep-furniture-and-street-trees/"><img src="pr-1202-fix-city-keep-furniture-and-street-trees/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>
 
 ## [#1191 fix(avatar): keep black hair's own hue instead of lifting it to brown](https://github.com/dpologdvinity/daydaze/pull/1191)
 
