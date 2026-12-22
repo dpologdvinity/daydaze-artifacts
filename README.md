@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 32 |
+| [2026-W52](shots/2026-W52/) | 33 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1218 fix(ui): give smoking prompt buttons full row and stop repeating vending title](https://github.com/dpologdvinity/daydaze/pull/1218)
+
+Merged 2026-12-22 04:18 UTC
+
+<a href="shots/2026-W52/pr-1218-fix-ui-give-smoking-prompt-buttons-full/"><img src="shots/2026-W52/pr-1218-fix-ui-give-smoking-prompt-buttons-full/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1206 fix(ui): style mirror's Open Character Lab link and clear the tab bar](https://github.com/dpologdvinity/daydaze/pull/1206)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 22:49 UTC
 Merged 2026-12-21 22:49 UTC
 
 <a href="shots/2026-W52/pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/"><img src="shots/2026-W52/pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
-
-### [#1180 feat(avatar): pan the dressing room and character lab views with the arrow keys](https://github.com/dpologdvinity/daydaze/pull/1180)
-
-Merged 2026-12-21 22:43 UTC
-
-<a href="shots/2026-W52/pr-1180-feat-avatar-pan-the-dressing-room-and-ch/"><img src="shots/2026-W52/pr-1180-feat-avatar-pan-the-dressing-room-and-ch/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>

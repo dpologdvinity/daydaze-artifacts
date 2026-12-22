@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1218 fix(ui): give smoking prompt buttons full row and stop repeating vending title](https://github.com/dpologdvinity/daydaze/pull/1218)
+
+Merged 2026-12-22 04:18 UTC. [2 screenshots](pr-1218-fix-ui-give-smoking-prompt-buttons-full/README.md)
+
+<a href="pr-1218-fix-ui-give-smoking-prompt-buttons-full/"><img src="pr-1218-fix-ui-give-smoking-prompt-buttons-full/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1206 fix(ui): style mirror's Open Character Lab link and clear the tab bar](https://github.com/dpologdvinity/daydaze/pull/1206)
 
 Merged 2026-12-22 04:00 UTC. [1 screenshot](pr-1206-fix-ui-style-mirror-s-open-character-lab/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 03:58 UTC. [5 screenshots](pr-1214-fix-city-drop-resolved-food
 
 Merged 2026-12-22 02:06 UTC. [1 screenshot](pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/README.md)
 
-<a href="pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/"><img src="pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/clay-day.jpg" alt="clay-day.jpg"></a>
+<a href="pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/"><img src="pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/clay-day.jpg" width="320" alt="clay-day.jpg"></a>
 
 ## [#1123 feat(avatar): archive four hairstyles beyond saving](https://github.com/dpologdvinity/daydaze/pull/1123)
 

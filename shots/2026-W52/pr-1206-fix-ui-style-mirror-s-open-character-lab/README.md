@@ -6,7 +6,7 @@ Merged 2026-12-22 04:00 UTC as `32a56de`. [All weeks](../../../README.md)
 
 Issues: [#1133](https://github.com/dpologdvinity/daydaze/issues/1133)
 
-Previous: [#1214 fix(city): drop resolved food-bistro-rue exception from KNOWN\_BLOCKED](../../2026-W52/pr-1214-fix-city-drop-resolved-food-bistro-rue-e/README.md)
+Previous: [#1214 fix(city): drop resolved food-bistro-rue exception from KNOWN\_BLOCKED](../../2026-W52/pr-1214-fix-city-drop-resolved-food-bistro-rue-e/README.md) | Next: [#1218 fix(ui): give smoking prompt buttons full row and stop repeating vending title](../../2026-W52/pr-1218-fix-ui-give-smoking-prompt-buttons-full/README.md)
 
 ## What this PR did
 
