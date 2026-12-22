@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 40 |
+| [2026-W52](shots/2026-W52/) | 41 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1203 fix(avatar): fit curled high pony to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1203)
+
+Merged 2026-12-22 05:06 UTC
+
+<a href="shots/2026-W52/pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/"><img src="shots/2026-W52/pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ### [#1202 fix(city): keep furniture and street trees clear of doors](https://github.com/dpologdvinity/daydaze/pull/1202)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 04:18 UTC
 Merged 2026-12-22 04:00 UTC
 
 <a href="shots/2026-W52/pr-1206-fix-ui-style-mirror-s-open-character-lab/"><img src="shots/2026-W52/pr-1206-fix-ui-style-mirror-s-open-character-lab/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
-
-### [#1214 fix(city): drop resolved food-bistro-rue exception from KNOWN\_BLOCKED](https://github.com/dpologdvinity/daydaze/pull/1214)
-
-Merged 2026-12-22 03:58 UTC
-
-<a href="shots/2026-W52/pr-1214-fix-city-drop-resolved-food-bistro-rue-e/"><img src="shots/2026-W52/pr-1214-fix-city-drop-resolved-food-bistro-rue-e/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>

@@ -1,0 +1,3 @@
+Refit Braided tail with bangs to the mannequin the source was sculpted on. The collection includes multiple mannequins; select the nearby head before fitting, lift the hair locally off the doll's skin and retain the existing ponytail swing. Both body variants and their distant twins are updated, with a newly rendered closet tile. The source has no image textures, so the existing combed strand material remains. The near build requests full source geometry.
+
+Refs [#1128](https://github.com/dpologdvinity/daydaze/issues/1128)

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1203 fix(avatar): fit curled high pony to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1203)
+
+Merged 2026-12-22 05:06 UTC. [4 screenshots](pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/README.md)
+
+<a href="pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/"><img src="pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+
 ## [#1202 fix(city): keep furniture and street trees clear of doors](https://github.com/dpologdvinity/daydaze/pull/1202)
 
 Merged 2026-12-22 04:55 UTC. [5 screenshots](pr-1202-fix-city-keep-furniture-and-street-trees/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 04:33 UTC. [1 screenshot](pr-1191-fix-avatar-keep-black-hair-s
 
 Merged 2026-12-22 04:29 UTC. [4 screenshots](pr-1213-fix-avatar-keep-source-hair-geometry-unc/README.md)
 
-<a href="pr-1213-fix-avatar-keep-source-hair-geometry-unc/"><img src="pr-1213-fix-avatar-keep-source-hair-geometry-unc/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+<a href="pr-1213-fix-avatar-keep-source-hair-geometry-unc/"><img src="pr-1213-fix-avatar-keep-source-hair-geometry-unc/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ## [#1201 fix(skatepark): move exit pad clear of bleachers](https://github.com/dpologdvinity/daydaze/pull/1201)
 
