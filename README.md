@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 45 |
+| [2026-W52](shots/2026-W52/) | 46 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
@@ -19,6 +19,12 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 Merged 2026-12-22 05:46 UTC
 
 <a href="shots/2026-W52/pr-1221-test-art-self-check-refit-hair-thin-and/"><img src="shots/2026-W52/pr-1221-test-art-self-check-refit-hair-thin-and/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
+
+### [#1210 fix(speedway): derive car roll and pitch from full bankHeight gradient](https://github.com/dpologdvinity/daydaze/pull/1210)
+
+Merged 2026-12-22 05:45 UTC
+
+<a href="shots/2026-W52/pr-1210-fix-speedway-derive-car-roll-and-pitch-f/"><img src="shots/2026-W52/pr-1210-fix-speedway-derive-car-roll-and-pitch-f/speedway-trophy.jpg" width="320" alt="speedway-trophy.jpg"></a>
 
 ### [#1227 fix(client): prevent DressingStudio data-studio from staying stuck on loading](https://github.com/dpologdvinity/daydaze/pull/1227)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 04:29 UTC
 Merged 2026-12-22 04:28 UTC
 
 <a href="shots/2026-W52/pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/"><img src="shots/2026-W52/pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/skatepark-trophy.jpg" width="320" alt="skatepark-trophy.jpg"></a>
-
-### [#1212 fix(avatar): fit bangs and top knot to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1212)
-
-Merged 2026-12-22 04:26 UTC
-
-<a href="shots/2026-W52/pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/"><img src="shots/2026-W52/pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>

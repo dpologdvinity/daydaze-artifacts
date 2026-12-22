@@ -8,6 +8,12 @@ Merged 2026-12-22 05:46 UTC. [4 screenshots](pr-1221-test-art-self-check-refit-h
 
 <a href="pr-1221-test-art-self-check-refit-hair-thin-and/"><img src="pr-1221-test-art-self-check-refit-hair-thin-and/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
 
+## [#1210 fix(speedway): derive car roll and pitch from full bankHeight gradient](https://github.com/dpologdvinity/daydaze/pull/1210)
+
+Merged 2026-12-22 05:45 UTC. [1 screenshot](pr-1210-fix-speedway-derive-car-roll-and-pitch-f/README.md)
+
+<a href="pr-1210-fix-speedway-derive-car-roll-and-pitch-f/"><img src="pr-1210-fix-speedway-derive-car-roll-and-pitch-f/speedway-trophy.jpg" alt="speedway-trophy.jpg"></a>
+
 ## [#1227 fix(client): prevent DressingStudio data-studio from staying stuck on loading](https://github.com/dpologdvinity/daydaze/pull/1227)
 
 Merged 2026-12-22 05:34 UTC. [1 screenshot](pr-1227-fix-client-prevent-dressingstudio-data-s/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 05:34 UTC. [1 screenshot](pr-1227-fix-client-prevent-dressings
 
 Merged 2026-12-22 05:30 UTC. [1 screenshot](pr-1222-fix-net-go-to-friend-walks-into-the-frie/README.md)
 
-<a href="pr-1222-fix-net-go-to-friend-walks-into-the-frie/"><img src="pr-1222-fix-net-go-to-friend-walks-into-the-frie/friends-panel.jpg" alt="friends-panel.jpg"></a>
+<a href="pr-1222-fix-net-go-to-friend-walks-into-the-frie/"><img src="pr-1222-fix-net-go-to-friend-walks-into-the-frie/friends-panel.jpg" width="320" alt="friends-panel.jpg"></a>
 
 ## [#1203 fix(avatar): fit curled high pony to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1203)
 

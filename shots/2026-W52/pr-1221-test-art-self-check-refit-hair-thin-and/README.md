@@ -6,7 +6,7 @@ Merged 2026-12-22 05:46 UTC as `bd2152a`. [All weeks](../../../README.md)
 
 Issues: [#1139](https://github.com/dpologdvinity/daydaze/issues/1139)
 
-Previous: [#1227 fix(client): prevent DressingStudio data-studio from staying stuck on loading](../../2026-W52/pr-1227-fix-client-prevent-dressingstudio-data-s/README.md)
+Previous: [#1210 fix(speedway): derive car roll and pitch from full bankHeight gradient](../../2026-W52/pr-1210-fix-speedway-derive-car-roll-and-pitch-f/README.md)
 
 ## What this PR did
 
