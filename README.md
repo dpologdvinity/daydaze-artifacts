@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 49 |
+| [2026-W52](shots/2026-W52/) | 50 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1242 feat(avatar): allow any RGB color for eyeliner and eyelashes](https://github.com/dpologdvinity/daydaze/pull/1242)
+
+Merged 2026-12-22 23:32 UTC
+
+<a href="shots/2026-W52/pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/"><img src="shots/2026-W52/pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>
 
 ### [#1225 feat(game): fashion show fit score, NPC verdict and fit-check prize](https://github.com/dpologdvinity/daydaze/pull/1225)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 05:06 UTC
 Merged 2026-12-22 05:03 UTC
 
 <a href="shots/2026-W52/pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/"><img src="shots/2026-W52/pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>
-
-### [#1202 fix(city): keep furniture and street trees clear of doors](https://github.com/dpologdvinity/daydaze/pull/1202)
-
-Merged 2026-12-22 04:55 UTC
-
-<a href="shots/2026-W52/pr-1202-fix-city-keep-furniture-and-street-trees/"><img src="shots/2026-W52/pr-1202-fix-city-keep-furniture-and-street-trees/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>

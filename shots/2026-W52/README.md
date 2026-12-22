@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1242 feat(avatar): allow any RGB color for eyeliner and eyelashes](https://github.com/dpologdvinity/daydaze/pull/1242)
+
+Merged 2026-12-22 23:32 UTC. [6 screenshots](pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/README.md)
+
+<a href="pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/"><img src="pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/closet-glasses.jpg" alt="closet-glasses.jpg"></a>
+
 ## [#1225 feat(game): fashion show fit score, NPC verdict and fit-check prize](https://github.com/dpologdvinity/daydaze/pull/1225)
 
 Merged 2026-12-22 08:24 UTC. [3 screenshots](pr-1225-feat-game-fashion-show-fit-score-npc-ver/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 06:45 UTC. [5 screenshots](pr-1219-feat-avatar-eight-more-face
 
 Merged 2026-12-22 06:43 UTC. [4 screenshots](pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/README.md)
 
-<a href="pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/"><img src="pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+<a href="pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/"><img src="pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ## [#1221 test(art): self-check refit\_hair thin and in\_boxes, tidy option notes](https://github.com/dpologdvinity/daydaze/pull/1221)
 

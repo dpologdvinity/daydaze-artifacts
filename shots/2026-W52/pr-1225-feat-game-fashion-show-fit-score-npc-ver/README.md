@@ -6,7 +6,7 @@ Merged 2026-12-22 08:24 UTC as `38f9e08`. [All weeks](../../../README.md)
 
 Issues: [#855](https://github.com/dpologdvinity/daydaze/issues/855)
 
-Previous: [#1219 feat(avatar): eight more face sliders (width, lip corners, lips, eyes, forehead, cheeks)](../../2026-W52/pr-1219-feat-avatar-eight-more-face-sliders-widt/README.md)
+Previous: [#1219 feat(avatar): eight more face sliders (width, lip corners, lips, eyes, forehead, cheeks)](../../2026-W52/pr-1219-feat-avatar-eight-more-face-sliders-widt/README.md) | Next: [#1242 feat(avatar): allow any RGB color for eyeliner and eyelashes](../../2026-W52/pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/README.md)
 
 ## What this PR did
 
