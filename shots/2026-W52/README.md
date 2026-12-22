@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1221 test(art): self-check refit\_hair thin and in\_boxes, tidy option notes](https://github.com/dpologdvinity/daydaze/pull/1221)
+
+Merged 2026-12-22 05:46 UTC. [4 screenshots](pr-1221-test-art-self-check-refit-hair-thin-and/README.md)
+
+<a href="pr-1221-test-art-self-check-refit-hair-thin-and/"><img src="pr-1221-test-art-self-check-refit-hair-thin-and/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+
 ## [#1227 fix(client): prevent DressingStudio data-studio from staying stuck on loading](https://github.com/dpologdvinity/daydaze/pull/1227)
 
 Merged 2026-12-22 05:34 UTC. [1 screenshot](pr-1227-fix-client-prevent-dressingstudio-data-s/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 05:30 UTC. [1 screenshot](pr-1222-fix-net-go-to-friend-walks-i
 
 Merged 2026-12-22 05:06 UTC. [4 screenshots](pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/README.md)
 
-<a href="pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/"><img src="pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+<a href="pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/"><img src="pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ## [#1192 feat(avatar): more eyeliner, lash, lip, cheek, brow and skin tone choices](https://github.com/dpologdvinity/daydaze/pull/1192)
 

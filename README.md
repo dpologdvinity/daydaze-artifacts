@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 44 |
+| [2026-W52](shots/2026-W52/) | 45 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1221 test(art): self-check refit\_hair thin and in\_boxes, tidy option notes](https://github.com/dpologdvinity/daydaze/pull/1221)
+
+Merged 2026-12-22 05:46 UTC
+
+<a href="shots/2026-W52/pr-1221-test-art-self-check-refit-hair-thin-and/"><img src="shots/2026-W52/pr-1221-test-art-self-check-refit-hair-thin-and/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ### [#1227 fix(client): prevent DressingStudio data-studio from staying stuck on loading](https://github.com/dpologdvinity/daydaze/pull/1227)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 04:28 UTC
 Merged 2026-12-22 04:26 UTC
 
 <a href="shots/2026-W52/pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/"><img src="shots/2026-W52/pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
-
-### [#1211 fix(rooms): keep seal show active across Aquarium remounts](https://github.com/dpologdvinity/daydaze/pull/1211)
-
-Merged 2026-12-22 04:22 UTC
-
-<a href="shots/2026-W52/pr-1211-fix-rooms-keep-seal-show-active-across-a/"><img src="shots/2026-W52/pr-1211-fix-rooms-keep-seal-show-active-across-a/aquarium.jpg" width="320" alt="aquarium.jpg"></a>

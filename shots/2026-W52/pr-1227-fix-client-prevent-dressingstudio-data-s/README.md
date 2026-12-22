@@ -6,7 +6,7 @@ Merged 2026-12-22 05:34 UTC as `7fc0fd5`. [All weeks](../../../README.md)
 
 Issues: [#1151](https://github.com/dpologdvinity/daydaze/issues/1151)
 
-Previous: [#1222 fix(net): Go to friend walks into the friend's venue when already in the city](../../2026-W52/pr-1222-fix-net-go-to-friend-walks-into-the-frie/README.md)
+Previous: [#1222 fix(net): Go to friend walks into the friend's venue when already in the city](../../2026-W52/pr-1222-fix-net-go-to-friend-walks-into-the-frie/README.md) | Next: [#1221 test(art): self-check refit\_hair thin and in\_boxes, tidy option notes](../../2026-W52/pr-1221-test-art-self-check-refit-hair-thin-and/README.md)
 
 ## What this PR did
 
