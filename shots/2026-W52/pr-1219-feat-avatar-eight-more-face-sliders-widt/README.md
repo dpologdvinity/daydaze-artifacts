@@ -6,7 +6,7 @@ Merged 2026-12-22 06:45 UTC as `70776b1`. [All weeks](../../../README.md)
 
 Issues: [#762](https://github.com/dpologdvinity/daydaze/issues/762)
 
-Previous: [#1196 feat(avatar): add brushed-up crop hairstyle](../../2026-W52/pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/README.md)
+Previous: [#1196 feat(avatar): add brushed-up crop hairstyle](../../2026-W52/pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/README.md) | Next: [#1225 feat(game): fashion show fit score, NPC verdict and fit-check prize](../../2026-W52/pr-1225-feat-game-fashion-show-fit-score-npc-ver/README.md)
 
 ## What this PR did
 

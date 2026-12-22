@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1225 feat(game): fashion show fit score, NPC verdict and fit-check prize](https://github.com/dpologdvinity/daydaze/pull/1225)
+
+Merged 2026-12-22 08:24 UTC. [3 screenshots](pr-1225-feat-game-fashion-show-fit-score-npc-ver/README.md)
+
+<a href="pr-1225-feat-game-fashion-show-fit-score-npc-ver/"><img src="pr-1225-feat-game-fashion-show-fit-score-npc-ver/menu-ladders.jpg" alt="menu-ladders.jpg"></a>
+
 ## [#1219 feat(avatar): eight more face sliders (width, lip corners, lips, eyes, forehead, cheeks)](https://github.com/dpologdvinity/daydaze/pull/1219)
 
 Merged 2026-12-22 06:45 UTC. [5 screenshots](pr-1219-feat-avatar-eight-more-face-sliders-widt/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 06:43 UTC. [4 screenshots](pr-1196-feat-avatar-add-brushed-up-
 
 Merged 2026-12-22 05:46 UTC. [4 screenshots](pr-1221-test-art-self-check-refit-hair-thin-and/README.md)
 
-<a href="pr-1221-test-art-self-check-refit-hair-thin-and/"><img src="pr-1221-test-art-self-check-refit-hair-thin-and/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+<a href="pr-1221-test-art-self-check-refit-hair-thin-and/"><img src="pr-1221-test-art-self-check-refit-hair-thin-and/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ## [#1210 fix(speedway): derive car roll and pitch from full bankHeight gradient](https://github.com/dpologdvinity/daydaze/pull/1210)
 

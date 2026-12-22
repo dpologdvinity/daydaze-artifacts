@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 48 |
+| [2026-W52](shots/2026-W52/) | 49 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1225 feat(game): fashion show fit score, NPC verdict and fit-check prize](https://github.com/dpologdvinity/daydaze/pull/1225)
+
+Merged 2026-12-22 08:24 UTC
+
+<a href="shots/2026-W52/pr-1225-feat-game-fashion-show-fit-score-npc-ver/"><img src="shots/2026-W52/pr-1225-feat-game-fashion-show-fit-score-npc-ver/menu-ladders.jpg" width="320" alt="menu-ladders.jpg"></a>
 
 ### [#1219 feat(avatar): eight more face sliders (width, lip corners, lips, eyes, forehead, cheeks)](https://github.com/dpologdvinity/daydaze/pull/1219)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 05:03 UTC
 Merged 2026-12-22 04:55 UTC
 
 <a href="shots/2026-W52/pr-1202-fix-city-keep-furniture-and-street-trees/"><img src="shots/2026-W52/pr-1202-fix-city-keep-furniture-and-street-trees/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>
-
-### [#1191 fix(avatar): keep black hair's own hue instead of lifting it to brown](https://github.com/dpologdvinity/daydaze/pull/1191)
-
-Merged 2026-12-22 04:33 UTC
-
-<a href="shots/2026-W52/pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/"><img src="shots/2026-W52/pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/plaza.jpg" width="320" alt="plaza.jpg"></a>
