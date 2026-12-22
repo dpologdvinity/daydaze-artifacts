@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 36 |
+| [2026-W52](shots/2026-W52/) | 37 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1213 fix(avatar): keep source hair geometry uncapped by default](https://github.com/dpologdvinity/daydaze/pull/1213)
+
+Merged 2026-12-22 04:29 UTC
+
+<a href="shots/2026-W52/pr-1213-fix-avatar-keep-source-hair-geometry-unc/"><img src="shots/2026-W52/pr-1213-fix-avatar-keep-source-hair-geometry-unc/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ### [#1212 fix(avatar): fit bangs and top knot to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1212)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 01:45 UTC
 Merged 2026-12-22 00:35 UTC
 
 <a href="shots/2026-W52/pr-1186-feat-avatar-split-lab-meshes-into-pieces/"><img src="shots/2026-W52/pr-1186-feat-avatar-split-lab-meshes-into-pieces/plaza.jpg" width="320" alt="plaza.jpg"></a>
-
-### [#1179 feat(avatar): freeze the dressing-room doll's pose with a button](https://github.com/dpologdvinity/daydaze/pull/1179)
-
-Merged 2026-12-21 23:55 UTC
-
-<a href="shots/2026-W52/pr-1179-feat-avatar-freeze-the-dressing-room-dol/"><img src="shots/2026-W52/pr-1179-feat-avatar-freeze-the-dressing-room-dol/city-day.jpg" width="320" alt="city-day.jpg"></a>

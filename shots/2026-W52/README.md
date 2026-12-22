@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1213 fix(avatar): keep source hair geometry uncapped by default](https://github.com/dpologdvinity/daydaze/pull/1213)
+
+Merged 2026-12-22 04:29 UTC. [4 screenshots](pr-1213-fix-avatar-keep-source-hair-geometry-unc/README.md)
+
+<a href="pr-1213-fix-avatar-keep-source-hair-geometry-unc/"><img src="pr-1213-fix-avatar-keep-source-hair-geometry-unc/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+
 ## [#1212 fix(avatar): fit bangs and top knot to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1212)
 
 Merged 2026-12-22 04:26 UTC. [4 screenshots](pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 04:22 UTC. [1 screenshot](pr-1211-fix-rooms-keep-seal-show-act
 
 Merged 2026-12-22 04:18 UTC. [2 screenshots](pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/README.md)
 
-<a href="pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/"><img src="pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/bowling-trophy.jpg" alt="bowling-trophy.jpg"></a>
+<a href="pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/"><img src="pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/bowling-trophy.jpg" width="320" alt="bowling-trophy.jpg"></a>
 
 ## [#1218 fix(ui): give smoking prompt buttons full row and stop repeating vending title](https://github.com/dpologdvinity/daydaze/pull/1218)
 

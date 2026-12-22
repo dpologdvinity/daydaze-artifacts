@@ -1,0 +1,3 @@
+The owner wants to preserve hair quality even when the source is dense. The refit pipeline's `FULL` setting previously defaulted to 40,000 triangles, ordinary refits to 8,000, and imported hair packs to 6,500. All three now default to no cap. Explicit build budgets remain available for separate distant variants. The repository instructions record the updated owner rule. Existing shipped GLBs remain as built until their individual refits are rebuilt.
+
+Refs [#1126](https://github.com/dpologdvinity/daydaze/issues/1126)
