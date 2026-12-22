@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1202 fix(city): keep furniture and street trees clear of doors](https://github.com/dpologdvinity/daydaze/pull/1202)
+
+Merged 2026-12-22 04:55 UTC. [5 screenshots](pr-1202-fix-city-keep-furniture-and-street-trees/README.md)
+
+<a href="pr-1202-fix-city-keep-furniture-and-street-trees/"><img src="pr-1202-fix-city-keep-furniture-and-street-trees/spot-aquarium.jpg" alt="spot-aquarium.jpg"></a>
+
 ## [#1191 fix(avatar): keep black hair's own hue instead of lifting it to brown](https://github.com/dpologdvinity/daydaze/pull/1191)
 
 Merged 2026-12-22 04:33 UTC. [1 screenshot](pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 04:29 UTC. [4 screenshots](pr-1213-fix-avatar-keep-source-hair
 
 Merged 2026-12-22 04:28 UTC. [1 screenshot](pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/README.md)
 
-<a href="pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/"><img src="pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/skatepark-trophy.jpg" alt="skatepark-trophy.jpg"></a>
+<a href="pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/"><img src="pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/skatepark-trophy.jpg" width="320" alt="skatepark-trophy.jpg"></a>
 
 ## [#1212 fix(avatar): fit bangs and top knot to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1212)
 
