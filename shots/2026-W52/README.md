@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1214 fix(city): drop resolved food-bistro-rue exception from KNOWN\_BLOCKED](https://github.com/dpologdvinity/daydaze/pull/1214)
+
+Merged 2026-12-22 03:58 UTC. [5 screenshots](pr-1214-fix-city-drop-resolved-food-bistro-rue-e/README.md)
+
+<a href="pr-1214-fix-city-drop-resolved-food-bistro-rue-e/"><img src="pr-1214-fix-city-drop-resolved-food-bistro-rue-e/spot-aquarium.jpg" alt="spot-aquarium.jpg"></a>
+
 ## [#1197 fix(rooms): map Clay Day wheel seat through room transform](https://github.com/dpologdvinity/daydaze/pull/1197)
 
 Merged 2026-12-22 02:06 UTC. [1 screenshot](pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 01:45 UTC. [6 screenshots](pr-1123-feat-avatar-archive-four-ha
 
 Merged 2026-12-22 00:35 UTC. [1 screenshot](pr-1186-feat-avatar-split-lab-meshes-into-pieces/README.md)
 
-<a href="pr-1186-feat-avatar-split-lab-meshes-into-pieces/"><img src="pr-1186-feat-avatar-split-lab-meshes-into-pieces/plaza.jpg" alt="plaza.jpg"></a>
+<a href="pr-1186-feat-avatar-split-lab-meshes-into-pieces/"><img src="pr-1186-feat-avatar-split-lab-meshes-into-pieces/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ## [#1179 feat(avatar): freeze the dressing-room doll's pose with a button](https://github.com/dpologdvinity/daydaze/pull/1179)
 

@@ -6,7 +6,7 @@ Merged 2026-12-22 02:06 UTC as `e97f69d`. [All weeks](../../../README.md)
 
 Issues: [#1115](https://github.com/dpologdvinity/daydaze/issues/1115)
 
-Previous: [#1123 feat(avatar): archive four hairstyles beyond saving](../../2026-W52/pr-1123-feat-avatar-archive-four-hairstyles-beyo/README.md)
+Previous: [#1123 feat(avatar): archive four hairstyles beyond saving](../../2026-W52/pr-1123-feat-avatar-archive-four-hairstyles-beyo/README.md) | Next: [#1214 fix(city): drop resolved food-bistro-rue exception from KNOWN\_BLOCKED](../../2026-W52/pr-1214-fix-city-drop-resolved-food-bistro-rue-e/README.md)
 
 ## What this PR did
 

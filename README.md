@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 30 |
+| [2026-W52](shots/2026-W52/) | 31 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1214 fix(city): drop resolved food-bistro-rue exception from KNOWN\_BLOCKED](https://github.com/dpologdvinity/daydaze/pull/1214)
+
+Merged 2026-12-22 03:58 UTC
+
+<a href="shots/2026-W52/pr-1214-fix-city-drop-resolved-food-bistro-rue-e/"><img src="shots/2026-W52/pr-1214-fix-city-drop-resolved-food-bistro-rue-e/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>
 
 ### [#1197 fix(rooms): map Clay Day wheel seat through room transform](https://github.com/dpologdvinity/daydaze/pull/1197)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 22:43 UTC
 Merged 2026-12-21 22:40 UTC
 
 <a href="shots/2026-W52/pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/"><img src="shots/2026-W52/pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/shop-panel.jpg" width="320" alt="shop-panel.jpg"></a>
-
-### [#1178 fix(avatar): hide the skin a garment covers instead of sinking the body](https://github.com/dpologdvinity/daydaze/pull/1178)
-
-Merged 2026-12-21 22:33 UTC
-
-<a href="shots/2026-W52/pr-1178-fix-avatar-hide-the-skin-a-garment-cover/"><img src="shots/2026-W52/pr-1178-fix-avatar-hide-the-skin-a-garment-cover/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
