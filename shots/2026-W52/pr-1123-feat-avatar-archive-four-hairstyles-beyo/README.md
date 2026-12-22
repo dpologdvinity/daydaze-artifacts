@@ -6,7 +6,7 @@ Merged 2026-12-22 01:45 UTC as `61cc67e`. [All weeks](../../../README.md)
 
 Issues: [#249](https://github.com/dpologdvinity/daydaze/issues/249), [#312](https://github.com/dpologdvinity/daydaze/issues/312)
 
-Previous: [#1186 feat(avatar): split lab meshes into pieces to move and resize](../../2026-W52/pr-1186-feat-avatar-split-lab-meshes-into-pieces/README.md)
+Previous: [#1186 feat(avatar): split lab meshes into pieces to move and resize](../../2026-W52/pr-1186-feat-avatar-split-lab-meshes-into-pieces/README.md) | Next: [#1197 fix(rooms): map Clay Day wheel seat through room transform](../../2026-W52/pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/README.md)
 
 ## What this PR did
 

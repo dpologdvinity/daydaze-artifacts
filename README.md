@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 29 |
+| [2026-W52](shots/2026-W52/) | 30 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1197 fix(rooms): map Clay Day wheel seat through room transform](https://github.com/dpologdvinity/daydaze/pull/1197)
+
+Merged 2026-12-22 02:06 UTC
+
+<a href="shots/2026-W52/pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/"><img src="shots/2026-W52/pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/clay-day.jpg" width="320" alt="clay-day.jpg"></a>
 
 ### [#1123 feat(avatar): archive four hairstyles beyond saving](https://github.com/dpologdvinity/daydaze/pull/1123)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 22:40 UTC
 Merged 2026-12-21 22:33 UTC
 
 <a href="shots/2026-W52/pr-1178-fix-avatar-hide-the-skin-a-garment-cover/"><img src="shots/2026-W52/pr-1178-fix-avatar-hide-the-skin-a-garment-cover/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
-
-### [#1175 fix(avatar): level the dressing-room doll's head so the face shows](https://github.com/dpologdvinity/daydaze/pull/1175)
-
-Merged 2026-12-21 22:05 UTC
-
-<a href="shots/2026-W52/pr-1175-fix-avatar-level-the-dressing-room-doll/"><img src="shots/2026-W52/pr-1175-fix-avatar-level-the-dressing-room-doll/plaza.jpg" width="320" alt="plaza.jpg"></a>

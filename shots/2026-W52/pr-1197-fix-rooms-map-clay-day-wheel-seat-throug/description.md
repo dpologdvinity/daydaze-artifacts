@@ -1,0 +1,17 @@
+Closes [#1115](https://github.com/dpologdvinity/daydaze/issues/1115)
+
+#### Summary
+- Add `src/client/rooms/pottery/seat.ts` with `wheelSeatWorld(matrixWorld, outPos)` to transform Clay Day's wheel seat position and facing yaw from room-local coordinates into world space (handles translation, Y rotation, and walk-in inset scale).
+- Update `src/client/rooms/Pottery.tsx` to attach a `<group ref={room} />`, update its world matrix when a throw starts, and map `player.seat` through `wheelSeatWorld` (same `localToWorld` pattern used by `Museum.tsx` and `SealShow.tsx` after [#874](https://github.com/dpologdvinity/daydaze/issues/874)).
+- Note on cleanup: `PlayerController.tsx` never writes `player.seat.position` back to `player.pos`, so clearing `player.seat = null` leaves the player at her standing position in Clay Day.
+
+#### Audit of other rooms
+Checked every `player.seat =` and `placePlayer(` call in `src/client/rooms/`:
+- `Museum.tsx` and `aquarium/SealShow.tsx` already use `localToWorld`.
+- `Pottery.tsx` was the only walk-in room setting `player.seat` in room-local coordinates.
+- Other callers (`Fishing`, `Catwalk`, `Gym`, `SurfShack`, `AmusementPark`, `CurlingSheet`, `Skatepark`, `Courtside`, `IceRink`, `SlideRace`, `ReefDive`) are standalone (non-walk-in) rooms.
+
+#### Tests
+- `node --experimental-strip-types --test src/client/rooms/pottery/seat.test.ts src/client/rooms/pottery/session.test.ts src/game/city/walkInSeats.test.ts` (6/6 passed).
+
+Screenshots: [README.md](https://github.com/dpologdvinity/daydaze/tree/screenshots/1197-fix-clay-day-wheel-seat/README.md)
