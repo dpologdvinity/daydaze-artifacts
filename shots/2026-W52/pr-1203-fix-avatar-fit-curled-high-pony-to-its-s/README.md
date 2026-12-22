@@ -6,7 +6,7 @@ Merged 2026-12-22 05:06 UTC as `f366f9c`. [All weeks](../../../README.md)
 
 Issues: [#1128](https://github.com/dpologdvinity/daydaze/issues/1128)
 
-Previous: [#1202 fix(city): keep furniture and street trees clear of doors](../../2026-W52/pr-1202-fix-city-keep-furniture-and-street-trees/README.md)
+Previous: [#1192 feat(avatar): more eyeliner, lash, lip, cheek, brow and skin tone choices](../../2026-W52/pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/README.md)
 
 ## What this PR did
 

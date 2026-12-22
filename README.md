@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 41 |
+| [2026-W52](shots/2026-W52/) | 42 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
@@ -19,6 +19,12 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 Merged 2026-12-22 05:06 UTC
 
 <a href="shots/2026-W52/pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/"><img src="shots/2026-W52/pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
+
+### [#1192 feat(avatar): more eyeliner, lash, lip, cheek, brow and skin tone choices](https://github.com/dpologdvinity/daydaze/pull/1192)
+
+Merged 2026-12-22 05:03 UTC
+
+<a href="shots/2026-W52/pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/"><img src="shots/2026-W52/pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>
 
 ### [#1202 fix(city): keep furniture and street trees clear of doors](https://github.com/dpologdvinity/daydaze/pull/1202)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 04:18 UTC
 Merged 2026-12-22 04:18 UTC
 
 <a href="shots/2026-W52/pr-1218-fix-ui-give-smoking-prompt-buttons-full/"><img src="shots/2026-W52/pr-1218-fix-ui-give-smoking-prompt-buttons-full/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1206 fix(ui): style mirror's Open Character Lab link and clear the tab bar](https://github.com/dpologdvinity/daydaze/pull/1206)
-
-Merged 2026-12-22 04:00 UTC
-
-<a href="shots/2026-W52/pr-1206-fix-ui-style-mirror-s-open-character-lab/"><img src="shots/2026-W52/pr-1206-fix-ui-style-mirror-s-open-character-lab/hud-city.jpg" width="320" alt="hud-city.jpg"></a>

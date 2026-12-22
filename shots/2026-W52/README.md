@@ -8,6 +8,12 @@ Merged 2026-12-22 05:06 UTC. [4 screenshots](pr-1203-fix-avatar-fit-curled-high-
 
 <a href="pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/"><img src="pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
 
+## [#1192 feat(avatar): more eyeliner, lash, lip, cheek, brow and skin tone choices](https://github.com/dpologdvinity/daydaze/pull/1192)
+
+Merged 2026-12-22 05:03 UTC. [6 screenshots](pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/README.md)
+
+<a href="pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/"><img src="pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/closet-glasses.jpg" alt="closet-glasses.jpg"></a>
+
 ## [#1202 fix(city): keep furniture and street trees clear of doors](https://github.com/dpologdvinity/daydaze/pull/1202)
 
 Merged 2026-12-22 04:55 UTC. [5 screenshots](pr-1202-fix-city-keep-furniture-and-street-trees/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 04:55 UTC. [5 screenshots](pr-1202-fix-city-keep-furniture-and
 
 Merged 2026-12-22 04:33 UTC. [1 screenshot](pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/README.md)
 
-<a href="pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/"><img src="pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/plaza.jpg" alt="plaza.jpg"></a>
+<a href="pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/"><img src="pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ## [#1213 fix(avatar): keep source hair geometry uncapped by default](https://github.com/dpologdvinity/daydaze/pull/1213)
 

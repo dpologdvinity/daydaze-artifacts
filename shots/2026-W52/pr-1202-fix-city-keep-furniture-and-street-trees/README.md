@@ -6,7 +6,7 @@ Merged 2026-12-22 04:55 UTC as `3b4e95e`. [All weeks](../../../README.md)
 
 Issues: [#934](https://github.com/dpologdvinity/daydaze/issues/934)
 
-Previous: [#1191 fix(avatar): keep black hair's own hue instead of lifting it to brown](../../2026-W52/pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/README.md) | Next: [#1203 fix(avatar): fit curled high pony to its source mannequin](../../2026-W52/pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/README.md)
+Previous: [#1191 fix(avatar): keep black hair's own hue instead of lifting it to brown](../../2026-W52/pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/README.md) | Next: [#1192 feat(avatar): more eyeliner, lash, lip, cheek, brow and skin tone choices](../../2026-W52/pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/README.md)
 
 ## What this PR did
 
