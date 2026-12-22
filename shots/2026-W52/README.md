@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1227 fix(client): prevent DressingStudio data-studio from staying stuck on loading](https://github.com/dpologdvinity/daydaze/pull/1227)
+
+Merged 2026-12-22 05:34 UTC. [1 screenshot](pr-1227-fix-client-prevent-dressingstudio-data-s/README.md)
+
+<a href="pr-1227-fix-client-prevent-dressingstudio-data-s/"><img src="pr-1227-fix-client-prevent-dressingstudio-data-s/plaza.jpg" alt="plaza.jpg"></a>
+
 ## [#1222 fix(net): Go to friend walks into the friend's venue when already in the city](https://github.com/dpologdvinity/daydaze/pull/1222)
 
 Merged 2026-12-22 05:30 UTC. [1 screenshot](pr-1222-fix-net-go-to-friend-walks-into-the-frie/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 05:06 UTC. [4 screenshots](pr-1203-fix-avatar-fit-curled-high-
 
 Merged 2026-12-22 05:03 UTC. [6 screenshots](pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/README.md)
 
-<a href="pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/"><img src="pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/closet-glasses.jpg" alt="closet-glasses.jpg"></a>
+<a href="pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/"><img src="pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>
 
 ## [#1202 fix(city): keep furniture and street trees clear of doors](https://github.com/dpologdvinity/daydaze/pull/1202)
 

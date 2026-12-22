@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 43 |
+| [2026-W52](shots/2026-W52/) | 44 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1227 fix(client): prevent DressingStudio data-studio from staying stuck on loading](https://github.com/dpologdvinity/daydaze/pull/1227)
+
+Merged 2026-12-22 05:34 UTC
+
+<a href="shots/2026-W52/pr-1227-fix-client-prevent-dressingstudio-data-s/"><img src="shots/2026-W52/pr-1227-fix-client-prevent-dressingstudio-data-s/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ### [#1222 fix(net): Go to friend walks into the friend's venue when already in the city](https://github.com/dpologdvinity/daydaze/pull/1222)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 04:26 UTC
 Merged 2026-12-22 04:22 UTC
 
 <a href="shots/2026-W52/pr-1211-fix-rooms-keep-seal-show-active-across-a/"><img src="shots/2026-W52/pr-1211-fix-rooms-keep-seal-show-active-across-a/aquarium.jpg" width="320" alt="aquarium.jpg"></a>
-
-### [#1204 fix(rooms): brighten Glow Bowl shoe counter and wall on low tier](https://github.com/dpologdvinity/daydaze/pull/1204)
-
-Merged 2026-12-22 04:18 UTC
-
-<a href="shots/2026-W52/pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/"><img src="shots/2026-W52/pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/bowling-trophy.jpg" width="320" alt="bowling-trophy.jpg"></a>

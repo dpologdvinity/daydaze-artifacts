@@ -6,7 +6,7 @@ Merged 2026-12-22 05:30 UTC as `0379aaf`. [All weeks](../../../README.md)
 
 Issues: [#1120](https://github.com/dpologdvinity/daydaze/issues/1120)
 
-Previous: [#1203 fix(avatar): fit curled high pony to its source mannequin](../../2026-W52/pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/README.md)
+Previous: [#1203 fix(avatar): fit curled high pony to its source mannequin](../../2026-W52/pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/README.md) | Next: [#1227 fix(client): prevent DressingStudio data-studio from staying stuck on loading](../../2026-W52/pr-1227-fix-client-prevent-dressingstudio-data-s/README.md)
 
 ## What this PR did
 
