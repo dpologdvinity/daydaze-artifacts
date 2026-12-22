@@ -14,11 +14,17 @@ Merged 2026-12-22 04:22 UTC. [1 screenshot](pr-1211-fix-rooms-keep-seal-show-act
 
 <a href="pr-1211-fix-rooms-keep-seal-show-active-across-a/"><img src="pr-1211-fix-rooms-keep-seal-show-active-across-a/aquarium.jpg" alt="aquarium.jpg"></a>
 
+## [#1204 fix(rooms): brighten Glow Bowl shoe counter and wall on low tier](https://github.com/dpologdvinity/daydaze/pull/1204)
+
+Merged 2026-12-22 04:18 UTC. [2 screenshots](pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/README.md)
+
+<a href="pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/"><img src="pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/bowling-trophy.jpg" alt="bowling-trophy.jpg"></a>
+
 ## [#1218 fix(ui): give smoking prompt buttons full row and stop repeating vending title](https://github.com/dpologdvinity/daydaze/pull/1218)
 
 Merged 2026-12-22 04:18 UTC. [2 screenshots](pr-1218-fix-ui-give-smoking-prompt-buttons-full/README.md)
 
-<a href="pr-1218-fix-ui-give-smoking-prompt-buttons-full/"><img src="pr-1218-fix-ui-give-smoking-prompt-buttons-full/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1218-fix-ui-give-smoking-prompt-buttons-full/"><img src="pr-1218-fix-ui-give-smoking-prompt-buttons-full/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1206 fix(ui): style mirror's Open Character Lab link and clear the tab bar](https://github.com/dpologdvinity/daydaze/pull/1206)
 

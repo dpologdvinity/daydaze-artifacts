@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 35 |
+| [2026-W52](shots/2026-W52/) | 36 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
@@ -25,6 +25,12 @@ Merged 2026-12-22 04:26 UTC
 Merged 2026-12-22 04:22 UTC
 
 <a href="shots/2026-W52/pr-1211-fix-rooms-keep-seal-show-active-across-a/"><img src="shots/2026-W52/pr-1211-fix-rooms-keep-seal-show-active-across-a/aquarium.jpg" width="320" alt="aquarium.jpg"></a>
+
+### [#1204 fix(rooms): brighten Glow Bowl shoe counter and wall on low tier](https://github.com/dpologdvinity/daydaze/pull/1204)
+
+Merged 2026-12-22 04:18 UTC
+
+<a href="shots/2026-W52/pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/"><img src="shots/2026-W52/pr-1204-fix-rooms-brighten-glow-bowl-shoe-counte/bowling-trophy.jpg" width="320" alt="bowling-trophy.jpg"></a>
 
 ### [#1218 fix(ui): give smoking prompt buttons full row and stop repeating vending title](https://github.com/dpologdvinity/daydaze/pull/1218)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 00:35 UTC
 Merged 2026-12-21 23:55 UTC
 
 <a href="shots/2026-W52/pr-1179-feat-avatar-freeze-the-dressing-room-dol/"><img src="shots/2026-W52/pr-1179-feat-avatar-freeze-the-dressing-room-dol/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1185 feat(avatar): character lab view tools](https://github.com/dpologdvinity/daydaze/pull/1185)
-
-Merged 2026-12-21 23:44 UTC
-
-<a href="shots/2026-W52/pr-1185-feat-avatar-character-lab-view-tools/"><img src="shots/2026-W52/pr-1185-feat-avatar-character-lab-view-tools/plaza.jpg" width="320" alt="plaza.jpg"></a>
