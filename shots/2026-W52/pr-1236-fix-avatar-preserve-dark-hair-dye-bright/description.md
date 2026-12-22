@@ -1,0 +1,3 @@
+Follow-up to [#1191](https://github.com/dpologdvinity/daydaze/issues/1191). The hair dye floor preserved hue but used linear lightness. It turned Ink (`#1b1014`) into `#4a323b` and pure black into `#3f3f3f` before lighting. Apply the small floor in the swatch's sRGB color space so Ink and other dark swatches keep their intended brightness. Pure black still has a small amount of diffuse color to show detail.
+
+Refs [#312](https://github.com/dpologdvinity/daydaze/issues/312).

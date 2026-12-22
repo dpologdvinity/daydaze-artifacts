@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1242
 
 Merged 2026-12-22 23:32 UTC as `8c3b1a0`. [All weeks](../../../README.md)
 
-Previous: [#1225 feat(game): fashion show fit score, NPC verdict and fit-check prize](../../2026-W52/pr-1225-feat-game-fashion-show-fit-score-npc-ver/README.md)
+Previous: [#1225 feat(game): fashion show fit score, NPC verdict and fit-check prize](../../2026-W52/pr-1225-feat-game-fashion-show-fit-score-npc-ver/README.md) | Next: [#1236 fix(avatar): preserve dark hair dye brightness](../../2026-W52/pr-1236-fix-avatar-preserve-dark-hair-dye-bright/README.md)
 
 ## What this PR did
 

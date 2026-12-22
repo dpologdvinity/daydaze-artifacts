@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 50 |
+| [2026-W52](shots/2026-W52/) | 51 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1236 fix(avatar): preserve dark hair dye brightness](https://github.com/dpologdvinity/daydaze/pull/1236)
+
+Merged 2026-12-22 23:34 UTC
+
+<a href="shots/2026-W52/pr-1236-fix-avatar-preserve-dark-hair-dye-bright/"><img src="shots/2026-W52/pr-1236-fix-avatar-preserve-dark-hair-dye-bright/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ### [#1242 feat(avatar): allow any RGB color for eyeliner and eyelashes](https://github.com/dpologdvinity/daydaze/pull/1242)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 05:30 UTC
 Merged 2026-12-22 05:06 UTC
 
 <a href="shots/2026-W52/pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/"><img src="shots/2026-W52/pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
-
-### [#1192 feat(avatar): more eyeliner, lash, lip, cheek, brow and skin tone choices](https://github.com/dpologdvinity/daydaze/pull/1192)
-
-Merged 2026-12-22 05:03 UTC
-
-<a href="shots/2026-W52/pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/"><img src="shots/2026-W52/pr-1192-feat-avatar-more-eyeliner-lash-lip-cheek/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>

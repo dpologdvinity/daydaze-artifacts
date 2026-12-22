@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1236 fix(avatar): preserve dark hair dye brightness](https://github.com/dpologdvinity/daydaze/pull/1236)
+
+Merged 2026-12-22 23:34 UTC. [1 screenshot](pr-1236-fix-avatar-preserve-dark-hair-dye-bright/README.md)
+
+<a href="pr-1236-fix-avatar-preserve-dark-hair-dye-bright/"><img src="pr-1236-fix-avatar-preserve-dark-hair-dye-bright/plaza.jpg" alt="plaza.jpg"></a>
+
 ## [#1242 feat(avatar): allow any RGB color for eyeliner and eyelashes](https://github.com/dpologdvinity/daydaze/pull/1242)
 
 Merged 2026-12-22 23:32 UTC. [6 screenshots](pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 08:24 UTC. [3 screenshots](pr-1225-feat-game-fashion-show-fit-
 
 Merged 2026-12-22 06:45 UTC. [5 screenshots](pr-1219-feat-avatar-eight-more-face-sliders-widt/README.md)
 
-<a href="pr-1219-feat-avatar-eight-more-face-sliders-widt/"><img src="pr-1219-feat-avatar-eight-more-face-sliders-widt/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+<a href="pr-1219-feat-avatar-eight-more-face-sliders-widt/"><img src="pr-1219-feat-avatar-eight-more-face-sliders-widt/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ## [#1196 feat(avatar): add brushed-up crop hairstyle](https://github.com/dpologdvinity/daydaze/pull/1196)
 
