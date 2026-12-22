@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1186 feat(avatar): split lab meshes into pieces to move and resize](https://github.com/dpologdvinity/daydaze/pull/1186)
+
+Merged 2026-12-22 00:35 UTC. [1 screenshot](pr-1186-feat-avatar-split-lab-meshes-into-pieces/README.md)
+
+<a href="pr-1186-feat-avatar-split-lab-meshes-into-pieces/"><img src="pr-1186-feat-avatar-split-lab-meshes-into-pieces/plaza.jpg" alt="plaza.jpg"></a>
+
 ## [#1179 feat(avatar): freeze the dressing-room doll's pose with a button](https://github.com/dpologdvinity/daydaze/pull/1179)
 
 Merged 2026-12-21 23:55 UTC. [6 screenshots](pr-1179-feat-avatar-freeze-the-dressing-room-dol/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 23:44 UTC. [1 screenshot](pr-1185-feat-avatar-character-lab-vi
 
 Merged 2026-12-21 22:49 UTC. [1 screenshot](pr-1177-feat-avatar-hide-clothes-in-the-characte/README.md)
 
-<a href="pr-1177-feat-avatar-hide-clothes-in-the-characte/"><img src="pr-1177-feat-avatar-hide-clothes-in-the-characte/plaza.jpg" alt="plaza.jpg"></a>
+<a href="pr-1177-feat-avatar-hide-clothes-in-the-characte/"><img src="pr-1177-feat-avatar-hide-clothes-in-the-characte/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ## [#1187 Revert "fix(avatar): hide the skin a garment covers instead of sinking the body"](https://github.com/dpologdvinity/daydaze/pull/1187)
 

@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1179
 
 Merged 2026-12-21 23:55 UTC as `953c936`. [All weeks](../../../README.md)
 
-Previous: [#1185 feat(avatar): character lab view tools](../../2026-W52/pr-1185-feat-avatar-character-lab-view-tools/README.md)
+Previous: [#1185 feat(avatar): character lab view tools](../../2026-W52/pr-1185-feat-avatar-character-lab-view-tools/README.md) | Next: [#1186 feat(avatar): split lab meshes into pieces to move and resize](../../2026-W52/pr-1186-feat-avatar-split-lab-meshes-into-pieces/README.md)
 
 ## What this PR did
 

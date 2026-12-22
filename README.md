@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 27 |
+| [2026-W52](shots/2026-W52/) | 28 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1186 feat(avatar): split lab meshes into pieces to move and resize](https://github.com/dpologdvinity/daydaze/pull/1186)
+
+Merged 2026-12-22 00:35 UTC
+
+<a href="shots/2026-W52/pr-1186-feat-avatar-split-lab-meshes-into-pieces/"><img src="shots/2026-W52/pr-1186-feat-avatar-split-lab-meshes-into-pieces/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ### [#1179 feat(avatar): freeze the dressing-room doll's pose with a button](https://github.com/dpologdvinity/daydaze/pull/1179)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 22:05 UTC
 Merged 2026-12-21 20:40 UTC
 
 <a href="shots/2026-W52/pr-1163-feat-avatar-rebuild-the-makehuman-braids/"><img src="shots/2026-W52/pr-1163-feat-avatar-rebuild-the-makehuman-braids/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1161 feat(avatar): keep a refit hair's own textures; hime-cut and straight-bangs at full detail](https://github.com/dpologdvinity/daydaze/pull/1161)
-
-Merged 2026-12-21 17:47 UTC
-
-<a href="shots/2026-W52/pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/"><img src="shots/2026-W52/pr-1161-feat-avatar-keep-a-refit-hair-s-own-text/plaza.jpg" width="320" alt="plaza.jpg"></a>
