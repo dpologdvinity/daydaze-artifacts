@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 46 |
+| [2026-W52](shots/2026-W52/) | 47 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1196 feat(avatar): add brushed-up crop hairstyle](https://github.com/dpologdvinity/daydaze/pull/1196)
+
+Merged 2026-12-22 06:43 UTC
+
+<a href="shots/2026-W52/pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/"><img src="shots/2026-W52/pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ### [#1221 test(art): self-check refit\_hair thin and in\_boxes, tidy option notes](https://github.com/dpologdvinity/daydaze/pull/1221)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 04:33 UTC
 Merged 2026-12-22 04:29 UTC
 
 <a href="shots/2026-W52/pr-1213-fix-avatar-keep-source-hair-geometry-unc/"><img src="shots/2026-W52/pr-1213-fix-avatar-keep-source-hair-geometry-unc/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
-
-### [#1201 fix(skatepark): move exit pad clear of bleachers](https://github.com/dpologdvinity/daydaze/pull/1201)
-
-Merged 2026-12-22 04:28 UTC
-
-<a href="shots/2026-W52/pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/"><img src="shots/2026-W52/pr-1201-fix-skatepark-move-exit-pad-clear-of-ble/skatepark-trophy.jpg" width="320" alt="skatepark-trophy.jpg"></a>

@@ -6,7 +6,7 @@ Merged 2026-12-22 05:46 UTC as `bd2152a`. [All weeks](../../../README.md)
 
 Issues: [#1139](https://github.com/dpologdvinity/daydaze/issues/1139)
 
-Previous: [#1210 fix(speedway): derive car roll and pitch from full bankHeight gradient](../../2026-W52/pr-1210-fix-speedway-derive-car-roll-and-pitch-f/README.md)
+Previous: [#1210 fix(speedway): derive car roll and pitch from full bankHeight gradient](../../2026-W52/pr-1210-fix-speedway-derive-car-roll-and-pitch-f/README.md) | Next: [#1196 feat(avatar): add brushed-up crop hairstyle](../../2026-W52/pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/README.md)
 
 ## What this PR did
 

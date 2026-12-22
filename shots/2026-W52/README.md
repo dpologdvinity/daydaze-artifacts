@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1196 feat(avatar): add brushed-up crop hairstyle](https://github.com/dpologdvinity/daydaze/pull/1196)
+
+Merged 2026-12-22 06:43 UTC. [4 screenshots](pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/README.md)
+
+<a href="pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/"><img src="pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+
 ## [#1221 test(art): self-check refit\_hair thin and in\_boxes, tidy option notes](https://github.com/dpologdvinity/daydaze/pull/1221)
 
 Merged 2026-12-22 05:46 UTC. [4 screenshots](pr-1221-test-art-self-check-refit-hair-thin-and/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 05:45 UTC. [1 screenshot](pr-1210-fix-speedway-derive-car-roll
 
 Merged 2026-12-22 05:34 UTC. [1 screenshot](pr-1227-fix-client-prevent-dressingstudio-data-s/README.md)
 
-<a href="pr-1227-fix-client-prevent-dressingstudio-data-s/"><img src="pr-1227-fix-client-prevent-dressingstudio-data-s/plaza.jpg" alt="plaza.jpg"></a>
+<a href="pr-1227-fix-client-prevent-dressingstudio-data-s/"><img src="pr-1227-fix-client-prevent-dressingstudio-data-s/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ## [#1222 fix(net): Go to friend walks into the friend's venue when already in the city](https://github.com/dpologdvinity/daydaze/pull/1222)
 
