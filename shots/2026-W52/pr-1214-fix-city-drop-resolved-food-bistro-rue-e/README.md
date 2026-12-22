@@ -6,7 +6,7 @@ Merged 2026-12-22 03:58 UTC as `128d3cf`. [All weeks](../../../README.md)
 
 Issues: [#1087](https://github.com/dpologdvinity/daydaze/issues/1087)
 
-Previous: [#1197 fix(rooms): map Clay Day wheel seat through room transform](../../2026-W52/pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/README.md)
+Previous: [#1197 fix(rooms): map Clay Day wheel seat through room transform](../../2026-W52/pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/README.md) | Next: [#1206 fix(ui): style mirror's Open Character Lab link and clear the tab bar](../../2026-W52/pr-1206-fix-ui-style-mirror-s-open-character-lab/README.md)
 
 ## What this PR did
 

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1206 fix(ui): style mirror's Open Character Lab link and clear the tab bar](https://github.com/dpologdvinity/daydaze/pull/1206)
+
+Merged 2026-12-22 04:00 UTC. [1 screenshot](pr-1206-fix-ui-style-mirror-s-open-character-lab/README.md)
+
+<a href="pr-1206-fix-ui-style-mirror-s-open-character-lab/"><img src="pr-1206-fix-ui-style-mirror-s-open-character-lab/hud-city.jpg" alt="hud-city.jpg"></a>
+
 ## [#1214 fix(city): drop resolved food-bistro-rue exception from KNOWN\_BLOCKED](https://github.com/dpologdvinity/daydaze/pull/1214)
 
 Merged 2026-12-22 03:58 UTC. [5 screenshots](pr-1214-fix-city-drop-resolved-food-bistro-rue-e/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 02:06 UTC. [1 screenshot](pr-1197-fix-rooms-map-clay-day-wheel
 
 Merged 2026-12-22 01:45 UTC. [6 screenshots](pr-1123-feat-avatar-archive-four-hairstyles-beyo/README.md)
 
-<a href="pr-1123-feat-avatar-archive-four-hairstyles-beyo/"><img src="pr-1123-feat-avatar-archive-four-hairstyles-beyo/closet-mirror.jpg" alt="closet-mirror.jpg"></a>
+<a href="pr-1123-feat-avatar-archive-four-hairstyles-beyo/"><img src="pr-1123-feat-avatar-archive-four-hairstyles-beyo/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>
 
 ## [#1186 feat(avatar): split lab meshes into pieces to move and resize](https://github.com/dpologdvinity/daydaze/pull/1186)
 

@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 31 |
+| [2026-W52](shots/2026-W52/) | 32 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1206 fix(ui): style mirror's Open Character Lab link and clear the tab bar](https://github.com/dpologdvinity/daydaze/pull/1206)
+
+Merged 2026-12-22 04:00 UTC
+
+<a href="shots/2026-W52/pr-1206-fix-ui-style-mirror-s-open-character-lab/"><img src="shots/2026-W52/pr-1206-fix-ui-style-mirror-s-open-character-lab/hud-city.jpg" width="320" alt="hud-city.jpg"></a>
 
 ### [#1214 fix(city): drop resolved food-bistro-rue exception from KNOWN\_BLOCKED](https://github.com/dpologdvinity/daydaze/pull/1214)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 22:49 UTC
 Merged 2026-12-21 22:43 UTC
 
 <a href="shots/2026-W52/pr-1180-feat-avatar-pan-the-dressing-room-and-ch/"><img src="shots/2026-W52/pr-1180-feat-avatar-pan-the-dressing-room-and-ch/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>
-
-### [#1181 feat(shop): list every shoe in the dev dressing room](https://github.com/dpologdvinity/daydaze/pull/1181)
-
-Merged 2026-12-21 22:40 UTC
-
-<a href="shots/2026-W52/pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/"><img src="shots/2026-W52/pr-1181-feat-shop-list-every-shoe-in-the-dev-dre/shop-panel.jpg" width="320" alt="shop-panel.jpg"></a>
