@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 38 |
+| [2026-W52](shots/2026-W52/) | 39 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1191 fix(avatar): keep black hair's own hue instead of lifting it to brown](https://github.com/dpologdvinity/daydaze/pull/1191)
+
+Merged 2026-12-22 04:33 UTC
+
+<a href="shots/2026-W52/pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/"><img src="shots/2026-W52/pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ### [#1213 fix(avatar): keep source hair geometry uncapped by default](https://github.com/dpologdvinity/daydaze/pull/1213)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 03:58 UTC
 Merged 2026-12-22 02:06 UTC
 
 <a href="shots/2026-W52/pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/"><img src="shots/2026-W52/pr-1197-fix-rooms-map-clay-day-wheel-seat-throug/clay-day.jpg" width="320" alt="clay-day.jpg"></a>
-
-### [#1123 feat(avatar): archive four hairstyles beyond saving](https://github.com/dpologdvinity/daydaze/pull/1123)
-
-Merged 2026-12-22 01:45 UTC
-
-<a href="shots/2026-W52/pr-1123-feat-avatar-archive-four-hairstyles-beyo/"><img src="shots/2026-W52/pr-1123-feat-avatar-archive-four-hairstyles-beyo/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>

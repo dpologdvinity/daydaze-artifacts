@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1191 fix(avatar): keep black hair's own hue instead of lifting it to brown](https://github.com/dpologdvinity/daydaze/pull/1191)
+
+Merged 2026-12-22 04:33 UTC. [1 screenshot](pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/README.md)
+
+<a href="pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/"><img src="pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/plaza.jpg" alt="plaza.jpg"></a>
+
 ## [#1213 fix(avatar): keep source hair geometry uncapped by default](https://github.com/dpologdvinity/daydaze/pull/1213)
 
 Merged 2026-12-22 04:29 UTC. [4 screenshots](pr-1213-fix-avatar-keep-source-hair-geometry-unc/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 04:28 UTC. [1 screenshot](pr-1201-fix-skatepark-move-exit-pad-
 
 Merged 2026-12-22 04:26 UTC. [4 screenshots](pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/README.md)
 
-<a href="pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/"><img src="pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+<a href="pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/"><img src="pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ## [#1211 fix(rooms): keep seal show active across Aquarium remounts](https://github.com/dpologdvinity/daydaze/pull/1211)
 

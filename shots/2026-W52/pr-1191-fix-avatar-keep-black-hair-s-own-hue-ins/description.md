@@ -1,0 +1,1 @@
+Ink (`#1b1014`) has lightness below 0.1, so `hairMaterial` replaced it with a fixed warm brown (hsl 0.07, 0.6, 0.08). Black hair therefore always rendered brown. Now only lightness is floored (at 0.05, so pure black still shows strands) and the dye keeps its own hue.
