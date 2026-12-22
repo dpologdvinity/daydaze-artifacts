@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 33 |
+| [2026-W52](shots/2026-W52/) | 34 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1212 fix(avatar): fit bangs and top knot to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1212)
+
+Merged 2026-12-22 04:26 UTC
+
+<a href="shots/2026-W52/pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/"><img src="shots/2026-W52/pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ### [#1218 fix(ui): give smoking prompt buttons full row and stop repeating vending title](https://github.com/dpologdvinity/daydaze/pull/1218)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 23:44 UTC
 Merged 2026-12-21 22:49 UTC
 
 <a href="shots/2026-W52/pr-1177-feat-avatar-hide-clothes-in-the-characte/"><img src="shots/2026-W52/pr-1177-feat-avatar-hide-clothes-in-the-characte/plaza.jpg" width="320" alt="plaza.jpg"></a>
-
-### [#1187 Revert "fix(avatar): hide the skin a garment covers instead of sinking the body"](https://github.com/dpologdvinity/daydaze/pull/1187)
-
-Merged 2026-12-21 22:49 UTC
-
-<a href="shots/2026-W52/pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/"><img src="shots/2026-W52/pr-1187-revert-fix-avatar-hide-the-skin-a-garmen/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1212 fix(avatar): fit bangs and top knot to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1212)
+
+Merged 2026-12-22 04:26 UTC. [4 screenshots](pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/README.md)
+
+<a href="pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/"><img src="pr-1212-fix-avatar-fit-bangs-and-top-knot-to-its/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+
 ## [#1218 fix(ui): give smoking prompt buttons full row and stop repeating vending title](https://github.com/dpologdvinity/daydaze/pull/1218)
 
 Merged 2026-12-22 04:18 UTC. [2 screenshots](pr-1218-fix-ui-give-smoking-prompt-buttons-full/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 04:00 UTC. [1 screenshot](pr-1206-fix-ui-style-mirror-s-open-c
 
 Merged 2026-12-22 03:58 UTC. [5 screenshots](pr-1214-fix-city-drop-resolved-food-bistro-rue-e/README.md)
 
-<a href="pr-1214-fix-city-drop-resolved-food-bistro-rue-e/"><img src="pr-1214-fix-city-drop-resolved-food-bistro-rue-e/spot-aquarium.jpg" alt="spot-aquarium.jpg"></a>
+<a href="pr-1214-fix-city-drop-resolved-food-bistro-rue-e/"><img src="pr-1214-fix-city-drop-resolved-food-bistro-rue-e/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>
 
 ## [#1197 fix(rooms): map Clay Day wheel seat through room transform](https://github.com/dpologdvinity/daydaze/pull/1197)
 

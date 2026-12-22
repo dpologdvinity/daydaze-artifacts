@@ -1,0 +1,3 @@
+Refit Bangs and top knot to the mannequin it was sculpted on, rather than using the bun as the crown center. Lift local hair vertices off the skin while preserving the source geometry. The source has no image maps; retain the combed strand material. Both body variants carry the original 9,901 triangles plus a 680-triangle root cap. The separate distance models are 2,116 triangles each. The closet tile and accessory anchors follow the new fit.
+
+Refs [#1128](https://github.com/dpologdvinity/daydaze/issues/1128)
