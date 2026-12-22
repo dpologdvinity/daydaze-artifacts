@@ -6,7 +6,7 @@ Merged 2026-12-22 06:43 UTC as `dc0797d`. [All weeks](../../../README.md)
 
 Issues: [#1132](https://github.com/dpologdvinity/daydaze/issues/1132)
 
-Previous: [#1221 test(art): self-check refit\_hair thin and in\_boxes, tidy option notes](../../2026-W52/pr-1221-test-art-self-check-refit-hair-thin-and/README.md)
+Previous: [#1221 test(art): self-check refit\_hair thin and in\_boxes, tidy option notes](../../2026-W52/pr-1221-test-art-self-check-refit-hair-thin-and/README.md) | Next: [#1219 feat(avatar): eight more face sliders (width, lip corners, lips, eyes, forehead, cheeks)](../../2026-W52/pr-1219-feat-avatar-eight-more-face-sliders-widt/README.md)
 
 ## What this PR did
 

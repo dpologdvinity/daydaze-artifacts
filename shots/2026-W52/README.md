@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1219 feat(avatar): eight more face sliders (width, lip corners, lips, eyes, forehead, cheeks)](https://github.com/dpologdvinity/daydaze/pull/1219)
+
+Merged 2026-12-22 06:45 UTC. [5 screenshots](pr-1219-feat-avatar-eight-more-face-sliders-widt/README.md)
+
+<a href="pr-1219-feat-avatar-eight-more-face-sliders-widt/"><img src="pr-1219-feat-avatar-eight-more-face-sliders-widt/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+
 ## [#1196 feat(avatar): add brushed-up crop hairstyle](https://github.com/dpologdvinity/daydaze/pull/1196)
 
 Merged 2026-12-22 06:43 UTC. [4 screenshots](pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 05:46 UTC. [4 screenshots](pr-1221-test-art-self-check-refit-h
 
 Merged 2026-12-22 05:45 UTC. [1 screenshot](pr-1210-fix-speedway-derive-car-roll-and-pitch-f/README.md)
 
-<a href="pr-1210-fix-speedway-derive-car-roll-and-pitch-f/"><img src="pr-1210-fix-speedway-derive-car-roll-and-pitch-f/speedway-trophy.jpg" alt="speedway-trophy.jpg"></a>
+<a href="pr-1210-fix-speedway-derive-car-roll-and-pitch-f/"><img src="pr-1210-fix-speedway-derive-car-roll-and-pitch-f/speedway-trophy.jpg" width="320" alt="speedway-trophy.jpg"></a>
 
 ## [#1227 fix(client): prevent DressingStudio data-studio from staying stuck on loading](https://github.com/dpologdvinity/daydaze/pull/1227)
 

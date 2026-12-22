@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 47 |
+| [2026-W52](shots/2026-W52/) | 48 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1219 feat(avatar): eight more face sliders (width, lip corners, lips, eyes, forehead, cheeks)](https://github.com/dpologdvinity/daydaze/pull/1219)
+
+Merged 2026-12-22 06:45 UTC
+
+<a href="shots/2026-W52/pr-1219-feat-avatar-eight-more-face-sliders-widt/"><img src="shots/2026-W52/pr-1219-feat-avatar-eight-more-face-sliders-widt/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ### [#1196 feat(avatar): add brushed-up crop hairstyle](https://github.com/dpologdvinity/daydaze/pull/1196)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 04:55 UTC
 Merged 2026-12-22 04:33 UTC
 
 <a href="shots/2026-W52/pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/"><img src="shots/2026-W52/pr-1191-fix-avatar-keep-black-hair-s-own-hue-ins/plaza.jpg" width="320" alt="plaza.jpg"></a>
-
-### [#1213 fix(avatar): keep source hair geometry uncapped by default](https://github.com/dpologdvinity/daydaze/pull/1213)
-
-Merged 2026-12-22 04:29 UTC
-
-<a href="shots/2026-W52/pr-1213-fix-avatar-keep-source-hair-geometry-unc/"><img src="shots/2026-W52/pr-1213-fix-avatar-keep-source-hair-geometry-unc/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
