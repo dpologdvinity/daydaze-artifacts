@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1186
 
 Merged 2026-12-22 00:35 UTC as `7140505`. [All weeks](../../../README.md)
 
-Previous: [#1179 feat(avatar): freeze the dressing-room doll's pose with a button](../../2026-W52/pr-1179-feat-avatar-freeze-the-dressing-room-dol/README.md)
+Previous: [#1179 feat(avatar): freeze the dressing-room doll's pose with a button](../../2026-W52/pr-1179-feat-avatar-freeze-the-dressing-room-dol/README.md) | Next: [#1123 feat(avatar): archive four hairstyles beyond saving](../../2026-W52/pr-1123-feat-avatar-archive-four-hairstyles-beyo/README.md)
 
 ## What this PR did
 

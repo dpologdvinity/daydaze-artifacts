@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1123 feat(avatar): archive four hairstyles beyond saving](https://github.com/dpologdvinity/daydaze/pull/1123)
+
+Merged 2026-12-22 01:45 UTC. [6 screenshots](pr-1123-feat-avatar-archive-four-hairstyles-beyo/README.md)
+
+<a href="pr-1123-feat-avatar-archive-four-hairstyles-beyo/"><img src="pr-1123-feat-avatar-archive-four-hairstyles-beyo/closet-mirror.jpg" alt="closet-mirror.jpg"></a>
+
 ## [#1186 feat(avatar): split lab meshes into pieces to move and resize](https://github.com/dpologdvinity/daydaze/pull/1186)
 
 Merged 2026-12-22 00:35 UTC. [1 screenshot](pr-1186-feat-avatar-split-lab-meshes-into-pieces/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-21 23:55 UTC. [6 screenshots](pr-1179-feat-avatar-freeze-the-dres
 
 Merged 2026-12-21 23:44 UTC. [1 screenshot](pr-1185-feat-avatar-character-lab-view-tools/README.md)
 
-<a href="pr-1185-feat-avatar-character-lab-view-tools/"><img src="pr-1185-feat-avatar-character-lab-view-tools/plaza.jpg" alt="plaza.jpg"></a>
+<a href="pr-1185-feat-avatar-character-lab-view-tools/"><img src="pr-1185-feat-avatar-character-lab-view-tools/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ## [#1177 feat(avatar): hide clothes in the character lab to see the bare body](https://github.com/dpologdvinity/daydaze/pull/1177)
 

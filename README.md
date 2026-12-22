@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 28 |
+| [2026-W52](shots/2026-W52/) | 29 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1123 feat(avatar): archive four hairstyles beyond saving](https://github.com/dpologdvinity/daydaze/pull/1123)
+
+Merged 2026-12-22 01:45 UTC
+
+<a href="shots/2026-W52/pr-1123-feat-avatar-archive-four-hairstyles-beyo/"><img src="shots/2026-W52/pr-1123-feat-avatar-archive-four-hairstyles-beyo/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>
 
 ### [#1186 feat(avatar): split lab meshes into pieces to move and resize](https://github.com/dpologdvinity/daydaze/pull/1186)
 
@@ -67,9 +73,3 @@ Merged 2026-12-21 22:33 UTC
 Merged 2026-12-21 22:05 UTC
 
 <a href="shots/2026-W52/pr-1175-fix-avatar-level-the-dressing-room-doll/"><img src="shots/2026-W52/pr-1175-fix-avatar-level-the-dressing-room-doll/plaza.jpg" width="320" alt="plaza.jpg"></a>
-
-### [#1163 feat(avatar): rebuild the MakeHuman braids and culturalibre hair with their own textures](https://github.com/dpologdvinity/daydaze/pull/1163)
-
-Merged 2026-12-21 20:40 UTC
-
-<a href="shots/2026-W52/pr-1163-feat-avatar-rebuild-the-makehuman-braids/"><img src="shots/2026-W52/pr-1163-feat-avatar-rebuild-the-makehuman-braids/city-day.jpg" width="320" alt="city-day.jpg"></a>
