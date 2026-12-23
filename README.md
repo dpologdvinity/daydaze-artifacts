@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 67 |
+| [2026-W52](shots/2026-W52/) | 68 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1381 feat(game): add fictional weed strain collection](https://github.com/dpologdvinity/daydaze/pull/1381)
+
+Merged 2026-12-23 21:52 UTC
+
+<a href="shots/2026-W52/pr-1381-feat-game-add-fictional-weed-strain-coll/"><img src="shots/2026-W52/pr-1381-feat-game-add-fictional-weed-strain-coll/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1389 feat(city): add timed smuggling courier contracts](https://github.com/dpologdvinity/daydaze/pull/1389)
 
@@ -67,9 +73,3 @@ Merged 2026-12-23 11:35 UTC
 Merged 2026-12-23 11:19 UTC
 
 <a href="shots/2026-W52/pr-1328-feat-wardrobe-add-6-remaining-glasses01/"><img src="shots/2026-W52/pr-1328-feat-wardrobe-add-6-remaining-glasses01/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>
-
-### [#1367 fix(avatar): add missing VP08 closet tiles](https://github.com/dpologdvinity/daydaze/pull/1367)
-
-Merged 2026-12-23 10:15 UTC
-
-<a href="shots/2026-W52/pr-1367-fix-avatar-add-missing-vp08-closet-tiles/"><img src="shots/2026-W52/pr-1367-fix-avatar-add-missing-vp08-closet-tiles/closet-hair-tiles.jpg" width="320" alt="closet-hair-tiles.jpg"></a>

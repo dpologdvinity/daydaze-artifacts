@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1381 feat(game): add fictional weed strain collection](https://github.com/dpologdvinity/daydaze/pull/1381)
+
+Merged 2026-12-23 21:52 UTC. [6 screenshots](pr-1381-feat-game-add-fictional-weed-strain-coll/README.md)
+
+<a href="pr-1381-feat-game-add-fictional-weed-strain-coll/"><img src="pr-1381-feat-game-add-fictional-weed-strain-coll/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1389 feat(city): add timed smuggling courier contracts](https://github.com/dpologdvinity/daydaze/pull/1389)
 
 Merged 2026-12-23 19:58 UTC. [6 screenshots](pr-1389-feat-city-add-timed-smuggling-courier-co/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 18:03 UTC. [6 screenshots](pr-1385-feat-city-pedestrians-keep-
 
 Merged 2026-12-23 18:02 UTC. [6 screenshots](pr-1387-feat-rooms-add-adult-only-private-home-g/README.md)
 
-<a href="pr-1387-feat-rooms-add-adult-only-private-home-g/"><img src="pr-1387-feat-rooms-add-adult-only-private-home-g/apartment-grow-close.jpg" alt="apartment-grow-close.jpg"></a>
+<a href="pr-1387-feat-rooms-add-adult-only-private-home-g/"><img src="pr-1387-feat-rooms-add-adult-only-private-home-g/apartment-grow-close.jpg" width="320" alt="apartment-grow-close.jpg"></a>
 
 ## [#1382 feat(fishing): add species journal and rare catches](https://github.com/dpologdvinity/daydaze/pull/1382)
 

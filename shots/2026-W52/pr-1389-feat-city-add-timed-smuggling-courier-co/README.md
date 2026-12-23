@@ -6,7 +6,7 @@ Merged 2026-12-23 19:58 UTC as `22deea7`. [All weeks](../../../README.md)
 
 Issues: [#251](https://github.com/dpologdvinity/daydaze/issues/251), [#1393](https://github.com/dpologdvinity/daydaze/issues/1393)
 
-Previous: [#1385 feat(city): pedestrians keep daily schedules](../../2026-W52/pr-1385-feat-city-pedestrians-keep-daily-schedul/README.md)
+Previous: [#1385 feat(city): pedestrians keep daily schedules](../../2026-W52/pr-1385-feat-city-pedestrians-keep-daily-schedul/README.md) | Next: [#1381 feat(game): add fictional weed strain collection](../../2026-W52/pr-1381-feat-game-add-fictional-weed-strain-coll/README.md)
 
 ## What this PR did
 
