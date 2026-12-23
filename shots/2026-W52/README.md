@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1326 feat(wardrobe): fit three additional MakeHuman hats](https://github.com/dpologdvinity/daydaze/pull/1326)
+
+Merged 2026-12-23 14:07 UTC. [6 screenshots](pr-1326-feat-wardrobe-fit-three-additional-makeh/README.md)
+
+<a href="pr-1326-feat-wardrobe-fit-three-additional-makeh/"><img src="pr-1326-feat-wardrobe-fit-three-additional-makeh/closet-wardrobe.jpg" alt="closet-wardrobe.jpg"></a>
+
 ## [#1377 fix(driving): collide with parked cars](https://github.com/dpologdvinity/daydaze/pull/1377)
 
 Merged 2026-12-23 14:07 UTC. [6 screenshots](pr-1377-fix-driving-collide-with-parked-cars/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 11:35 UTC. [5 screenshots](pr-1368-fix-rooms-route-around-far-
 
 Merged 2026-12-23 11:19 UTC. [6 screenshots](pr-1328-feat-wardrobe-add-6-remaining-glasses01/README.md)
 
-<a href="pr-1328-feat-wardrobe-add-6-remaining-glasses01/"><img src="pr-1328-feat-wardrobe-add-6-remaining-glasses01/closet-glasses.jpg" alt="closet-glasses.jpg"></a>
+<a href="pr-1328-feat-wardrobe-add-6-remaining-glasses01/"><img src="pr-1328-feat-wardrobe-add-6-remaining-glasses01/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>
 
 ## [#1367 fix(avatar): add missing VP08 closet tiles](https://github.com/dpologdvinity/daydaze/pull/1367)
 

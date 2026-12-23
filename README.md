@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 61 |
+| [2026-W52](shots/2026-W52/) | 62 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1326 feat(wardrobe): fit three additional MakeHuman hats](https://github.com/dpologdvinity/daydaze/pull/1326)
+
+Merged 2026-12-23 14:07 UTC
+
+<a href="shots/2026-W52/pr-1326-feat-wardrobe-fit-three-additional-makeh/"><img src="shots/2026-W52/pr-1326-feat-wardrobe-fit-three-additional-makeh/closet-wardrobe.jpg" width="320" alt="closet-wardrobe.jpg"></a>
 
 ### [#1377 fix(driving): collide with parked cars](https://github.com/dpologdvinity/daydaze/pull/1377)
 
@@ -67,9 +73,3 @@ Merged 2026-12-23 05:04 UTC
 Merged 2026-12-23 02:35 UTC
 
 <a href="shots/2026-W52/pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/"><img src="shots/2026-W52/pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1251 feat(avatar): add five male hairstyles](https://github.com/dpologdvinity/daydaze/pull/1251)
-
-Merged 2026-12-23 00:38 UTC
-
-<a href="shots/2026-W52/pr-1251-feat-avatar-add-five-male-hairstyles/"><img src="shots/2026-W52/pr-1251-feat-avatar-add-five-male-hairstyles/closet-hair-tiles.jpg" width="320" alt="closet-hair-tiles.jpg"></a>
