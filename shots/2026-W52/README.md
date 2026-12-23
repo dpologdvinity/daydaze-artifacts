@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1356 feat(player): add stamina-backed Shift running, double-Shift sprint, and Space jump](https://github.com/dpologdvinity/daydaze/pull/1356)
+
+Merged 2026-12-23 09:15 UTC. [23 screenshots](pr-1356-feat-player-add-stamina-backed-shift-run/README.md)
+
+<a href="pr-1356-feat-player-add-stamina-backed-shift-run/"><img src="pr-1356-feat-player-add-stamina-backed-shift-run/bowling.jpg" alt="bowling.jpg"></a>
+
 ## [#1358 feat(city): make all outdoor land walkable to shoreline](https://github.com/dpologdvinity/daydaze/pull/1358)
 
 Merged 2026-12-23 08:20 UTC. [5 screenshots](pr-1358-feat-city-make-all-outdoor-land-walkable/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 05:55 UTC. [6 screenshots](pr-1340-refactor-game-move-karaoke-
 
 Merged 2026-12-23 05:04 UTC. [6 screenshots](pr-1264-fix-avatar-refit-three-miccall-hairstyle/README.md)
 
-<a href="pr-1264-fix-avatar-refit-three-miccall-hairstyle/"><img src="pr-1264-fix-avatar-refit-three-miccall-hairstyle/closet-hair-tiles.jpg" alt="closet-hair-tiles.jpg"></a>
+<a href="pr-1264-fix-avatar-refit-three-miccall-hairstyle/"><img src="pr-1264-fix-avatar-refit-three-miccall-hairstyle/closet-hair-tiles.jpg" width="320" alt="closet-hair-tiles.jpg"></a>
 
 ## [#1245 feat(dev): redesign dev panel with tabs, budget strip, and player tools](https://github.com/dpologdvinity/daydaze/pull/1245)
 

@@ -6,7 +6,7 @@ Merged 2026-12-23 08:20 UTC as `c58b5b5`. [All weeks](../../../README.md)
 
 Issues: [#1366](https://github.com/dpologdvinity/daydaze/issues/1366)
 
-Previous: [#1340 refactor(game): move karaoke files into src/game/karaoke/](../../2026-W52/pr-1340-refactor-game-move-karaoke-files-into-sr/README.md)
+Previous: [#1340 refactor(game): move karaoke files into src/game/karaoke/](../../2026-W52/pr-1340-refactor-game-move-karaoke-files-into-sr/README.md) | Next: [#1356 feat(player): add stamina-backed Shift running, double-Shift sprint, and Space jump](../../2026-W52/pr-1356-feat-player-add-stamina-backed-shift-run/README.md)
 
 ## What this PR did
 
