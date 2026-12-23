@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1328 feat(wardrobe): add 6 remaining glasses01/02 items to eyewear.json](https://github.com/dpologdvinity/daydaze/pull/1328)
+
+Merged 2026-12-23 11:19 UTC. [6 screenshots](pr-1328-feat-wardrobe-add-6-remaining-glasses01/README.md)
+
+<a href="pr-1328-feat-wardrobe-add-6-remaining-glasses01/"><img src="pr-1328-feat-wardrobe-add-6-remaining-glasses01/closet-glasses.jpg" alt="closet-glasses.jpg"></a>
+
 ## [#1367 fix(avatar): add missing VP08 closet tiles](https://github.com/dpologdvinity/daydaze/pull/1367)
 
 Merged 2026-12-23 10:15 UTC. [1 screenshot](pr-1367-fix-avatar-add-missing-vp08-closet-tiles/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 09:15 UTC. [23 screenshots](pr-1356-feat-player-add-stamina-ba
 
 Merged 2026-12-23 08:20 UTC. [5 screenshots](pr-1358-feat-city-make-all-outdoor-land-walkable/README.md)
 
-<a href="pr-1358-feat-city-make-all-outdoor-land-walkable/"><img src="pr-1358-feat-city-make-all-outdoor-land-walkable/spot-aquarium.jpg" alt="spot-aquarium.jpg"></a>
+<a href="pr-1358-feat-city-make-all-outdoor-land-walkable/"><img src="pr-1358-feat-city-make-all-outdoor-land-walkable/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>
 
 ## [#1340 refactor(game): move karaoke files into src/game/karaoke/](https://github.com/dpologdvinity/daydaze/pull/1340)
 
