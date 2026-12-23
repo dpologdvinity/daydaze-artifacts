@@ -6,7 +6,7 @@ Merged 2026-12-23 14:07 UTC as `238b89b`. [All weeks](../../../README.md)
 
 Issues: [#765](https://github.com/dpologdvinity/daydaze/issues/765)
 
-Previous: [#1368 fix(rooms): route around far-side bench obstacles](../../2026-W52/pr-1368-fix-rooms-route-around-far-side-bench-ob/README.md) | Next: [#1326 feat(wardrobe): fit three additional MakeHuman hats](../../2026-W52/pr-1326-feat-wardrobe-fit-three-additional-makeh/README.md)
+Previous: [#1325 feat(wardrobe): add MakeHuman community jewelry](../../2026-W52/pr-1325-feat-wardrobe-add-makehuman-community-je/README.md) | Next: [#1326 feat(wardrobe): fit three additional MakeHuman hats](../../2026-W52/pr-1326-feat-wardrobe-fit-three-additional-makeh/README.md)
 
 ## What this PR did
 

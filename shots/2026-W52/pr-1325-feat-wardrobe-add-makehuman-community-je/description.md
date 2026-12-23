@@ -1,0 +1,3 @@
+Imports 14 MakeHuman jewelry source objects as 13 selectable styles, including both sides of the industrial piercing. Each fits both doll rigs, with tintable metal and gem roles, original lace detail, closet picture tiles, and new forehead and septum slots. The Realistic preset uses source-density versions of the three dense jewelry styles.
+
+Closes [#1339](https://github.com/dpologdvinity/daydaze/issues/1339)

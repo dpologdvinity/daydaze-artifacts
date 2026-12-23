@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 62 |
+| [2026-W52](shots/2026-W52/) | 63 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
@@ -25,6 +25,12 @@ Merged 2026-12-23 14:07 UTC
 Merged 2026-12-23 14:07 UTC
 
 <a href="shots/2026-W52/pr-1377-fix-driving-collide-with-parked-cars/"><img src="shots/2026-W52/pr-1377-fix-driving-collide-with-parked-cars/city-day.jpg" width="320" alt="city-day.jpg"></a>
+
+### [#1325 feat(wardrobe): add MakeHuman community jewelry](https://github.com/dpologdvinity/daydaze/pull/1325)
+
+Merged 2026-12-23 14:07 UTC
+
+<a href="shots/2026-W52/pr-1325-feat-wardrobe-add-makehuman-community-je/"><img src="shots/2026-W52/pr-1325-feat-wardrobe-add-makehuman-community-je/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>
 
 ### [#1368 fix(rooms): route around far-side bench obstacles](https://github.com/dpologdvinity/daydaze/pull/1368)
 
@@ -67,9 +73,3 @@ Merged 2026-12-23 05:55 UTC
 Merged 2026-12-23 05:04 UTC
 
 <a href="shots/2026-W52/pr-1264-fix-avatar-refit-three-miccall-hairstyle/"><img src="shots/2026-W52/pr-1264-fix-avatar-refit-three-miccall-hairstyle/closet-hair-tiles.jpg" width="320" alt="closet-hair-tiles.jpg"></a>
-
-### [#1245 feat(dev): redesign dev panel with tabs, budget strip, and player tools](https://github.com/dpologdvinity/daydaze/pull/1245)
-
-Merged 2026-12-23 02:35 UTC
-
-<a href="shots/2026-W52/pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/"><img src="shots/2026-W52/pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/city-day.jpg" width="320" alt="city-day.jpg"></a>

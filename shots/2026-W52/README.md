@@ -14,11 +14,17 @@ Merged 2026-12-23 14:07 UTC. [6 screenshots](pr-1377-fix-driving-collide-with-pa
 
 <a href="pr-1377-fix-driving-collide-with-parked-cars/"><img src="pr-1377-fix-driving-collide-with-parked-cars/city-day.jpg" alt="city-day.jpg"></a>
 
+## [#1325 feat(wardrobe): add MakeHuman community jewelry](https://github.com/dpologdvinity/daydaze/pull/1325)
+
+Merged 2026-12-23 14:07 UTC. [6 screenshots](pr-1325-feat-wardrobe-add-makehuman-community-je/README.md)
+
+<a href="pr-1325-feat-wardrobe-add-makehuman-community-je/"><img src="pr-1325-feat-wardrobe-add-makehuman-community-je/closet-mirror.jpg" alt="closet-mirror.jpg"></a>
+
 ## [#1368 fix(rooms): route around far-side bench obstacles](https://github.com/dpologdvinity/daydaze/pull/1368)
 
 Merged 2026-12-23 11:35 UTC. [5 screenshots](pr-1368-fix-rooms-route-around-far-side-bench-ob/README.md)
 
-<a href="pr-1368-fix-rooms-route-around-far-side-bench-ob/"><img src="pr-1368-fix-rooms-route-around-far-side-bench-ob/spot-aquarium.jpg" alt="spot-aquarium.jpg"></a>
+<a href="pr-1368-fix-rooms-route-around-far-side-bench-ob/"><img src="pr-1368-fix-rooms-route-around-far-side-bench-ob/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>
 
 ## [#1328 feat(wardrobe): add 6 remaining glasses01/02 items to eyewear.json](https://github.com/dpologdvinity/daydaze/pull/1328)
 
