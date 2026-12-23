@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 54 |
+| [2026-W52](shots/2026-W52/) | 55 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1340 refactor(game): move karaoke files into src/game/karaoke/](https://github.com/dpologdvinity/daydaze/pull/1340)
+
+Merged 2026-12-23 05:55 UTC
+
+<a href="shots/2026-W52/pr-1340-refactor-game-move-karaoke-files-into-sr/"><img src="shots/2026-W52/pr-1340-refactor-game-move-karaoke-files-into-sr/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1264 fix(avatar): refit three miccall hairstyles with original textures](https://github.com/dpologdvinity/daydaze/pull/1264)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 06:43 UTC
 Merged 2026-12-22 05:46 UTC
 
 <a href="shots/2026-W52/pr-1221-test-art-self-check-refit-hair-thin-and/"><img src="shots/2026-W52/pr-1221-test-art-self-check-refit-hair-thin-and/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
-
-### [#1210 fix(speedway): derive car roll and pitch from full bankHeight gradient](https://github.com/dpologdvinity/daydaze/pull/1210)
-
-Merged 2026-12-22 05:45 UTC
-
-<a href="shots/2026-W52/pr-1210-fix-speedway-derive-car-roll-and-pitch-f/"><img src="shots/2026-W52/pr-1210-fix-speedway-derive-car-roll-and-pitch-f/speedway-trophy.jpg" width="320" alt="speedway-trophy.jpg"></a>

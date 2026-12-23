@@ -6,7 +6,7 @@ Merged 2026-12-23 05:04 UTC as `054f91c`. [All weeks](../../../README.md)
 
 Issues: [#1109](https://github.com/dpologdvinity/daydaze/issues/1109), [#1127](https://github.com/dpologdvinity/daydaze/issues/1127)
 
-Previous: [#1245 feat(dev): redesign dev panel with tabs, budget strip, and player tools](../../2026-W52/pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/README.md)
+Previous: [#1245 feat(dev): redesign dev panel with tabs, budget strip, and player tools](../../2026-W52/pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/README.md) | Next: [#1340 refactor(game): move karaoke files into src/game/karaoke/](../../2026-W52/pr-1340-refactor-game-move-karaoke-files-into-sr/README.md)
 
 ## What this PR did
 

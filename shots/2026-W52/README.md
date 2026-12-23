@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1340 refactor(game): move karaoke files into src/game/karaoke/](https://github.com/dpologdvinity/daydaze/pull/1340)
+
+Merged 2026-12-23 05:55 UTC. [6 screenshots](pr-1340-refactor-game-move-karaoke-files-into-sr/README.md)
+
+<a href="pr-1340-refactor-game-move-karaoke-files-into-sr/"><img src="pr-1340-refactor-game-move-karaoke-files-into-sr/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1264 fix(avatar): refit three miccall hairstyles with original textures](https://github.com/dpologdvinity/daydaze/pull/1264)
 
 Merged 2026-12-23 05:04 UTC. [6 screenshots](pr-1264-fix-avatar-refit-three-miccall-hairstyle/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 02:35 UTC. [1 screenshot](pr-1245-feat-dev-redesign-dev-panel-
 
 Merged 2026-12-23 00:38 UTC. [6 screenshots](pr-1251-feat-avatar-add-five-male-hairstyles/README.md)
 
-<a href="pr-1251-feat-avatar-add-five-male-hairstyles/"><img src="pr-1251-feat-avatar-add-five-male-hairstyles/closet-hair-tiles.jpg" alt="closet-hair-tiles.jpg"></a>
+<a href="pr-1251-feat-avatar-add-five-male-hairstyles/"><img src="pr-1251-feat-avatar-add-five-male-hairstyles/closet-hair-tiles.jpg" width="320" alt="closet-hair-tiles.jpg"></a>
 
 ## [#1236 fix(avatar): preserve dark hair dye brightness](https://github.com/dpologdvinity/daydaze/pull/1236)
 
