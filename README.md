@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 57 |
+| [2026-W52](shots/2026-W52/) | 58 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1367 fix(avatar): add missing VP08 closet tiles](https://github.com/dpologdvinity/daydaze/pull/1367)
+
+Merged 2026-12-23 10:15 UTC
+
+<a href="shots/2026-W52/pr-1367-fix-avatar-add-missing-vp08-closet-tiles/"><img src="shots/2026-W52/pr-1367-fix-avatar-add-missing-vp08-closet-tiles/closet-hair-tiles.jpg" width="320" alt="closet-hair-tiles.jpg"></a>
 
 ### [#1356 feat(player): add stamina-backed Shift running, double-Shift sprint, and Space jump](https://github.com/dpologdvinity/daydaze/pull/1356)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 23:32 UTC
 Merged 2026-12-22 08:24 UTC
 
 <a href="shots/2026-W52/pr-1225-feat-game-fashion-show-fit-score-npc-ver/"><img src="shots/2026-W52/pr-1225-feat-game-fashion-show-fit-score-npc-ver/menu-ladders.jpg" width="320" alt="menu-ladders.jpg"></a>
-
-### [#1219 feat(avatar): eight more face sliders (width, lip corners, lips, eyes, forehead, cheeks)](https://github.com/dpologdvinity/daydaze/pull/1219)
-
-Merged 2026-12-22 06:45 UTC
-
-<a href="shots/2026-W52/pr-1219-feat-avatar-eight-more-face-sliders-widt/"><img src="shots/2026-W52/pr-1219-feat-avatar-eight-more-face-sliders-widt/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>

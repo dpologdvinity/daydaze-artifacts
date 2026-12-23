@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1367 fix(avatar): add missing VP08 closet tiles](https://github.com/dpologdvinity/daydaze/pull/1367)
+
+Merged 2026-12-23 10:15 UTC. [1 screenshot](pr-1367-fix-avatar-add-missing-vp08-closet-tiles/README.md)
+
+<a href="pr-1367-fix-avatar-add-missing-vp08-closet-tiles/"><img src="pr-1367-fix-avatar-add-missing-vp08-closet-tiles/closet-hair-tiles.jpg" alt="closet-hair-tiles.jpg"></a>
+
 ## [#1356 feat(player): add stamina-backed Shift running, double-Shift sprint, and Space jump](https://github.com/dpologdvinity/daydaze/pull/1356)
 
 Merged 2026-12-23 09:15 UTC. [23 screenshots](pr-1356-feat-player-add-stamina-backed-shift-run/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 08:20 UTC. [5 screenshots](pr-1358-feat-city-make-all-outdoor-
 
 Merged 2026-12-23 05:55 UTC. [6 screenshots](pr-1340-refactor-game-move-karaoke-files-into-sr/README.md)
 
-<a href="pr-1340-refactor-game-move-karaoke-files-into-sr/"><img src="pr-1340-refactor-game-move-karaoke-files-into-sr/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1340-refactor-game-move-karaoke-files-into-sr/"><img src="pr-1340-refactor-game-move-karaoke-files-into-sr/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1264 fix(avatar): refit three miccall hairstyles with original textures](https://github.com/dpologdvinity/daydaze/pull/1264)
 

@@ -1,0 +1,1 @@
+Adds the three missing closet tiles for the VP08 hairstyles in [#1342](https://github.com/dpologdvinity/daydaze/issues/1342). These tiles fix the hairTiles check for long-half-up, viking-undercut, and slicked-flow. The images were rendered from the fitted feminine hairstyles. Refs [#1146](https://github.com/dpologdvinity/daydaze/issues/1146).

@@ -6,7 +6,7 @@ Merged 2026-12-23 09:15 UTC as `9a3fec4`. [All weeks](../../../README.md)
 
 Issues: [#1357](https://github.com/dpologdvinity/daydaze/issues/1357)
 
-Previous: [#1358 feat(city): make all outdoor land walkable to shoreline](../../2026-W52/pr-1358-feat-city-make-all-outdoor-land-walkable/README.md)
+Previous: [#1358 feat(city): make all outdoor land walkable to shoreline](../../2026-W52/pr-1358-feat-city-make-all-outdoor-land-walkable/README.md) | Next: [#1367 fix(avatar): add missing VP08 closet tiles](../../2026-W52/pr-1367-fix-avatar-add-missing-vp08-closet-tiles/README.md)
 
 ## What this PR did
 
