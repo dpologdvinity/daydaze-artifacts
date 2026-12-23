@@ -6,7 +6,7 @@ Merged 2026-12-23 11:35 UTC as `ffd214c`. [All weeks](../../../README.md)
 
 Issues: [#801](https://github.com/dpologdvinity/daydaze/issues/801), [#802](https://github.com/dpologdvinity/daydaze/issues/802)
 
-Previous: [#1328 feat(wardrobe): add 6 remaining glasses01/02 items to eyewear.json](../../2026-W52/pr-1328-feat-wardrobe-add-6-remaining-glasses01/README.md)
+Previous: [#1328 feat(wardrobe): add 6 remaining glasses01/02 items to eyewear.json](../../2026-W52/pr-1328-feat-wardrobe-add-6-remaining-glasses01/README.md) | Next: [#1377 fix(driving): collide with parked cars](../../2026-W52/pr-1377-fix-driving-collide-with-parked-cars/README.md)
 
 ## What this PR did
 

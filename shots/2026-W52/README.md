@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1377 fix(driving): collide with parked cars](https://github.com/dpologdvinity/daydaze/pull/1377)
+
+Merged 2026-12-23 14:07 UTC. [6 screenshots](pr-1377-fix-driving-collide-with-parked-cars/README.md)
+
+<a href="pr-1377-fix-driving-collide-with-parked-cars/"><img src="pr-1377-fix-driving-collide-with-parked-cars/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1368 fix(rooms): route around far-side bench obstacles](https://github.com/dpologdvinity/daydaze/pull/1368)
 
 Merged 2026-12-23 11:35 UTC. [5 screenshots](pr-1368-fix-rooms-route-around-far-side-bench-ob/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 11:19 UTC. [6 screenshots](pr-1328-feat-wardrobe-add-6-remaini
 
 Merged 2026-12-23 10:15 UTC. [1 screenshot](pr-1367-fix-avatar-add-missing-vp08-closet-tiles/README.md)
 
-<a href="pr-1367-fix-avatar-add-missing-vp08-closet-tiles/"><img src="pr-1367-fix-avatar-add-missing-vp08-closet-tiles/closet-hair-tiles.jpg" alt="closet-hair-tiles.jpg"></a>
+<a href="pr-1367-fix-avatar-add-missing-vp08-closet-tiles/"><img src="pr-1367-fix-avatar-add-missing-vp08-closet-tiles/closet-hair-tiles.jpg" width="320" alt="closet-hair-tiles.jpg"></a>
 
 ## [#1356 feat(player): add stamina-backed Shift running, double-Shift sprint, and Space jump](https://github.com/dpologdvinity/daydaze/pull/1356)
 
