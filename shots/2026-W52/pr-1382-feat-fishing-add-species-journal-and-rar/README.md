@@ -6,7 +6,7 @@ Merged 2026-12-23 15:07 UTC as `5ec275a`. [All weeks](../../../README.md)
 
 Issues: [#1370](https://github.com/dpologdvinity/daydaze/issues/1370)
 
-Previous: [#1326 feat(wardrobe): fit three additional MakeHuman hats](../../2026-W52/pr-1326-feat-wardrobe-fit-three-additional-makeh/README.md)
+Previous: [#1326 feat(wardrobe): fit three additional MakeHuman hats](../../2026-W52/pr-1326-feat-wardrobe-fit-three-additional-makeh/README.md) | Next: [#1387 feat(rooms): add adult-only private home grow hobby](../../2026-W52/pr-1387-feat-rooms-add-adult-only-private-home-g/README.md)
 
 ## What this PR did
 

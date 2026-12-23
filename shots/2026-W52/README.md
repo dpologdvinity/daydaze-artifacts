@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1387 feat(rooms): add adult-only private home grow hobby](https://github.com/dpologdvinity/daydaze/pull/1387)
+
+Merged 2026-12-23 18:02 UTC. [6 screenshots](pr-1387-feat-rooms-add-adult-only-private-home-g/README.md)
+
+<a href="pr-1387-feat-rooms-add-adult-only-private-home-g/"><img src="pr-1387-feat-rooms-add-adult-only-private-home-g/apartment-grow-close.jpg" alt="apartment-grow-close.jpg"></a>
+
 ## [#1382 feat(fishing): add species journal and rare catches](https://github.com/dpologdvinity/daydaze/pull/1382)
 
 Merged 2026-12-23 15:07 UTC. [6 screenshots](pr-1382-feat-fishing-add-species-journal-and-rar/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 14:07 UTC. [6 screenshots](pr-1326-feat-wardrobe-fit-three-add
 
 Merged 2026-12-23 14:07 UTC. [6 screenshots](pr-1377-fix-driving-collide-with-parked-cars/README.md)
 
-<a href="pr-1377-fix-driving-collide-with-parked-cars/"><img src="pr-1377-fix-driving-collide-with-parked-cars/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1377-fix-driving-collide-with-parked-cars/"><img src="pr-1377-fix-driving-collide-with-parked-cars/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1325 feat(wardrobe): add MakeHuman community jewelry](https://github.com/dpologdvinity/daydaze/pull/1325)
 
