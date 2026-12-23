@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1389 feat(city): add timed smuggling courier contracts](https://github.com/dpologdvinity/daydaze/pull/1389)
+
+Merged 2026-12-23 19:58 UTC. [6 screenshots](pr-1389-feat-city-add-timed-smuggling-courier-co/README.md)
+
+<a href="pr-1389-feat-city-add-timed-smuggling-courier-co/"><img src="pr-1389-feat-city-add-timed-smuggling-courier-co/closet-wardrobe.jpg" alt="closet-wardrobe.jpg"></a>
+
 ## [#1385 feat(city): pedestrians keep daily schedules](https://github.com/dpologdvinity/daydaze/pull/1385)
 
 Merged 2026-12-23 18:03 UTC. [6 screenshots](pr-1385-feat-city-pedestrians-keep-daily-schedul/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 18:02 UTC. [6 screenshots](pr-1387-feat-rooms-add-adult-only-p
 
 Merged 2026-12-23 15:07 UTC. [6 screenshots](pr-1382-feat-fishing-add-species-journal-and-rar/README.md)
 
-<a href="pr-1382-feat-fishing-add-species-journal-and-rar/"><img src="pr-1382-feat-fishing-add-species-journal-and-rar/city-menu.jpg" alt="city-menu.jpg"></a>
+<a href="pr-1382-feat-fishing-add-species-journal-and-rar/"><img src="pr-1382-feat-fishing-add-species-journal-and-rar/city-menu.jpg" width="320" alt="city-menu.jpg"></a>
 
 ## [#1326 feat(wardrobe): fit three additional MakeHuman hats](https://github.com/dpologdvinity/daydaze/pull/1326)
 

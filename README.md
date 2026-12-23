@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 66 |
+| [2026-W52](shots/2026-W52/) | 67 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1389 feat(city): add timed smuggling courier contracts](https://github.com/dpologdvinity/daydaze/pull/1389)
+
+Merged 2026-12-23 19:58 UTC
+
+<a href="shots/2026-W52/pr-1389-feat-city-add-timed-smuggling-courier-co/"><img src="shots/2026-W52/pr-1389-feat-city-add-timed-smuggling-courier-co/closet-wardrobe.jpg" width="320" alt="closet-wardrobe.jpg"></a>
 
 ### [#1385 feat(city): pedestrians keep daily schedules](https://github.com/dpologdvinity/daydaze/pull/1385)
 
@@ -67,9 +73,3 @@ Merged 2026-12-23 11:19 UTC
 Merged 2026-12-23 10:15 UTC
 
 <a href="shots/2026-W52/pr-1367-fix-avatar-add-missing-vp08-closet-tiles/"><img src="shots/2026-W52/pr-1367-fix-avatar-add-missing-vp08-closet-tiles/closet-hair-tiles.jpg" width="320" alt="closet-hair-tiles.jpg"></a>
-
-### [#1356 feat(player): add stamina-backed Shift running, double-Shift sprint, and Space jump](https://github.com/dpologdvinity/daydaze/pull/1356)
-
-Merged 2026-12-23 09:15 UTC
-
-<a href="shots/2026-W52/pr-1356-feat-player-add-stamina-backed-shift-run/"><img src="shots/2026-W52/pr-1356-feat-player-add-stamina-backed-shift-run/bowling.jpg" width="320" alt="bowling.jpg"></a>

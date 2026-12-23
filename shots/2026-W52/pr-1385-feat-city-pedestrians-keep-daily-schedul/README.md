@@ -6,7 +6,7 @@ Merged 2026-12-23 18:03 UTC as `303cb1f`. [All weeks](../../../README.md)
 
 Issues: [#224](https://github.com/dpologdvinity/daydaze/issues/224)
 
-Previous: [#1387 feat(rooms): add adult-only private home grow hobby](../../2026-W52/pr-1387-feat-rooms-add-adult-only-private-home-g/README.md)
+Previous: [#1387 feat(rooms): add adult-only private home grow hobby](../../2026-W52/pr-1387-feat-rooms-add-adult-only-private-home-g/README.md) | Next: [#1389 feat(city): add timed smuggling courier contracts](../../2026-W52/pr-1389-feat-city-add-timed-smuggling-courier-co/README.md)
 
 ## What this PR did
 
