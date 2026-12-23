@@ -6,7 +6,7 @@ Merged 2026-12-23 05:55 UTC as `55ad2be`. [All weeks](../../../README.md)
 
 Issues: [#1277](https://github.com/dpologdvinity/daydaze/issues/1277)
 
-Previous: [#1264 fix(avatar): refit three miccall hairstyles with original textures](../../2026-W52/pr-1264-fix-avatar-refit-three-miccall-hairstyle/README.md)
+Previous: [#1264 fix(avatar): refit three miccall hairstyles with original textures](../../2026-W52/pr-1264-fix-avatar-refit-three-miccall-hairstyle/README.md) | Next: [#1358 feat(city): make all outdoor land walkable to shoreline](../../2026-W52/pr-1358-feat-city-make-all-outdoor-land-walkable/README.md)
 
 ## What this PR did
 

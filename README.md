@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 55 |
+| [2026-W52](shots/2026-W52/) | 56 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1358 feat(city): make all outdoor land walkable to shoreline](https://github.com/dpologdvinity/daydaze/pull/1358)
+
+Merged 2026-12-23 08:20 UTC
+
+<a href="shots/2026-W52/pr-1358-feat-city-make-all-outdoor-land-walkable/"><img src="shots/2026-W52/pr-1358-feat-city-make-all-outdoor-land-walkable/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>
 
 ### [#1340 refactor(game): move karaoke files into src/game/karaoke/](https://github.com/dpologdvinity/daydaze/pull/1340)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 06:45 UTC
 Merged 2026-12-22 06:43 UTC
 
 <a href="shots/2026-W52/pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/"><img src="shots/2026-W52/pr-1196-feat-avatar-add-brushed-up-crop-hairstyl/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
-
-### [#1221 test(art): self-check refit\_hair thin and in\_boxes, tidy option notes](https://github.com/dpologdvinity/daydaze/pull/1221)
-
-Merged 2026-12-22 05:46 UTC
-
-<a href="shots/2026-W52/pr-1221-test-art-self-check-refit-hair-thin-and/"><img src="shots/2026-W52/pr-1221-test-art-self-check-refit-hair-thin-and/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>

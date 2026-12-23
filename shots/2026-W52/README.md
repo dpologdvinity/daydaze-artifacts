@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1358 feat(city): make all outdoor land walkable to shoreline](https://github.com/dpologdvinity/daydaze/pull/1358)
+
+Merged 2026-12-23 08:20 UTC. [5 screenshots](pr-1358-feat-city-make-all-outdoor-land-walkable/README.md)
+
+<a href="pr-1358-feat-city-make-all-outdoor-land-walkable/"><img src="pr-1358-feat-city-make-all-outdoor-land-walkable/spot-aquarium.jpg" alt="spot-aquarium.jpg"></a>
+
 ## [#1340 refactor(game): move karaoke files into src/game/karaoke/](https://github.com/dpologdvinity/daydaze/pull/1340)
 
 Merged 2026-12-23 05:55 UTC. [6 screenshots](pr-1340-refactor-game-move-karaoke-files-into-sr/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 05:04 UTC. [6 screenshots](pr-1264-fix-avatar-refit-three-micc
 
 Merged 2026-12-23 02:35 UTC. [1 screenshot](pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/README.md)
 
-<a href="pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/"><img src="pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/"><img src="pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1251 feat(avatar): add five male hairstyles](https://github.com/dpologdvinity/daydaze/pull/1251)
 
