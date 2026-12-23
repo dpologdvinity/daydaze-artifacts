@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 59 |
+| [2026-W52](shots/2026-W52/) | 60 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1368 fix(rooms): route around far-side bench obstacles](https://github.com/dpologdvinity/daydaze/pull/1368)
+
+Merged 2026-12-23 11:35 UTC
+
+<a href="shots/2026-W52/pr-1368-fix-rooms-route-around-far-side-bench-ob/"><img src="shots/2026-W52/pr-1368-fix-rooms-route-around-far-side-bench-ob/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>
 
 ### [#1328 feat(wardrobe): add 6 remaining glasses01/02 items to eyewear.json](https://github.com/dpologdvinity/daydaze/pull/1328)
 
@@ -67,9 +73,3 @@ Merged 2026-12-23 00:38 UTC
 Merged 2026-12-22 23:34 UTC
 
 <a href="shots/2026-W52/pr-1236-fix-avatar-preserve-dark-hair-dye-bright/"><img src="shots/2026-W52/pr-1236-fix-avatar-preserve-dark-hair-dye-bright/plaza.jpg" width="320" alt="plaza.jpg"></a>
-
-### [#1242 feat(avatar): allow any RGB color for eyeliner and eyelashes](https://github.com/dpologdvinity/daydaze/pull/1242)
-
-Merged 2026-12-22 23:32 UTC
-
-<a href="shots/2026-W52/pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/"><img src="shots/2026-W52/pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>

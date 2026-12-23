@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1368 fix(rooms): route around far-side bench obstacles](https://github.com/dpologdvinity/daydaze/pull/1368)
+
+Merged 2026-12-23 11:35 UTC. [5 screenshots](pr-1368-fix-rooms-route-around-far-side-bench-ob/README.md)
+
+<a href="pr-1368-fix-rooms-route-around-far-side-bench-ob/"><img src="pr-1368-fix-rooms-route-around-far-side-bench-ob/spot-aquarium.jpg" alt="spot-aquarium.jpg"></a>
+
 ## [#1328 feat(wardrobe): add 6 remaining glasses01/02 items to eyewear.json](https://github.com/dpologdvinity/daydaze/pull/1328)
 
 Merged 2026-12-23 11:19 UTC. [6 screenshots](pr-1328-feat-wardrobe-add-6-remaining-glasses01/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 10:15 UTC. [1 screenshot](pr-1367-fix-avatar-add-missing-vp08-
 
 Merged 2026-12-23 09:15 UTC. [23 screenshots](pr-1356-feat-player-add-stamina-backed-shift-run/README.md)
 
-<a href="pr-1356-feat-player-add-stamina-backed-shift-run/"><img src="pr-1356-feat-player-add-stamina-backed-shift-run/bowling.jpg" alt="bowling.jpg"></a>
+<a href="pr-1356-feat-player-add-stamina-backed-shift-run/"><img src="pr-1356-feat-player-add-stamina-backed-shift-run/bowling.jpg" width="320" alt="bowling.jpg"></a>
 
 ## [#1358 feat(city): make all outdoor land walkable to shoreline](https://github.com/dpologdvinity/daydaze/pull/1358)
 

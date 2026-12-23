@@ -6,7 +6,7 @@ Merged 2026-12-23 11:19 UTC as `9ef164c`. [All weeks](../../../README.md)
 
 Issues: [#1338](https://github.com/dpologdvinity/daydaze/issues/1338)
 
-Previous: [#1367 fix(avatar): add missing VP08 closet tiles](../../2026-W52/pr-1367-fix-avatar-add-missing-vp08-closet-tiles/README.md)
+Previous: [#1367 fix(avatar): add missing VP08 closet tiles](../../2026-W52/pr-1367-fix-avatar-add-missing-vp08-closet-tiles/README.md) | Next: [#1368 fix(rooms): route around far-side bench obstacles](../../2026-W52/pr-1368-fix-rooms-route-around-far-side-bench-ob/README.md)
 
 ## What this PR did
 
