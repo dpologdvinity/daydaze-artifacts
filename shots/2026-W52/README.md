@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1264 fix(avatar): refit three miccall hairstyles with original textures](https://github.com/dpologdvinity/daydaze/pull/1264)
+
+Merged 2026-12-23 05:04 UTC. [6 screenshots](pr-1264-fix-avatar-refit-three-miccall-hairstyle/README.md)
+
+<a href="pr-1264-fix-avatar-refit-three-miccall-hairstyle/"><img src="pr-1264-fix-avatar-refit-three-miccall-hairstyle/closet-hair-tiles.jpg" alt="closet-hair-tiles.jpg"></a>
+
 ## [#1245 feat(dev): redesign dev panel with tabs, budget strip, and player tools](https://github.com/dpologdvinity/daydaze/pull/1245)
 
 Merged 2026-12-23 02:35 UTC. [1 screenshot](pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 00:38 UTC. [6 screenshots](pr-1251-feat-avatar-add-five-male-h
 
 Merged 2026-12-22 23:34 UTC. [1 screenshot](pr-1236-fix-avatar-preserve-dark-hair-dye-bright/README.md)
 
-<a href="pr-1236-fix-avatar-preserve-dark-hair-dye-bright/"><img src="pr-1236-fix-avatar-preserve-dark-hair-dye-bright/plaza.jpg" alt="plaza.jpg"></a>
+<a href="pr-1236-fix-avatar-preserve-dark-hair-dye-bright/"><img src="pr-1236-fix-avatar-preserve-dark-hair-dye-bright/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ## [#1242 feat(avatar): allow any RGB color for eyeliner and eyelashes](https://github.com/dpologdvinity/daydaze/pull/1242)
 

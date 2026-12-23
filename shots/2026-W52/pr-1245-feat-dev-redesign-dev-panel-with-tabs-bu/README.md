@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1245
 
 Merged 2026-12-23 02:35 UTC as `935989c`. [All weeks](../../../README.md)
 
-Previous: [#1251 feat(avatar): add five male hairstyles](../../2026-W52/pr-1251-feat-avatar-add-five-male-hairstyles/README.md)
+Previous: [#1251 feat(avatar): add five male hairstyles](../../2026-W52/pr-1251-feat-avatar-add-five-male-hairstyles/README.md) | Next: [#1264 fix(avatar): refit three miccall hairstyles with original textures](../../2026-W52/pr-1264-fix-avatar-refit-three-miccall-hairstyle/README.md)
 
 ## What this PR did
 

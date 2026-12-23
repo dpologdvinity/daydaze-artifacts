@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 53 |
+| [2026-W52](shots/2026-W52/) | 54 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1264 fix(avatar): refit three miccall hairstyles with original textures](https://github.com/dpologdvinity/daydaze/pull/1264)
+
+Merged 2026-12-23 05:04 UTC
+
+<a href="shots/2026-W52/pr-1264-fix-avatar-refit-three-miccall-hairstyle/"><img src="shots/2026-W52/pr-1264-fix-avatar-refit-three-miccall-hairstyle/closet-hair-tiles.jpg" width="320" alt="closet-hair-tiles.jpg"></a>
 
 ### [#1245 feat(dev): redesign dev panel with tabs, budget strip, and player tools](https://github.com/dpologdvinity/daydaze/pull/1245)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 05:46 UTC
 Merged 2026-12-22 05:45 UTC
 
 <a href="shots/2026-W52/pr-1210-fix-speedway-derive-car-roll-and-pitch-f/"><img src="shots/2026-W52/pr-1210-fix-speedway-derive-car-roll-and-pitch-f/speedway-trophy.jpg" width="320" alt="speedway-trophy.jpg"></a>
-
-### [#1227 fix(client): prevent DressingStudio data-studio from staying stuck on loading](https://github.com/dpologdvinity/daydaze/pull/1227)
-
-Merged 2026-12-22 05:34 UTC
-
-<a href="shots/2026-W52/pr-1227-fix-client-prevent-dressingstudio-data-s/"><img src="shots/2026-W52/pr-1227-fix-client-prevent-dressingstudio-data-s/plaza.jpg" width="320" alt="plaza.jpg"></a>
