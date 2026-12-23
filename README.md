@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 65 |
+| [2026-W52](shots/2026-W52/) | 66 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1385 feat(city): pedestrians keep daily schedules](https://github.com/dpologdvinity/daydaze/pull/1385)
+
+Merged 2026-12-23 18:03 UTC
+
+<a href="shots/2026-W52/pr-1385-feat-city-pedestrians-keep-daily-schedul/"><img src="shots/2026-W52/pr-1385-feat-city-pedestrians-keep-daily-schedul/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1387 feat(rooms): add adult-only private home grow hobby](https://github.com/dpologdvinity/daydaze/pull/1387)
 
@@ -67,9 +73,3 @@ Merged 2026-12-23 10:15 UTC
 Merged 2026-12-23 09:15 UTC
 
 <a href="shots/2026-W52/pr-1356-feat-player-add-stamina-backed-shift-run/"><img src="shots/2026-W52/pr-1356-feat-player-add-stamina-backed-shift-run/bowling.jpg" width="320" alt="bowling.jpg"></a>
-
-### [#1358 feat(city): make all outdoor land walkable to shoreline](https://github.com/dpologdvinity/daydaze/pull/1358)
-
-Merged 2026-12-23 08:20 UTC
-
-<a href="shots/2026-W52/pr-1358-feat-city-make-all-outdoor-land-walkable/"><img src="shots/2026-W52/pr-1358-feat-city-make-all-outdoor-land-walkable/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>

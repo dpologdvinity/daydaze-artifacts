@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1385 feat(city): pedestrians keep daily schedules](https://github.com/dpologdvinity/daydaze/pull/1385)
+
+Merged 2026-12-23 18:03 UTC. [6 screenshots](pr-1385-feat-city-pedestrians-keep-daily-schedul/README.md)
+
+<a href="pr-1385-feat-city-pedestrians-keep-daily-schedul/"><img src="pr-1385-feat-city-pedestrians-keep-daily-schedul/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1387 feat(rooms): add adult-only private home grow hobby](https://github.com/dpologdvinity/daydaze/pull/1387)
 
 Merged 2026-12-23 18:02 UTC. [6 screenshots](pr-1387-feat-rooms-add-adult-only-private-home-g/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 15:07 UTC. [6 screenshots](pr-1382-feat-fishing-add-species-jo
 
 Merged 2026-12-23 14:07 UTC. [6 screenshots](pr-1326-feat-wardrobe-fit-three-additional-makeh/README.md)
 
-<a href="pr-1326-feat-wardrobe-fit-three-additional-makeh/"><img src="pr-1326-feat-wardrobe-fit-three-additional-makeh/closet-wardrobe.jpg" alt="closet-wardrobe.jpg"></a>
+<a href="pr-1326-feat-wardrobe-fit-three-additional-makeh/"><img src="pr-1326-feat-wardrobe-fit-three-additional-makeh/closet-wardrobe.jpg" width="320" alt="closet-wardrobe.jpg"></a>
 
 ## [#1377 fix(driving): collide with parked cars](https://github.com/dpologdvinity/daydaze/pull/1377)
 

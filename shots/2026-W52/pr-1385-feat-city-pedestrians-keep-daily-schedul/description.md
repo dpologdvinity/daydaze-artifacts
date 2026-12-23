@@ -1,0 +1,5 @@
+Closes [#224](https://github.com/dpologdvinity/daydaze/issues/224). The city clock drives commuter and nightlife activity, bus rider frequency, outdoor vendor hours, and staffed shop services. Players can still explore venues, use the wardrobe catalog, and complete current activities after closing. Off-duty food trucks no longer block traffic. Rush-hour commuters carry briefcases and the bus uses proximity-based engine and door audio; higher-quality replacement audio is tracked in [#1394](https://github.com/dpologdvinity/daydaze/issues/1394).
+
+Two newly sourced transit fixtures (fare kiosks and ticket terminals) have full-detail models close to the player and lower-detail variants at a distance. Their source archives, along with the commuter briefcase source, are preserved in [original-assets/transit](https://github.com/dpologdvinity/daydaze/tree/original-assets/transit). Both new models are credited in the asset ledger and in-game credits.
+
+Design: `docs/specs/2026-12-23-daily-street-schedules.md`.

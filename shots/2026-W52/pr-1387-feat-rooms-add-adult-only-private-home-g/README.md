@@ -6,7 +6,7 @@ Merged 2026-12-23 18:02 UTC as `981c45b`. [All weeks](../../../README.md)
 
 Issues: [#280](https://github.com/dpologdvinity/daydaze/issues/280)
 
-Previous: [#1382 feat(fishing): add species journal and rare catches](../../2026-W52/pr-1382-feat-fishing-add-species-journal-and-rar/README.md)
+Previous: [#1382 feat(fishing): add species journal and rare catches](../../2026-W52/pr-1382-feat-fishing-add-species-journal-and-rar/README.md) | Next: [#1385 feat(city): pedestrians keep daily schedules](../../2026-W52/pr-1385-feat-city-pedestrians-keep-daily-schedul/README.md)
 
 ## What this PR did
 
