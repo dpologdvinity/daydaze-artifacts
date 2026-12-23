@@ -1,0 +1,3 @@
+Add five Vincent Page Male Fashion Hair collection 02 hairstyles: Textured crop, Slick side part, Side-swept fringe, Messy crop, and Long slicked back. Each includes both doll fits, distant models, accessory anchors and a closet tile. The source has no image maps; the existing combed strand material is used. Near triangle counts per doll including the generated root cap are 10,953 / 7,012 / 6,640 / 8,960 / 6,410 respectively. No near triangle cap was applied.
+
+Refs [#1132](https://github.com/dpologdvinity/daydaze/issues/1132)

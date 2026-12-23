@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 51 |
+| [2026-W52](shots/2026-W52/) | 52 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1251 feat(avatar): add five male hairstyles](https://github.com/dpologdvinity/daydaze/pull/1251)
+
+Merged 2026-12-23 00:38 UTC
+
+<a href="shots/2026-W52/pr-1251-feat-avatar-add-five-male-hairstyles/"><img src="shots/2026-W52/pr-1251-feat-avatar-add-five-male-hairstyles/closet-hair-tiles.jpg" width="320" alt="closet-hair-tiles.jpg"></a>
 
 ### [#1236 fix(avatar): preserve dark hair dye brightness](https://github.com/dpologdvinity/daydaze/pull/1236)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 05:34 UTC
 Merged 2026-12-22 05:30 UTC
 
 <a href="shots/2026-W52/pr-1222-fix-net-go-to-friend-walks-into-the-frie/"><img src="shots/2026-W52/pr-1222-fix-net-go-to-friend-walks-into-the-frie/friends-panel.jpg" width="320" alt="friends-panel.jpg"></a>
-
-### [#1203 fix(avatar): fit curled high pony to its source mannequin](https://github.com/dpologdvinity/daydaze/pull/1203)
-
-Merged 2026-12-22 05:06 UTC
-
-<a href="shots/2026-W52/pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/"><img src="shots/2026-W52/pr-1203-fix-avatar-fit-curled-high-pony-to-its-s/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>

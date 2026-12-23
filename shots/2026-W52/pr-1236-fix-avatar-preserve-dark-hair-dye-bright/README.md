@@ -6,7 +6,7 @@ Merged 2026-12-22 23:34 UTC as `06ac71d`. [All weeks](../../../README.md)
 
 Issues: [#312](https://github.com/dpologdvinity/daydaze/issues/312)
 
-Previous: [#1242 feat(avatar): allow any RGB color for eyeliner and eyelashes](../../2026-W52/pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/README.md)
+Previous: [#1242 feat(avatar): allow any RGB color for eyeliner and eyelashes](../../2026-W52/pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/README.md) | Next: [#1251 feat(avatar): add five male hairstyles](../../2026-W52/pr-1251-feat-avatar-add-five-male-hairstyles/README.md)
 
 ## What this PR did
 

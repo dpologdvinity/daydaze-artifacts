@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1251 feat(avatar): add five male hairstyles](https://github.com/dpologdvinity/daydaze/pull/1251)
+
+Merged 2026-12-23 00:38 UTC. [6 screenshots](pr-1251-feat-avatar-add-five-male-hairstyles/README.md)
+
+<a href="pr-1251-feat-avatar-add-five-male-hairstyles/"><img src="pr-1251-feat-avatar-add-five-male-hairstyles/closet-hair-tiles.jpg" alt="closet-hair-tiles.jpg"></a>
+
 ## [#1236 fix(avatar): preserve dark hair dye brightness](https://github.com/dpologdvinity/daydaze/pull/1236)
 
 Merged 2026-12-22 23:34 UTC. [1 screenshot](pr-1236-fix-avatar-preserve-dark-hair-dye-bright/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 23:32 UTC. [6 screenshots](pr-1242-feat-avatar-allow-any-rgb-c
 
 Merged 2026-12-22 08:24 UTC. [3 screenshots](pr-1225-feat-game-fashion-show-fit-score-npc-ver/README.md)
 
-<a href="pr-1225-feat-game-fashion-show-fit-score-npc-ver/"><img src="pr-1225-feat-game-fashion-show-fit-score-npc-ver/menu-ladders.jpg" alt="menu-ladders.jpg"></a>
+<a href="pr-1225-feat-game-fashion-show-fit-score-npc-ver/"><img src="pr-1225-feat-game-fashion-show-fit-score-npc-ver/menu-ladders.jpg" width="320" alt="menu-ladders.jpg"></a>
 
 ## [#1219 feat(avatar): eight more face sliders (width, lip corners, lips, eyes, forehead, cheeks)](https://github.com/dpologdvinity/daydaze/pull/1219)
 
