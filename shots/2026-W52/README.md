@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1245 feat(dev): redesign dev panel with tabs, budget strip, and player tools](https://github.com/dpologdvinity/daydaze/pull/1245)
+
+Merged 2026-12-23 02:35 UTC. [1 screenshot](pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/README.md)
+
+<a href="pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/"><img src="pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1251 feat(avatar): add five male hairstyles](https://github.com/dpologdvinity/daydaze/pull/1251)
 
 Merged 2026-12-23 00:38 UTC. [6 screenshots](pr-1251-feat-avatar-add-five-male-hairstyles/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-22 23:34 UTC. [1 screenshot](pr-1236-fix-avatar-preserve-dark-hai
 
 Merged 2026-12-22 23:32 UTC. [6 screenshots](pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/README.md)
 
-<a href="pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/"><img src="pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/closet-glasses.jpg" alt="closet-glasses.jpg"></a>
+<a href="pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/"><img src="pr-1242-feat-avatar-allow-any-rgb-color-for-eyel/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>
 
 ## [#1225 feat(game): fashion show fit score, NPC verdict and fit-check prize](https://github.com/dpologdvinity/daydaze/pull/1225)
 

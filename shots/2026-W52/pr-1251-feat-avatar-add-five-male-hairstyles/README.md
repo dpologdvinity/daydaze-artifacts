@@ -6,7 +6,7 @@ Merged 2026-12-23 00:38 UTC as `66228cf`. [All weeks](../../../README.md)
 
 Issues: [#1132](https://github.com/dpologdvinity/daydaze/issues/1132)
 
-Previous: [#1236 fix(avatar): preserve dark hair dye brightness](../../2026-W52/pr-1236-fix-avatar-preserve-dark-hair-dye-bright/README.md)
+Previous: [#1236 fix(avatar): preserve dark hair dye brightness](../../2026-W52/pr-1236-fix-avatar-preserve-dark-hair-dye-bright/README.md) | Next: [#1245 feat(dev): redesign dev panel with tabs, budget strip, and player tools](../../2026-W52/pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/README.md)
 
 ## What this PR did
 

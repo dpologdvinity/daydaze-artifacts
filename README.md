@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 52 |
+| [2026-W52](shots/2026-W52/) | 53 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1245 feat(dev): redesign dev panel with tabs, budget strip, and player tools](https://github.com/dpologdvinity/daydaze/pull/1245)
+
+Merged 2026-12-23 02:35 UTC
+
+<a href="shots/2026-W52/pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/"><img src="shots/2026-W52/pr-1245-feat-dev-redesign-dev-panel-with-tabs-bu/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1251 feat(avatar): add five male hairstyles](https://github.com/dpologdvinity/daydaze/pull/1251)
 
@@ -67,9 +73,3 @@ Merged 2026-12-22 05:45 UTC
 Merged 2026-12-22 05:34 UTC
 
 <a href="shots/2026-W52/pr-1227-fix-client-prevent-dressingstudio-data-s/"><img src="shots/2026-W52/pr-1227-fix-client-prevent-dressingstudio-data-s/plaza.jpg" width="320" alt="plaza.jpg"></a>
-
-### [#1222 fix(net): Go to friend walks into the friend's venue when already in the city](https://github.com/dpologdvinity/daydaze/pull/1222)
-
-Merged 2026-12-22 05:30 UTC
-
-<a href="shots/2026-W52/pr-1222-fix-net-go-to-friend-walks-into-the-frie/"><img src="shots/2026-W52/pr-1222-fix-net-go-to-friend-walks-into-the-frie/friends-panel.jpg" width="320" alt="friends-panel.jpg"></a>
