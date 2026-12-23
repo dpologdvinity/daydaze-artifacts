@@ -6,7 +6,7 @@ Merged 2026-12-23 14:07 UTC as `d3627e0`. [All weeks](../../../README.md)
 
 Issues: [#1337](https://github.com/dpologdvinity/daydaze/issues/1337)
 
-Previous: [#1377 fix(driving): collide with parked cars](../../2026-W52/pr-1377-fix-driving-collide-with-parked-cars/README.md)
+Previous: [#1377 fix(driving): collide with parked cars](../../2026-W52/pr-1377-fix-driving-collide-with-parked-cars/README.md) | Next: [#1382 feat(fishing): add species journal and rare catches](../../2026-W52/pr-1382-feat-fishing-add-species-journal-and-rar/README.md)
 
 ## What this PR did
 

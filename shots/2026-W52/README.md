@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1382 feat(fishing): add species journal and rare catches](https://github.com/dpologdvinity/daydaze/pull/1382)
+
+Merged 2026-12-23 15:07 UTC. [6 screenshots](pr-1382-feat-fishing-add-species-journal-and-rar/README.md)
+
+<a href="pr-1382-feat-fishing-add-species-journal-and-rar/"><img src="pr-1382-feat-fishing-add-species-journal-and-rar/city-menu.jpg" alt="city-menu.jpg"></a>
+
 ## [#1326 feat(wardrobe): fit three additional MakeHuman hats](https://github.com/dpologdvinity/daydaze/pull/1326)
 
 Merged 2026-12-23 14:07 UTC. [6 screenshots](pr-1326-feat-wardrobe-fit-three-additional-makeh/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 14:07 UTC. [6 screenshots](pr-1377-fix-driving-collide-with-pa
 
 Merged 2026-12-23 14:07 UTC. [6 screenshots](pr-1325-feat-wardrobe-add-makehuman-community-je/README.md)
 
-<a href="pr-1325-feat-wardrobe-add-makehuman-community-je/"><img src="pr-1325-feat-wardrobe-add-makehuman-community-je/closet-mirror.jpg" alt="closet-mirror.jpg"></a>
+<a href="pr-1325-feat-wardrobe-add-makehuman-community-je/"><img src="pr-1325-feat-wardrobe-add-makehuman-community-je/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>
 
 ## [#1368 fix(rooms): route around far-side bench obstacles](https://github.com/dpologdvinity/daydaze/pull/1368)
 

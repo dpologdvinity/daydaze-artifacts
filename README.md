@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 63 |
+| [2026-W52](shots/2026-W52/) | 64 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1382 feat(fishing): add species journal and rare catches](https://github.com/dpologdvinity/daydaze/pull/1382)
+
+Merged 2026-12-23 15:07 UTC
+
+<a href="shots/2026-W52/pr-1382-feat-fishing-add-species-journal-and-rar/"><img src="shots/2026-W52/pr-1382-feat-fishing-add-species-journal-and-rar/city-menu.jpg" width="320" alt="city-menu.jpg"></a>
 
 ### [#1326 feat(wardrobe): fit three additional MakeHuman hats](https://github.com/dpologdvinity/daydaze/pull/1326)
 
@@ -67,9 +73,3 @@ Merged 2026-12-23 08:20 UTC
 Merged 2026-12-23 05:55 UTC
 
 <a href="shots/2026-W52/pr-1340-refactor-game-move-karaoke-files-into-sr/"><img src="shots/2026-W52/pr-1340-refactor-game-move-karaoke-files-into-sr/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1264 fix(avatar): refit three miccall hairstyles with original textures](https://github.com/dpologdvinity/daydaze/pull/1264)
-
-Merged 2026-12-23 05:04 UTC
-
-<a href="shots/2026-W52/pr-1264-fix-avatar-refit-three-miccall-hairstyle/"><img src="shots/2026-W52/pr-1264-fix-avatar-refit-three-miccall-hairstyle/closet-hair-tiles.jpg" width="320" alt="closet-hair-tiles.jpg"></a>
