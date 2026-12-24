@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1416 feat(physics): add solid collisions, climbing, multi-tier cars, and auto-sit](https://github.com/dpologdvinity/daydaze/pull/1416)
+
+Merged 2026-12-24 08:05 UTC. [6 screenshots](pr-1416-feat-physics-add-solid-collisions-climbi/README.md)
+
+<a href="pr-1416-feat-physics-add-solid-collisions-climbi/"><img src="pr-1416-feat-physics-add-solid-collisions-climbi/apartment-photos.jpg" alt="apartment-photos.jpg"></a>
+
 ## [#1454 fix(net): version account progress responses across endpoint writes](https://github.com/dpologdvinity/daydaze/pull/1454)
 
 Merged 2026-12-24 08:05 UTC. [3 screenshots](pr-1454-fix-net-version-account-progress-respons/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 07:15 UTC. [1 screenshot](pr-1483-feat-audio-play-a-recorded-s
 
 Merged 2026-12-24 07:14 UTC. [3 screenshots](pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/README.md)
 
-<a href="pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/"><img src="pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/doll-wear-men.jpg" alt="doll-wear-men.jpg"></a>
+<a href="pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/"><img src="pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/doll-wear-men.jpg" width="320" alt="doll-wear-men.jpg"></a>
 
 ## [#1465 fix(art): preserve fitted jacket seam precision in meshopt](https://github.com/dpologdvinity/daydaze/pull/1465)
 

@@ -6,7 +6,7 @@ Merged 2026-12-24 08:05 UTC as `8de96d5`. [All weeks](../../../README.md)
 
 Issues: [#1425](https://github.com/dpologdvinity/daydaze/issues/1425)
 
-Previous: [#1483 feat(audio): play a recorded shop checkout cue](../../2026-W52/pr-1483-feat-audio-play-a-recorded-shop-checkout/README.md)
+Previous: [#1483 feat(audio): play a recorded shop checkout cue](../../2026-W52/pr-1483-feat-audio-play-a-recorded-shop-checkout/README.md) | Next: [#1416 feat(physics): add solid collisions, climbing, multi-tier cars, and auto-sit](../../2026-W52/pr-1416-feat-physics-add-solid-collisions-climbi/README.md)
 
 ## What this PR did
 

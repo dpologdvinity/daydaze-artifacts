@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 86 |
+| [2026-W52](shots/2026-W52/) | 87 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1416 feat(physics): add solid collisions, climbing, multi-tier cars, and auto-sit](https://github.com/dpologdvinity/daydaze/pull/1416)
+
+Merged 2026-12-24 08:05 UTC
+
+<a href="shots/2026-W52/pr-1416-feat-physics-add-solid-collisions-climbi/"><img src="shots/2026-W52/pr-1416-feat-physics-add-solid-collisions-climbi/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>
 
 ### [#1454 fix(net): version account progress responses across endpoint writes](https://github.com/dpologdvinity/daydaze/pull/1454)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 04:07 UTC
 Merged 2026-12-24 02:31 UTC
 
 <a href="shots/2026-W52/pr-1466-fix-city-preserve-driving-position-throu/"><img src="shots/2026-W52/pr-1466-fix-city-preserve-driving-position-throu/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1443 fix(driving): detect glancing vehicle contacts continuously](https://github.com/dpologdvinity/daydaze/pull/1443)
-
-Merged 2026-12-24 02:20 UTC
-
-<a href="shots/2026-W52/pr-1443-fix-driving-detect-glancing-vehicle-cont/"><img src="shots/2026-W52/pr-1443-fix-driving-detect-glancing-vehicle-cont/city-day.jpg" width="320" alt="city-day.jpg"></a>
