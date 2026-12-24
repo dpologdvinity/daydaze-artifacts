@@ -6,7 +6,7 @@ Merged 2026-12-24 02:04 UTC as `18445a4`. [All weeks](../../../README.md)
 
 Issues: [#1448](https://github.com/dpologdvinity/daydaze/issues/1448)
 
-Previous: [#1449 fix(net): use performance.now() when broadcasting player jump state](../../2026-W52/pr-1449-fix-net-use-performance-now-when-broadca/README.md)
+Previous: [#1449 fix(net): use performance.now() when broadcasting player jump state](../../2026-W52/pr-1449-fix-net-use-performance-now-when-broadca/README.md) | Next: [#1456 build(avatar): bake archived hair on CI runners](../../2026-W52/pr-1456-build-avatar-bake-archived-hair-on-ci-ru/README.md)
 
 ## What this PR did
 

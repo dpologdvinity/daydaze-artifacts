@@ -1,0 +1,3 @@
+Adds a manually dispatched hair bake for licensed, archived Sketchfab refits. It verifies the selected folders against the archive's checksums and licenses, checks the Blender registry for original maps and uncapped near geometry, and uploads near/far models with source provenance, logs and inspection reports. The bake uses only the MakeHuman body/rig dependencies and skips unused skin baking; outputs stay in runner scratch space.
+
+Closes [#1450](https://github.com/dpologdvinity/daydaze/issues/1450)

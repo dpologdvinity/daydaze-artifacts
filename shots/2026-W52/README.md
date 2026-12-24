@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1456 build(avatar): bake archived hair on CI runners](https://github.com/dpologdvinity/daydaze/pull/1456)
+
+Merged 2026-12-24 02:09 UTC. [4 screenshots](pr-1456-build-avatar-bake-archived-hair-on-ci-ru/README.md)
+
+<a href="pr-1456-build-avatar-bake-archived-hair-on-ci-ru/"><img src="pr-1456-build-avatar-bake-archived-hair-on-ci-ru/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+
 ## [#1452 fix(avatar): preserve unlit original hair materials](https://github.com/dpologdvinity/daydaze/pull/1452)
 
 Merged 2026-12-24 02:04 UTC. [1 screenshot](pr-1452-fix-avatar-preserve-unlit-original-hair/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 02:02 UTC. [2 screenshots](pr-1449-fix-net-use-performance-now
 
 Merged 2026-12-24 01:59 UTC. [28 screenshots](pr-1384-fix-avatar-restore-eleven-further-origin/README.md)
 
-<a href="pr-1384-fix-avatar-restore-eleven-further-origin/"><img src="pr-1384-fix-avatar-restore-eleven-further-origin/hair-claw-clip-far-both-bodies.jpg" alt="hair-claw-clip-far-both-bodies.jpg"></a>
+<a href="pr-1384-fix-avatar-restore-eleven-further-origin/"><img src="pr-1384-fix-avatar-restore-eleven-further-origin/hair-claw-clip-far-both-bodies.jpg" width="320" alt="hair-claw-clip-far-both-bodies.jpg"></a>
 
 ## [#1395 feat(ui): photo booth and apartment polaroid gallery](https://github.com/dpologdvinity/daydaze/pull/1395)
 
