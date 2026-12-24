@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1452 fix(avatar): preserve unlit original hair materials](https://github.com/dpologdvinity/daydaze/pull/1452)
+
+Merged 2026-12-24 02:04 UTC. [1 screenshot](pr-1452-fix-avatar-preserve-unlit-original-hair/README.md)
+
+<a href="pr-1452-fix-avatar-preserve-unlit-original-hair/"><img src="pr-1452-fix-avatar-preserve-unlit-original-hair/plaza.jpg" alt="plaza.jpg"></a>
+
 ## [#1449 fix(net): use performance.now() when broadcasting player jump state](https://github.com/dpologdvinity/daydaze/pull/1449)
 
 Merged 2026-12-24 02:02 UTC. [2 screenshots](pr-1449-fix-net-use-performance-now-when-broadca/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 01:59 UTC. [28 screenshots](pr-1384-fix-avatar-restore-eleven-
 
 Merged 2026-12-24 01:35 UTC. [20 screenshots](pr-1379-fix-avatar-retain-original-miccall-hair/README.md)
 
-<a href="pr-1379-fix-avatar-retain-original-miccall-hair/"><img src="pr-1379-fix-avatar-retain-original-miccall-hair/hair-curl-updo-far-both-bodies.jpg" alt="hair-curl-updo-far-both-bodies.jpg"></a>
+<a href="pr-1379-fix-avatar-retain-original-miccall-hair/"><img src="pr-1379-fix-avatar-retain-original-miccall-hair/hair-curl-updo-far-both-bodies.jpg" width="320" alt="hair-curl-updo-far-both-bodies.jpg"></a>
 
 ## [#1381 feat(game): add fictional weed strain collection](https://github.com/dpologdvinity/daydaze/pull/1381)
 

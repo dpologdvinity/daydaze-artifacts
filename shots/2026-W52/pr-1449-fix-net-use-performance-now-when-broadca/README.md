@@ -6,7 +6,7 @@ Merged 2026-12-24 02:02 UTC as `6fea5d9`. [All weeks](../../../README.md)
 
 Issues: [#1446](https://github.com/dpologdvinity/daydaze/issues/1446)
 
-Previous: [#1384 fix(avatar): restore eleven further original MakeHuman hair textures](../../2026-W52/pr-1384-fix-avatar-restore-eleven-further-origin/README.md)
+Previous: [#1384 fix(avatar): restore eleven further original MakeHuman hair textures](../../2026-W52/pr-1384-fix-avatar-restore-eleven-further-origin/README.md) | Next: [#1452 fix(avatar): preserve unlit original hair materials](../../2026-W52/pr-1452-fix-avatar-preserve-unlit-original-hair/README.md)
 
 ## What this PR did
 
