@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1465 fix(art): preserve fitted jacket seam precision in meshopt](https://github.com/dpologdvinity/daydaze/pull/1465)
+
+Merged 2026-12-24 06:55 UTC. [6 screenshots](pr-1465-fix-art-preserve-fitted-jacket-seam-prec/README.md)
+
+<a href="pr-1465-fix-art-preserve-fitted-jacket-seam-prec/"><img src="pr-1465-fix-art-preserve-fitted-jacket-seam-prec/courier-jacket-men.jpg" alt="courier-jacket-men.jpg"></a>
+
 ## [#1468 refactor(game): group karaoke songbook under karaoke](https://github.com/dpologdvinity/daydaze/pull/1468)
 
 Merged 2026-12-24 04:31 UTC. [1 screenshot](pr-1468-refactor-game-group-karaoke-songbook-und/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 04:16 UTC. [3 screenshots](pr-1442-refactor-assets-move-loose-
 
 Merged 2026-12-24 04:09 UTC. [5 screenshots](pr-1462-refactor-assets-move-loose-doll-png-into/README.md)
 
-<a href="pr-1462-refactor-assets-move-loose-doll-png-into/"><img src="pr-1462-refactor-assets-move-loose-doll-png-into/doll-face-3q.jpg" alt="doll-face-3q.jpg"></a>
+<a href="pr-1462-refactor-assets-move-loose-doll-png-into/"><img src="pr-1462-refactor-assets-move-loose-doll-png-into/doll-face-3q.jpg" width="320" alt="doll-face-3q.jpg"></a>
 
 ## [#1444 fix(avatar): keep feet visible on the city pavement](https://github.com/dpologdvinity/daydaze/pull/1444)
 

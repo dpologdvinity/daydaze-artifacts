@@ -6,7 +6,7 @@ Merged 2026-12-24 04:31 UTC as `3e41d8b`. [All weeks](../../../README.md)
 
 Issues: [#1281](https://github.com/dpologdvinity/daydaze/issues/1281)
 
-Previous: [#1442 refactor(assets): move loose space-\*.glb into public/models/space/ (#1297)](../../2026-W52/pr-1442-refactor-assets-move-loose-space-glb-int/README.md)
+Previous: [#1442 refactor(assets): move loose space-\*.glb into public/models/space/ (#1297)](../../2026-W52/pr-1442-refactor-assets-move-loose-space-glb-int/README.md) | Next: [#1465 fix(art): preserve fitted jacket seam precision in meshopt](../../2026-W52/pr-1465-fix-art-preserve-fitted-jacket-seam-prec/README.md)
 
 ## What this PR did
 

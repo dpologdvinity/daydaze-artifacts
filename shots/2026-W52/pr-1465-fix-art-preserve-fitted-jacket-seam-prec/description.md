@@ -1,0 +1,3 @@
+The raw fitted motorcycle jacket has 4,726 valid triangles on each rig. Default 14-bit meshopt position quantization collapsed 13 triangles on the feminine rig and six on the masculine rig, repeated in the three repaint variants. Encode these near jackets at 16-bit positions, preserving their triangles, UVs, existing texture images, morph names, and joint counts. The distant variants already pass QA.
+
+Closes [#1419](https://github.com/dpologdvinity/daydaze/issues/1419)
