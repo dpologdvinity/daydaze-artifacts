@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1454 fix(net): version account progress responses across endpoint writes](https://github.com/dpologdvinity/daydaze/pull/1454)
+
+Merged 2026-12-24 08:05 UTC. [3 screenshots](pr-1454-fix-net-version-account-progress-respons/README.md)
+
+<a href="pr-1454-fix-net-version-account-progress-respons/"><img src="pr-1454-fix-net-version-account-progress-respons/friends-panel.jpg" alt="friends-panel.jpg"></a>
+
 ## [#1483 feat(audio): play a recorded shop checkout cue](https://github.com/dpologdvinity/daydaze/pull/1483)
 
 Merged 2026-12-24 07:15 UTC. [1 screenshot](pr-1483-feat-audio-play-a-recorded-shop-checkout/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 07:14 UTC. [3 screenshots](pr-1440-feat-avatar-add-wearable-cc
 
 Merged 2026-12-24 06:55 UTC. [6 screenshots](pr-1465-fix-art-preserve-fitted-jacket-seam-prec/README.md)
 
-<a href="pr-1465-fix-art-preserve-fitted-jacket-seam-prec/"><img src="pr-1465-fix-art-preserve-fitted-jacket-seam-prec/courier-jacket-men.jpg" alt="courier-jacket-men.jpg"></a>
+<a href="pr-1465-fix-art-preserve-fitted-jacket-seam-prec/"><img src="pr-1465-fix-art-preserve-fitted-jacket-seam-prec/courier-jacket-men.jpg" width="320" alt="courier-jacket-men.jpg"></a>
 
 ## [#1468 refactor(game): group karaoke songbook under karaoke](https://github.com/dpologdvinity/daydaze/pull/1468)
 

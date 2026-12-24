@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 85 |
+| [2026-W52](shots/2026-W52/) | 86 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1454 fix(net): version account progress responses across endpoint writes](https://github.com/dpologdvinity/daydaze/pull/1454)
+
+Merged 2026-12-24 08:05 UTC
+
+<a href="shots/2026-W52/pr-1454-fix-net-version-account-progress-respons/"><img src="shots/2026-W52/pr-1454-fix-net-version-account-progress-respons/friends-panel.jpg" width="320" alt="friends-panel.jpg"></a>
 
 ### [#1483 feat(audio): play a recorded shop checkout cue](https://github.com/dpologdvinity/daydaze/pull/1483)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 02:31 UTC
 Merged 2026-12-24 02:20 UTC
 
 <a href="shots/2026-W52/pr-1443-fix-driving-detect-glancing-vehicle-cont/"><img src="shots/2026-W52/pr-1443-fix-driving-detect-glancing-vehicle-cont/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1439 fix(ui): prevent farm seed picker and garden bed grid overflowing panel](https://github.com/dpologdvinity/daydaze/pull/1439)
-
-Merged 2026-12-24 02:18 UTC
-
-<a href="shots/2026-W52/pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/"><img src="shots/2026-W52/pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/farm.jpg" width="320" alt="farm.jpg"></a>

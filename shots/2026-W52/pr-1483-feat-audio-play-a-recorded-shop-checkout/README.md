@@ -6,7 +6,7 @@ Merged 2026-12-24 07:15 UTC as `afba07c`. [All weeks](../../../README.md)
 
 Issues: [#1390](https://github.com/dpologdvinity/daydaze/issues/1390), [#1480](https://github.com/dpologdvinity/daydaze/issues/1480)
 
-Previous: [#1440 feat(avatar): add wearable CC0 3D face mask mesh (#1363)](../../2026-W52/pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/README.md)
+Previous: [#1440 feat(avatar): add wearable CC0 3D face mask mesh (#1363)](../../2026-W52/pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/README.md) | Next: [#1454 fix(net): version account progress responses across endpoint writes](../../2026-W52/pr-1454-fix-net-version-account-progress-respons/README.md)
 
 ## What this PR did
 
