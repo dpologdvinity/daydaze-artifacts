@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 69 |
+| [2026-W52](shots/2026-W52/) | 70 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1384 fix(avatar): restore eleven further original MakeHuman hair textures](https://github.com/dpologdvinity/daydaze/pull/1384)
+
+Merged 2026-12-24 01:59 UTC
+
+<a href="shots/2026-W52/pr-1384-fix-avatar-restore-eleven-further-origin/"><img src="shots/2026-W52/pr-1384-fix-avatar-restore-eleven-further-origin/hair-claw-clip-far-both-bodies.jpg" width="320" alt="hair-claw-clip-far-both-bodies.jpg"></a>
 
 ### [#1379 fix(avatar): retain original Miccall hair textures](https://github.com/dpologdvinity/daydaze/pull/1379)
 
@@ -67,9 +73,3 @@ Merged 2026-12-23 14:07 UTC
 Merged 2026-12-23 14:07 UTC
 
 <a href="shots/2026-W52/pr-1325-feat-wardrobe-add-makehuman-community-je/"><img src="shots/2026-W52/pr-1325-feat-wardrobe-add-makehuman-community-je/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>
-
-### [#1368 fix(rooms): route around far-side bench obstacles](https://github.com/dpologdvinity/daydaze/pull/1368)
-
-Merged 2026-12-23 11:35 UTC
-
-<a href="shots/2026-W52/pr-1368-fix-rooms-route-around-far-side-bench-ob/"><img src="shots/2026-W52/pr-1368-fix-rooms-route-around-far-side-bench-ob/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>

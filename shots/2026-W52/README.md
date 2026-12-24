@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1384 fix(avatar): restore eleven further original MakeHuman hair textures](https://github.com/dpologdvinity/daydaze/pull/1384)
+
+Merged 2026-12-24 01:59 UTC. [28 screenshots](pr-1384-fix-avatar-restore-eleven-further-origin/README.md)
+
+<a href="pr-1384-fix-avatar-restore-eleven-further-origin/"><img src="pr-1384-fix-avatar-restore-eleven-further-origin/hair-claw-clip-far-both-bodies.jpg" alt="hair-claw-clip-far-both-bodies.jpg"></a>
+
 ## [#1379 fix(avatar): retain original Miccall hair textures](https://github.com/dpologdvinity/daydaze/pull/1379)
 
 Merged 2026-12-24 01:35 UTC. [20 screenshots](pr-1379-fix-avatar-retain-original-miccall-hair/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 21:52 UTC. [6 screenshots](pr-1381-feat-game-add-fictional-wee
 
 Merged 2026-12-23 19:58 UTC. [6 screenshots](pr-1389-feat-city-add-timed-smuggling-courier-co/README.md)
 
-<a href="pr-1389-feat-city-add-timed-smuggling-courier-co/"><img src="pr-1389-feat-city-add-timed-smuggling-courier-co/closet-wardrobe.jpg" alt="closet-wardrobe.jpg"></a>
+<a href="pr-1389-feat-city-add-timed-smuggling-courier-co/"><img src="pr-1389-feat-city-add-timed-smuggling-courier-co/closet-wardrobe.jpg" width="320" alt="closet-wardrobe.jpg"></a>
 
 ## [#1385 feat(city): pedestrians keep daily schedules](https://github.com/dpologdvinity/daydaze/pull/1385)
 

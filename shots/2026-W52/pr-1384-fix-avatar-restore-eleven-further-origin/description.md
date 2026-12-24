@@ -1,0 +1,5 @@
+Refs [#1126](https://github.com/dpologdvinity/daydaze/issues/1126).
+
+Restore the authored diffuse images for eleven further MakeHuman hairstyles: quiff, shag, layered-long, side-fringe, italian-bob, claw-clip, messy-top-bun, messy-fringe, french-bob, collarbone-lob and half-up-pony. All fitted near models already retained their original triangle counts. Their source meshes, UVs, rig weights and morphs remain intact; source diffuse bytes and material properties carry through to the near models, and the far twins use the source pattern at 128 px.
+
+This has the same original-color and recolor runtime as [#1369](https://github.com/dpologdvinity/daydaze/issues/1369) and [#1379](https://github.com/dpologdvinity/daydaze/issues/1379). All three independently include the required runtime so the PRs can merge in either order. The MakeHuman material builder in [#1369](https://github.com/dpologdvinity/daydaze/issues/1369) also reproduces these source materials.
