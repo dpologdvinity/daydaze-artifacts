@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1468 refactor(game): group karaoke songbook under karaoke](https://github.com/dpologdvinity/daydaze/pull/1468)
+
+Merged 2026-12-24 04:31 UTC. [1 screenshot](pr-1468-refactor-game-group-karaoke-songbook-und/README.md)
+
+<a href="pr-1468-refactor-game-group-karaoke-songbook-und/"><img src="pr-1468-refactor-game-group-karaoke-songbook-und/karaoke-songbook-genres.jpg" alt="karaoke-songbook-genres.jpg"></a>
+
 ## [#1462 refactor(assets): move loose doll-\*.png into public/models/doll/textures/ (#1296)](https://github.com/dpologdvinity/daydaze/pull/1462)
 
 Merged 2026-12-24 04:09 UTC. [5 screenshots](pr-1462-refactor-assets-move-loose-doll-png-into/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 04:07 UTC. [1 screenshot](pr-1444-fix-avatar-keep-feet-visible
 
 Merged 2026-12-24 02:31 UTC. [1 screenshot](pr-1466-fix-city-preserve-driving-position-throu/README.md)
 
-<a href="pr-1466-fix-city-preserve-driving-position-throu/"><img src="pr-1466-fix-city-preserve-driving-position-throu/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1466-fix-city-preserve-driving-position-throu/"><img src="pr-1466-fix-city-preserve-driving-position-throu/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1443 fix(driving): detect glancing vehicle contacts continuously](https://github.com/dpologdvinity/daydaze/pull/1443)
 

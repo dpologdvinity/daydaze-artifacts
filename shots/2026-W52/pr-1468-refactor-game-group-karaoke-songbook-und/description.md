@@ -1,0 +1,1 @@
+Closes [#1281](https://github.com/dpologdvinity/daydaze/issues/1281). Relocate the six songbook files and their guide under `src/game/karaoke/book/`. Update the songbook imports, documentation links, screenshot-selection rule and its test. Song data is byte-for-byte identical except for updated source/import path text.
