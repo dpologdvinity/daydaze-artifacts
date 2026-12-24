@@ -1,0 +1,3 @@
+Closes [#212](https://github.com/dpologdvinity/daydaze/issues/212). Add a retro midway photo booth with customizable solo and two-player poses, consent and synchronized shutter countdown. Each participant receives an instant print in their device-local album and can see their prints displayed in their apartment. The camera model retains its source geometry and portraits offer a high-quality resolution option. The park HUD shortcut walks the player to the physical booth.
+
+The approved design is in `docs/specs/2026-12-23-photo-booth-design.md`. The original Sketchfab camera model archive and both original Freesound WAV recordings are on `original-assets` with their licenses. The game audio is encoded from the WAV masters supplied by the owner.

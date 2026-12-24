@@ -20,6 +20,12 @@ Merged 2026-12-24 01:59 UTC. [28 screenshots](pr-1384-fix-avatar-restore-eleven-
 
 <a href="pr-1384-fix-avatar-restore-eleven-further-origin/"><img src="pr-1384-fix-avatar-restore-eleven-further-origin/hair-claw-clip-far-both-bodies.jpg" alt="hair-claw-clip-far-both-bodies.jpg"></a>
 
+## [#1395 feat(ui): photo booth and apartment polaroid gallery](https://github.com/dpologdvinity/daydaze/pull/1395)
+
+Merged 2026-12-24 01:58 UTC. [6 screenshots](pr-1395-feat-ui-photo-booth-and-apartment-polaro/README.md)
+
+<a href="pr-1395-feat-ui-photo-booth-and-apartment-polaro/"><img src="pr-1395-feat-ui-photo-booth-and-apartment-polaro/amusement-park-wide.jpg" width="320" alt="amusement-park-wide.jpg"></a>
+
 ## [#1379 fix(avatar): retain original Miccall hair textures](https://github.com/dpologdvinity/daydaze/pull/1379)
 
 Merged 2026-12-24 01:35 UTC. [20 screenshots](pr-1379-fix-avatar-retain-original-miccall-hair/README.md)

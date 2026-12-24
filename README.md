@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 72 |
+| [2026-W52](shots/2026-W52/) | 73 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
@@ -31,6 +31,12 @@ Merged 2026-12-24 02:02 UTC
 Merged 2026-12-24 01:59 UTC
 
 <a href="shots/2026-W52/pr-1384-fix-avatar-restore-eleven-further-origin/"><img src="shots/2026-W52/pr-1384-fix-avatar-restore-eleven-further-origin/hair-claw-clip-far-both-bodies.jpg" width="320" alt="hair-claw-clip-far-both-bodies.jpg"></a>
+
+### [#1395 feat(ui): photo booth and apartment polaroid gallery](https://github.com/dpologdvinity/daydaze/pull/1395)
+
+Merged 2026-12-24 01:58 UTC
+
+<a href="shots/2026-W52/pr-1395-feat-ui-photo-booth-and-apartment-polaro/"><img src="shots/2026-W52/pr-1395-feat-ui-photo-booth-and-apartment-polaro/amusement-park-wide.jpg" width="320" alt="amusement-park-wide.jpg"></a>
 
 ### [#1379 fix(avatar): retain original Miccall hair textures](https://github.com/dpologdvinity/daydaze/pull/1379)
 
@@ -67,9 +73,3 @@ Merged 2026-12-23 18:02 UTC
 Merged 2026-12-23 15:07 UTC
 
 <a href="shots/2026-W52/pr-1382-feat-fishing-add-species-journal-and-rar/"><img src="shots/2026-W52/pr-1382-feat-fishing-add-species-journal-and-rar/city-menu.jpg" width="320" alt="city-menu.jpg"></a>
-
-### [#1326 feat(wardrobe): fit three additional MakeHuman hats](https://github.com/dpologdvinity/daydaze/pull/1326)
-
-Merged 2026-12-23 14:07 UTC
-
-<a href="shots/2026-W52/pr-1326-feat-wardrobe-fit-three-additional-makeh/"><img src="shots/2026-W52/pr-1326-feat-wardrobe-fit-three-additional-makeh/closet-wardrobe.jpg" width="320" alt="closet-wardrobe.jpg"></a>

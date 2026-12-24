@@ -6,7 +6,7 @@ Merged 2026-12-24 01:35 UTC as `97e98f0`. [All weeks](../../../README.md)
 
 Issues: [#1126](https://github.com/dpologdvinity/daydaze/issues/1126)
 
-Previous: [#1381 feat(game): add fictional weed strain collection](../../2026-W52/pr-1381-feat-game-add-fictional-weed-strain-coll/README.md) | Next: [#1384 fix(avatar): restore eleven further original MakeHuman hair textures](../../2026-W52/pr-1384-fix-avatar-restore-eleven-further-origin/README.md)
+Previous: [#1381 feat(game): add fictional weed strain collection](../../2026-W52/pr-1381-feat-game-add-fictional-weed-strain-coll/README.md) | Next: [#1395 feat(ui): photo booth and apartment polaroid gallery](../../2026-W52/pr-1395-feat-ui-photo-booth-and-apartment-polaro/README.md)
 
 ## What this PR did
 

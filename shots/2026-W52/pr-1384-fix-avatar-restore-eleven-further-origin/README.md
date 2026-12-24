@@ -6,7 +6,7 @@ Merged 2026-12-24 01:59 UTC as `81bc1b2`. [All weeks](../../../README.md)
 
 Issues: [#1126](https://github.com/dpologdvinity/daydaze/issues/1126)
 
-Previous: [#1379 fix(avatar): retain original Miccall hair textures](../../2026-W52/pr-1379-fix-avatar-retain-original-miccall-hair/README.md) | Next: [#1449 fix(net): use performance.now() when broadcasting player jump state](../../2026-W52/pr-1449-fix-net-use-performance-now-when-broadca/README.md)
+Previous: [#1395 feat(ui): photo booth and apartment polaroid gallery](../../2026-W52/pr-1395-feat-ui-photo-booth-and-apartment-polaro/README.md) | Next: [#1449 fix(net): use performance.now() when broadcasting player jump state](../../2026-W52/pr-1449-fix-net-use-performance-now-when-broadca/README.md)
 
 ## What this PR did
 
