@@ -6,7 +6,7 @@ Merged 2026-12-24 04:09 UTC as `24a0d55`. [All weeks](../../../README.md)
 
 Issues: [#1296](https://github.com/dpologdvinity/daydaze/issues/1296)
 
-Previous: [#1444 fix(avatar): keep feet visible on the city pavement](../../2026-W52/pr-1444-fix-avatar-keep-feet-visible-on-the-city/README.md) | Next: [#1468 refactor(game): group karaoke songbook under karaoke](../../2026-W52/pr-1468-refactor-game-group-karaoke-songbook-und/README.md)
+Previous: [#1444 fix(avatar): keep feet visible on the city pavement](../../2026-W52/pr-1444-fix-avatar-keep-feet-visible-on-the-city/README.md) | Next: [#1442 refactor(assets): move loose space-\*.glb into public/models/space/ (#1297)](../../2026-W52/pr-1442-refactor-assets-move-loose-space-glb-int/README.md)
 
 ## What this PR did
 

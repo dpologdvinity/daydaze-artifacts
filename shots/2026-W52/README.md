@@ -8,6 +8,12 @@ Merged 2026-12-24 04:31 UTC. [1 screenshot](pr-1468-refactor-game-group-karaoke-
 
 <a href="pr-1468-refactor-game-group-karaoke-songbook-und/"><img src="pr-1468-refactor-game-group-karaoke-songbook-und/karaoke-songbook-genres.jpg" alt="karaoke-songbook-genres.jpg"></a>
 
+## [#1442 refactor(assets): move loose space-\*.glb into public/models/space/ (#1297)](https://github.com/dpologdvinity/daydaze/pull/1442)
+
+Merged 2026-12-24 04:16 UTC. [3 screenshots](pr-1442-refactor-assets-move-loose-space-glb-int/README.md)
+
+<a href="pr-1442-refactor-assets-move-loose-space-glb-int/"><img src="pr-1442-refactor-assets-move-loose-space-glb-int/city-horizon-night.jpg" alt="city-horizon-night.jpg"></a>
+
 ## [#1462 refactor(assets): move loose doll-\*.png into public/models/doll/textures/ (#1296)](https://github.com/dpologdvinity/daydaze/pull/1462)
 
 Merged 2026-12-24 04:09 UTC. [5 screenshots](pr-1462-refactor-assets-move-loose-doll-png-into/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 04:09 UTC. [5 screenshots](pr-1462-refactor-assets-move-loose-
 
 Merged 2026-12-24 04:07 UTC. [1 screenshot](pr-1444-fix-avatar-keep-feet-visible-on-the-city/README.md)
 
-<a href="pr-1444-fix-avatar-keep-feet-visible-on-the-city/"><img src="pr-1444-fix-avatar-keep-feet-visible-on-the-city/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1444-fix-avatar-keep-feet-visible-on-the-city/"><img src="pr-1444-fix-avatar-keep-feet-visible-on-the-city/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1466 fix(city): preserve driving position through page reload](https://github.com/dpologdvinity/daydaze/pull/1466)
 
