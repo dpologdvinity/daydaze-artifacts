@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1440 feat(avatar): add wearable CC0 3D face mask mesh (#1363)](https://github.com/dpologdvinity/daydaze/pull/1440)
+
+Merged 2026-12-24 07:14 UTC. [3 screenshots](pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/README.md)
+
+<a href="pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/"><img src="pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/doll-wear-men.jpg" alt="doll-wear-men.jpg"></a>
+
 ## [#1465 fix(art): preserve fitted jacket seam precision in meshopt](https://github.com/dpologdvinity/daydaze/pull/1465)
 
 Merged 2026-12-24 06:55 UTC. [6 screenshots](pr-1465-fix-art-preserve-fitted-jacket-seam-prec/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 04:31 UTC. [1 screenshot](pr-1468-refactor-game-group-karaoke-
 
 Merged 2026-12-24 04:16 UTC. [3 screenshots](pr-1442-refactor-assets-move-loose-space-glb-int/README.md)
 
-<a href="pr-1442-refactor-assets-move-loose-space-glb-int/"><img src="pr-1442-refactor-assets-move-loose-space-glb-int/city-horizon-night.jpg" alt="city-horizon-night.jpg"></a>
+<a href="pr-1442-refactor-assets-move-loose-space-glb-int/"><img src="pr-1442-refactor-assets-move-loose-space-glb-int/city-horizon-night.jpg" width="320" alt="city-horizon-night.jpg"></a>
 
 ## [#1462 refactor(assets): move loose doll-\*.png into public/models/doll/textures/ (#1296)](https://github.com/dpologdvinity/daydaze/pull/1462)
 

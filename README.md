@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 83 |
+| [2026-W52](shots/2026-W52/) | 84 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1440 feat(avatar): add wearable CC0 3D face mask mesh (#1363)](https://github.com/dpologdvinity/daydaze/pull/1440)
+
+Merged 2026-12-24 07:14 UTC
+
+<a href="shots/2026-W52/pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/"><img src="shots/2026-W52/pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/doll-wear-men.jpg" width="320" alt="doll-wear-men.jpg"></a>
 
 ### [#1465 fix(art): preserve fitted jacket seam precision in meshopt](https://github.com/dpologdvinity/daydaze/pull/1465)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 02:18 UTC
 Merged 2026-12-24 02:14 UTC
 
 <a href="shots/2026-W52/pr-1467-fix-city-preserve-fruit-stand-detail-at/"><img src="shots/2026-W52/pr-1467-fix-city-preserve-fruit-stand-detail-at/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1456 build(avatar): bake archived hair on CI runners](https://github.com/dpologdvinity/daydaze/pull/1456)
-
-Merged 2026-12-24 02:09 UTC
-
-<a href="shots/2026-W52/pr-1456-build-avatar-bake-archived-hair-on-ci-ru/"><img src="shots/2026-W52/pr-1456-build-avatar-bake-archived-hair-on-ci-ru/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>

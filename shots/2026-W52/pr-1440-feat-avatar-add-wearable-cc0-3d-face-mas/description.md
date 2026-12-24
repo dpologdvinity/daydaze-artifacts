@@ -1,0 +1,3 @@
+Closes [#1363](https://github.com/dpologdvinity/daydaze/issues/1363). Fits the CC0 MakeHuman medical mouth protection mesh (Joel Palmius) onto both female and male doll rigs (205 KB each, 139 verts / 102 faces, 512px diffuse + normal maps, bound to `mixamorig:Head`), adds `FaceMask.tsx`, wires optional `masked` prop on `HumanDoll`, and credits the asset in `docs/assets.md` and `src/game/credits.ts`. Ready to connect directly to `coldDesk.cold.masked` once PR [#1360](https://github.com/dpologdvinity/daydaze/issues/1360) merges.
+
+Screenshots: [README.md](https://github.com/dpologdvinity/daydaze/tree/screenshots/1440-feat-face-mask/README.md)

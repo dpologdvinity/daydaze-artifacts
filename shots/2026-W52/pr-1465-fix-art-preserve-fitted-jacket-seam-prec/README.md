@@ -6,7 +6,7 @@ Merged 2026-12-24 06:55 UTC as `755af07`. [All weeks](../../../README.md)
 
 Issues: [#1419](https://github.com/dpologdvinity/daydaze/issues/1419)
 
-Previous: [#1468 refactor(game): group karaoke songbook under karaoke](../../2026-W52/pr-1468-refactor-game-group-karaoke-songbook-und/README.md)
+Previous: [#1468 refactor(game): group karaoke songbook under karaoke](../../2026-W52/pr-1468-refactor-game-group-karaoke-songbook-und/README.md) | Next: [#1440 feat(avatar): add wearable CC0 3D face mask mesh (#1363)](../../2026-W52/pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/README.md)
 
 ## What this PR did
 
