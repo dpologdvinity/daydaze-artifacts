@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1457 feat(audio): add recorded transit and night market sounds](https://github.com/dpologdvinity/daydaze/pull/1457)
+
+Merged 2026-12-24 10:22 UTC. [1 screenshot](pr-1457-feat-audio-add-recorded-transit-and-nigh/README.md)
+
+<a href="pr-1457-feat-audio-add-recorded-transit-and-nigh/"><img src="pr-1457-feat-audio-add-recorded-transit-and-nigh/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1497 feat(avatar): show 3D FaceMask when coldDesk.cold.masked is on](https://github.com/dpologdvinity/daydaze/pull/1497)
 
 Merged 2026-12-24 09:16 UTC. [1 screenshot](pr-1497-feat-avatar-show-3d-facemask-when-coldde/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 08:26 UTC. [1 screenshot](pr-1445-feat-audio-play-recorded-veh
 
 Merged 2026-12-24 08:05 UTC. [6 screenshots](pr-1416-feat-physics-add-solid-collisions-climbi/README.md)
 
-<a href="pr-1416-feat-physics-add-solid-collisions-climbi/"><img src="pr-1416-feat-physics-add-solid-collisions-climbi/apartment-photos.jpg" alt="apartment-photos.jpg"></a>
+<a href="pr-1416-feat-physics-add-solid-collisions-climbi/"><img src="pr-1416-feat-physics-add-solid-collisions-climbi/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>
 
 ## [#1454 fix(net): version account progress responses across endpoint writes](https://github.com/dpologdvinity/daydaze/pull/1454)
 

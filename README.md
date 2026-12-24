@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 89 |
+| [2026-W52](shots/2026-W52/) | 90 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1457 feat(audio): add recorded transit and night market sounds](https://github.com/dpologdvinity/daydaze/pull/1457)
+
+Merged 2026-12-24 10:22 UTC
+
+<a href="shots/2026-W52/pr-1457-feat-audio-add-recorded-transit-and-nigh/"><img src="shots/2026-W52/pr-1457-feat-audio-add-recorded-transit-and-nigh/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1497 feat(avatar): show 3D FaceMask when coldDesk.cold.masked is on](https://github.com/dpologdvinity/daydaze/pull/1497)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 04:31 UTC
 Merged 2026-12-24 04:16 UTC
 
 <a href="shots/2026-W52/pr-1442-refactor-assets-move-loose-space-glb-int/"><img src="shots/2026-W52/pr-1442-refactor-assets-move-loose-space-glb-int/city-horizon-night.jpg" width="320" alt="city-horizon-night.jpg"></a>
-
-### [#1462 refactor(assets): move loose doll-\*.png into public/models/doll/textures/ (#1296)](https://github.com/dpologdvinity/daydaze/pull/1462)
-
-Merged 2026-12-24 04:09 UTC
-
-<a href="shots/2026-W52/pr-1462-refactor-assets-move-loose-doll-png-into/"><img src="shots/2026-W52/pr-1462-refactor-assets-move-loose-doll-png-into/doll-face-3q.jpg" width="320" alt="doll-face-3q.jpg"></a>

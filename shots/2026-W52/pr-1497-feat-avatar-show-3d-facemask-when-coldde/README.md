@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1497
 
 Merged 2026-12-24 09:16 UTC as `e5fdd4a`. [All weeks](../../../README.md)
 
-Previous: [#1445 feat(audio): play recorded vehicle impact and scrape sounds](../../2026-W52/pr-1445-feat-audio-play-recorded-vehicle-impact/README.md)
+Previous: [#1445 feat(audio): play recorded vehicle impact and scrape sounds](../../2026-W52/pr-1445-feat-audio-play-recorded-vehicle-impact/README.md) | Next: [#1457 feat(audio): add recorded transit and night market sounds](../../2026-W52/pr-1457-feat-audio-add-recorded-transit-and-nigh/README.md)
 
 ## What this PR did
 
