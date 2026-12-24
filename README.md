@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 77 |
+| [2026-W52](shots/2026-W52/) | 78 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1466 fix(city): preserve driving position through page reload](https://github.com/dpologdvinity/daydaze/pull/1466)
+
+Merged 2026-12-24 02:31 UTC
+
+<a href="shots/2026-W52/pr-1466-fix-city-preserve-driving-position-throu/"><img src="shots/2026-W52/pr-1466-fix-city-preserve-driving-position-throu/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1443 fix(driving): detect glancing vehicle contacts continuously](https://github.com/dpologdvinity/daydaze/pull/1443)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 01:58 UTC
 Merged 2026-12-24 01:35 UTC
 
 <a href="shots/2026-W52/pr-1379-fix-avatar-retain-original-miccall-hair/"><img src="shots/2026-W52/pr-1379-fix-avatar-retain-original-miccall-hair/hair-curl-updo-far-both-bodies.jpg" width="320" alt="hair-curl-updo-far-both-bodies.jpg"></a>
-
-### [#1381 feat(game): add fictional weed strain collection](https://github.com/dpologdvinity/daydaze/pull/1381)
-
-Merged 2026-12-23 21:52 UTC
-
-<a href="shots/2026-W52/pr-1381-feat-game-add-fictional-weed-strain-coll/"><img src="shots/2026-W52/pr-1381-feat-game-add-fictional-weed-strain-coll/city-day.jpg" width="320" alt="city-day.jpg"></a>

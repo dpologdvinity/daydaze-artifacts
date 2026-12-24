@@ -6,7 +6,7 @@ Merged 2026-12-24 02:20 UTC as `748a7a8`. [All weeks](../../../README.md)
 
 Issues: [#1403](https://github.com/dpologdvinity/daydaze/issues/1403)
 
-Previous: [#1439 fix(ui): prevent farm seed picker and garden bed grid overflowing panel](../../2026-W52/pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/README.md)
+Previous: [#1439 fix(ui): prevent farm seed picker and garden bed grid overflowing panel](../../2026-W52/pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/README.md) | Next: [#1466 fix(city): preserve driving position through page reload](../../2026-W52/pr-1466-fix-city-preserve-driving-position-throu/README.md)
 
 ## What this PR did
 

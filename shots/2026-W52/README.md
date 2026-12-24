@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1466 fix(city): preserve driving position through page reload](https://github.com/dpologdvinity/daydaze/pull/1466)
+
+Merged 2026-12-24 02:31 UTC. [1 screenshot](pr-1466-fix-city-preserve-driving-position-throu/README.md)
+
+<a href="pr-1466-fix-city-preserve-driving-position-throu/"><img src="pr-1466-fix-city-preserve-driving-position-throu/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1443 fix(driving): detect glancing vehicle contacts continuously](https://github.com/dpologdvinity/daydaze/pull/1443)
 
 Merged 2026-12-24 02:20 UTC. [1 screenshot](pr-1443-fix-driving-detect-glancing-vehicle-cont/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 02:18 UTC. [2 screenshots](pr-1439-fix-ui-prevent-farm-seed-pi
 
 Merged 2026-12-24 02:14 UTC. [3 screenshots](pr-1467-fix-city-preserve-fruit-stand-detail-at/README.md)
 
-<a href="pr-1467-fix-city-preserve-fruit-stand-detail-at/"><img src="pr-1467-fix-city-preserve-fruit-stand-detail-at/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1467-fix-city-preserve-fruit-stand-detail-at/"><img src="pr-1467-fix-city-preserve-fruit-stand-detail-at/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1456 build(avatar): bake archived hair on CI runners](https://github.com/dpologdvinity/daydaze/pull/1456)
 
