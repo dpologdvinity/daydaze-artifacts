@@ -6,7 +6,7 @@ Merged 2026-12-24 10:22 UTC as `8b45321`. [All weeks](../../../README.md)
 
 Issues: [#1394](https://github.com/dpologdvinity/daydaze/issues/1394)
 
-Previous: [#1497 feat(avatar): show 3D FaceMask when coldDesk.cold.masked is on](../../2026-W52/pr-1497-feat-avatar-show-3d-facemask-when-coldde/README.md)
+Previous: [#1497 feat(avatar): show 3D FaceMask when coldDesk.cold.masked is on](../../2026-W52/pr-1497-feat-avatar-show-3d-facemask-when-coldde/README.md) | Next: [#1380 feat(city): add textured street food carts and vans](../../2026-W52/pr-1380-feat-city-add-textured-street-food-carts/README.md)
 
 ## What this PR did
 

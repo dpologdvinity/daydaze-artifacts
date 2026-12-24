@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1380 feat(city): add textured street food carts and vans](https://github.com/dpologdvinity/daydaze/pull/1380)
+
+Merged 2026-12-24 20:54 UTC. [6 screenshots](pr-1380-feat-city-add-textured-street-food-carts/README.md)
+
+<a href="pr-1380-feat-city-add-textured-street-food-carts/"><img src="pr-1380-feat-city-add-textured-street-food-carts/street-food-coffee.jpg" alt="street-food-coffee.jpg"></a>
+
 ## [#1457 feat(audio): add recorded transit and night market sounds](https://github.com/dpologdvinity/daydaze/pull/1457)
 
 Merged 2026-12-24 10:22 UTC. [1 screenshot](pr-1457-feat-audio-add-recorded-transit-and-nigh/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 09:16 UTC. [1 screenshot](pr-1497-feat-avatar-show-3d-facemask
 
 Merged 2026-12-24 08:26 UTC. [1 screenshot](pr-1445-feat-audio-play-recorded-vehicle-impact/README.md)
 
-<a href="pr-1445-feat-audio-play-recorded-vehicle-impact/"><img src="pr-1445-feat-audio-play-recorded-vehicle-impact/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1445-feat-audio-play-recorded-vehicle-impact/"><img src="pr-1445-feat-audio-play-recorded-vehicle-impact/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1416 feat(physics): add solid collisions, climbing, multi-tier cars, and auto-sit](https://github.com/dpologdvinity/daydaze/pull/1416)
 
