@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 68 |
+| [2026-W52](shots/2026-W52/) | 69 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1379 fix(avatar): retain original Miccall hair textures](https://github.com/dpologdvinity/daydaze/pull/1379)
+
+Merged 2026-12-24 01:35 UTC
+
+<a href="shots/2026-W52/pr-1379-fix-avatar-retain-original-miccall-hair/"><img src="shots/2026-W52/pr-1379-fix-avatar-retain-original-miccall-hair/hair-curl-updo-far-both-bodies.jpg" width="320" alt="hair-curl-updo-far-both-bodies.jpg"></a>
 
 ### [#1381 feat(game): add fictional weed strain collection](https://github.com/dpologdvinity/daydaze/pull/1381)
 
@@ -67,9 +73,3 @@ Merged 2026-12-23 14:07 UTC
 Merged 2026-12-23 11:35 UTC
 
 <a href="shots/2026-W52/pr-1368-fix-rooms-route-around-far-side-bench-ob/"><img src="shots/2026-W52/pr-1368-fix-rooms-route-around-far-side-bench-ob/spot-aquarium.jpg" width="320" alt="spot-aquarium.jpg"></a>
-
-### [#1328 feat(wardrobe): add 6 remaining glasses01/02 items to eyewear.json](https://github.com/dpologdvinity/daydaze/pull/1328)
-
-Merged 2026-12-23 11:19 UTC
-
-<a href="shots/2026-W52/pr-1328-feat-wardrobe-add-6-remaining-glasses01/"><img src="shots/2026-W52/pr-1328-feat-wardrobe-add-6-remaining-glasses01/closet-glasses.jpg" width="320" alt="closet-glasses.jpg"></a>

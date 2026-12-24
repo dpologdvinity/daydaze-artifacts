@@ -6,7 +6,7 @@ Merged 2026-12-23 21:52 UTC as `d25d307`. [All weeks](../../../README.md)
 
 Issues: [#279](https://github.com/dpologdvinity/daydaze/issues/279)
 
-Previous: [#1389 feat(city): add timed smuggling courier contracts](../../2026-W52/pr-1389-feat-city-add-timed-smuggling-courier-co/README.md)
+Previous: [#1389 feat(city): add timed smuggling courier contracts](../../2026-W52/pr-1389-feat-city-add-timed-smuggling-courier-co/README.md) | Next: [#1379 fix(avatar): retain original Miccall hair textures](../../2026-W52/pr-1379-fix-avatar-retain-original-miccall-hair/README.md)
 
 ## What this PR did
 

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1379 fix(avatar): retain original Miccall hair textures](https://github.com/dpologdvinity/daydaze/pull/1379)
+
+Merged 2026-12-24 01:35 UTC. [20 screenshots](pr-1379-fix-avatar-retain-original-miccall-hair/README.md)
+
+<a href="pr-1379-fix-avatar-retain-original-miccall-hair/"><img src="pr-1379-fix-avatar-retain-original-miccall-hair/hair-curl-updo-far-both-bodies.jpg" alt="hair-curl-updo-far-both-bodies.jpg"></a>
+
 ## [#1381 feat(game): add fictional weed strain collection](https://github.com/dpologdvinity/daydaze/pull/1381)
 
 Merged 2026-12-23 21:52 UTC. [6 screenshots](pr-1381-feat-game-add-fictional-weed-strain-coll/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-23 19:58 UTC. [6 screenshots](pr-1389-feat-city-add-timed-smuggli
 
 Merged 2026-12-23 18:03 UTC. [6 screenshots](pr-1385-feat-city-pedestrians-keep-daily-schedul/README.md)
 
-<a href="pr-1385-feat-city-pedestrians-keep-daily-schedul/"><img src="pr-1385-feat-city-pedestrians-keep-daily-schedul/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1385-feat-city-pedestrians-keep-daily-schedul/"><img src="pr-1385-feat-city-pedestrians-keep-daily-schedul/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1387 feat(rooms): add adult-only private home grow hobby](https://github.com/dpologdvinity/daydaze/pull/1387)
 

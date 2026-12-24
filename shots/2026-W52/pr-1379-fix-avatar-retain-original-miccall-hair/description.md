@@ -1,0 +1,5 @@
+Refs [#1126](https://github.com/dpologdvinity/daydaze/issues/1126).
+
+Restore the authored Miccall materials on seven already-fitted hairstyles: swept-waves, face-frame, curl-updo, side-pony, hime-cut, high-bun-pony, and straight-bangs. The fitted hair retains all distinct original triangles, skin weights, UVs, and morphs. The authored base images are embedded byte-for-byte at their source resolution, with the source alpha mode, roughness and sampler. Their existing far twins use a source-derived 128 px diffuse.
+
+The client uses the original source material with editable hair dye and an Original color option. The same shared runtime is present in [#1369](https://github.com/dpologdvinity/daydaze/issues/1369); either independent PR can use it. The source material import option is also enabled for subsequent Miccall builds.
