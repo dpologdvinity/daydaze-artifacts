@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 75 |
+| [2026-W52](shots/2026-W52/) | 76 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1439 fix(ui): prevent farm seed picker and garden bed grid overflowing panel](https://github.com/dpologdvinity/daydaze/pull/1439)
+
+Merged 2026-12-24 02:18 UTC
+
+<a href="shots/2026-W52/pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/"><img src="shots/2026-W52/pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/farm.jpg" width="320" alt="farm.jpg"></a>
 
 ### [#1467 fix(city): preserve fruit stand detail at distance](https://github.com/dpologdvinity/daydaze/pull/1467)
 
@@ -67,9 +73,3 @@ Merged 2026-12-23 21:52 UTC
 Merged 2026-12-23 19:58 UTC
 
 <a href="shots/2026-W52/pr-1389-feat-city-add-timed-smuggling-courier-co/"><img src="shots/2026-W52/pr-1389-feat-city-add-timed-smuggling-courier-co/closet-wardrobe.jpg" width="320" alt="closet-wardrobe.jpg"></a>
-
-### [#1385 feat(city): pedestrians keep daily schedules](https://github.com/dpologdvinity/daydaze/pull/1385)
-
-Merged 2026-12-23 18:03 UTC
-
-<a href="shots/2026-W52/pr-1385-feat-city-pedestrians-keep-daily-schedul/"><img src="shots/2026-W52/pr-1385-feat-city-pedestrians-keep-daily-schedul/city-day.jpg" width="320" alt="city-day.jpg"></a>

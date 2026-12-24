@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1439 fix(ui): prevent farm seed picker and garden bed grid overflowing panel](https://github.com/dpologdvinity/daydaze/pull/1439)
+
+Merged 2026-12-24 02:18 UTC. [2 screenshots](pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/README.md)
+
+<a href="pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/"><img src="pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/farm.jpg" alt="farm.jpg"></a>
+
 ## [#1467 fix(city): preserve fruit stand detail at distance](https://github.com/dpologdvinity/daydaze/pull/1467)
 
 Merged 2026-12-24 02:14 UTC. [3 screenshots](pr-1467-fix-city-preserve-fruit-stand-detail-at/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 02:09 UTC. [4 screenshots](pr-1456-build-avatar-bake-archived-
 
 Merged 2026-12-24 02:04 UTC. [1 screenshot](pr-1452-fix-avatar-preserve-unlit-original-hair/README.md)
 
-<a href="pr-1452-fix-avatar-preserve-unlit-original-hair/"><img src="pr-1452-fix-avatar-preserve-unlit-original-hair/plaza.jpg" alt="plaza.jpg"></a>
+<a href="pr-1452-fix-avatar-preserve-unlit-original-hair/"><img src="pr-1452-fix-avatar-preserve-unlit-original-hair/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ## [#1449 fix(net): use performance.now() when broadcasting player jump state](https://github.com/dpologdvinity/daydaze/pull/1449)
 

@@ -6,7 +6,7 @@ Merged 2026-12-24 02:14 UTC as `7237754`. [All weeks](../../../README.md)
 
 Issues: [#1413](https://github.com/dpologdvinity/daydaze/issues/1413)
 
-Previous: [#1456 build(avatar): bake archived hair on CI runners](../../2026-W52/pr-1456-build-avatar-bake-archived-hair-on-ci-ru/README.md)
+Previous: [#1456 build(avatar): bake archived hair on CI runners](../../2026-W52/pr-1456-build-avatar-bake-archived-hair-on-ci-ru/README.md) | Next: [#1439 fix(ui): prevent farm seed picker and garden bed grid overflowing panel](../../2026-W52/pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/README.md)
 
 ## What this PR did
 
