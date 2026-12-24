@@ -6,7 +6,7 @@ Merged 2026-12-24 02:09 UTC as `ec90b71`. [All weeks](../../../README.md)
 
 Issues: [#1450](https://github.com/dpologdvinity/daydaze/issues/1450)
 
-Previous: [#1452 fix(avatar): preserve unlit original hair materials](../../2026-W52/pr-1452-fix-avatar-preserve-unlit-original-hair/README.md)
+Previous: [#1452 fix(avatar): preserve unlit original hair materials](../../2026-W52/pr-1452-fix-avatar-preserve-unlit-original-hair/README.md) | Next: [#1467 fix(city): preserve fruit stand detail at distance](../../2026-W52/pr-1467-fix-city-preserve-fruit-stand-detail-at/README.md)
 
 ## What this PR did
 

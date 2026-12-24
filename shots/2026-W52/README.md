@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1467 fix(city): preserve fruit stand detail at distance](https://github.com/dpologdvinity/daydaze/pull/1467)
+
+Merged 2026-12-24 02:14 UTC. [3 screenshots](pr-1467-fix-city-preserve-fruit-stand-detail-at/README.md)
+
+<a href="pr-1467-fix-city-preserve-fruit-stand-detail-at/"><img src="pr-1467-fix-city-preserve-fruit-stand-detail-at/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1456 build(avatar): bake archived hair on CI runners](https://github.com/dpologdvinity/daydaze/pull/1456)
 
 Merged 2026-12-24 02:09 UTC. [4 screenshots](pr-1456-build-avatar-bake-archived-hair-on-ci-ru/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 02:04 UTC. [1 screenshot](pr-1452-fix-avatar-preserve-unlit-or
 
 Merged 2026-12-24 02:02 UTC. [2 screenshots](pr-1449-fix-net-use-performance-now-when-broadca/README.md)
 
-<a href="pr-1449-fix-net-use-performance-now-when-broadca/"><img src="pr-1449-fix-net-use-performance-now-when-broadca/friends-panel.jpg" alt="friends-panel.jpg"></a>
+<a href="pr-1449-fix-net-use-performance-now-when-broadca/"><img src="pr-1449-fix-net-use-performance-now-when-broadca/friends-panel.jpg" width="320" alt="friends-panel.jpg"></a>
 
 ## [#1384 fix(avatar): restore eleven further original MakeHuman hair textures](https://github.com/dpologdvinity/daydaze/pull/1384)
 
