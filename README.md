@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 88 |
+| [2026-W52](shots/2026-W52/) | 89 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1497 feat(avatar): show 3D FaceMask when coldDesk.cold.masked is on](https://github.com/dpologdvinity/daydaze/pull/1497)
+
+Merged 2026-12-24 09:16 UTC
+
+<a href="shots/2026-W52/pr-1497-feat-avatar-show-3d-facemask-when-coldde/"><img src="shots/2026-W52/pr-1497-feat-avatar-show-3d-facemask-when-coldde/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ### [#1445 feat(audio): play recorded vehicle impact and scrape sounds](https://github.com/dpologdvinity/daydaze/pull/1445)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 04:16 UTC
 Merged 2026-12-24 04:09 UTC
 
 <a href="shots/2026-W52/pr-1462-refactor-assets-move-loose-doll-png-into/"><img src="shots/2026-W52/pr-1462-refactor-assets-move-loose-doll-png-into/doll-face-3q.jpg" width="320" alt="doll-face-3q.jpg"></a>
-
-### [#1444 fix(avatar): keep feet visible on the city pavement](https://github.com/dpologdvinity/daydaze/pull/1444)
-
-Merged 2026-12-24 04:07 UTC
-
-<a href="shots/2026-W52/pr-1444-fix-avatar-keep-feet-visible-on-the-city/"><img src="shots/2026-W52/pr-1444-fix-avatar-keep-feet-visible-on-the-city/city-day.jpg" width="320" alt="city-day.jpg"></a>

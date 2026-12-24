@@ -6,7 +6,7 @@ Merged 2026-12-24 08:26 UTC as `e4694f2`. [All weeks](../../../README.md)
 
 Issues: [#1392](https://github.com/dpologdvinity/daydaze/issues/1392)
 
-Previous: [#1416 feat(physics): add solid collisions, climbing, multi-tier cars, and auto-sit](../../2026-W52/pr-1416-feat-physics-add-solid-collisions-climbi/README.md)
+Previous: [#1416 feat(physics): add solid collisions, climbing, multi-tier cars, and auto-sit](../../2026-W52/pr-1416-feat-physics-add-solid-collisions-climbi/README.md) | Next: [#1497 feat(avatar): show 3D FaceMask when coldDesk.cold.masked is on](../../2026-W52/pr-1497-feat-avatar-show-3d-facemask-when-coldde/README.md)
 
 ## What this PR did
 

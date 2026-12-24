@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1497 feat(avatar): show 3D FaceMask when coldDesk.cold.masked is on](https://github.com/dpologdvinity/daydaze/pull/1497)
+
+Merged 2026-12-24 09:16 UTC. [1 screenshot](pr-1497-feat-avatar-show-3d-facemask-when-coldde/README.md)
+
+<a href="pr-1497-feat-avatar-show-3d-facemask-when-coldde/"><img src="pr-1497-feat-avatar-show-3d-facemask-when-coldde/plaza.jpg" alt="plaza.jpg"></a>
+
 ## [#1445 feat(audio): play recorded vehicle impact and scrape sounds](https://github.com/dpologdvinity/daydaze/pull/1445)
 
 Merged 2026-12-24 08:26 UTC. [1 screenshot](pr-1445-feat-audio-play-recorded-vehicle-impact/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 08:05 UTC. [6 screenshots](pr-1416-feat-physics-add-solid-coll
 
 Merged 2026-12-24 08:05 UTC. [3 screenshots](pr-1454-fix-net-version-account-progress-respons/README.md)
 
-<a href="pr-1454-fix-net-version-account-progress-respons/"><img src="pr-1454-fix-net-version-account-progress-respons/friends-panel.jpg" alt="friends-panel.jpg"></a>
+<a href="pr-1454-fix-net-version-account-progress-respons/"><img src="pr-1454-fix-net-version-account-progress-respons/friends-panel.jpg" width="320" alt="friends-panel.jpg"></a>
 
 ## [#1483 feat(audio): play a recorded shop checkout cue](https://github.com/dpologdvinity/daydaze/pull/1483)
 

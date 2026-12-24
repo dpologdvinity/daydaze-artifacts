@@ -1,0 +1,1 @@
+Connects `coldDesk.cold.masked` (PR [#1360](https://github.com/dpologdvinity/daydaze/issues/1360)) directly to `<FaceMask />` (PR [#1440](https://github.com/dpologdvinity/daydaze/issues/1440)) inside `HumanDoll.tsx` when `own` is true, so toggling the mask in `ColdHud` or the dev panel shows/hides the fitted 3D medical face mask in real time with zero allocations in `useFrame`.
