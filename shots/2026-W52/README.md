@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1444 fix(avatar): keep feet visible on the city pavement](https://github.com/dpologdvinity/daydaze/pull/1444)
+
+Merged 2026-12-24 04:07 UTC. [1 screenshot](pr-1444-fix-avatar-keep-feet-visible-on-the-city/README.md)
+
+<a href="pr-1444-fix-avatar-keep-feet-visible-on-the-city/"><img src="pr-1444-fix-avatar-keep-feet-visible-on-the-city/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1466 fix(city): preserve driving position through page reload](https://github.com/dpologdvinity/daydaze/pull/1466)
 
 Merged 2026-12-24 02:31 UTC. [1 screenshot](pr-1466-fix-city-preserve-driving-position-throu/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 02:20 UTC. [1 screenshot](pr-1443-fix-driving-detect-glancing-
 
 Merged 2026-12-24 02:18 UTC. [2 screenshots](pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/README.md)
 
-<a href="pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/"><img src="pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/farm.jpg" alt="farm.jpg"></a>
+<a href="pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/"><img src="pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/farm.jpg" width="320" alt="farm.jpg"></a>
 
 ## [#1467 fix(city): preserve fruit stand detail at distance](https://github.com/dpologdvinity/daydaze/pull/1467)
 

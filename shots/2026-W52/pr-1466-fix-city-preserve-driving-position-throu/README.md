@@ -6,7 +6,7 @@ Merged 2026-12-24 02:31 UTC as `850265b`. [All weeks](../../../README.md)
 
 Issues: [#1398](https://github.com/dpologdvinity/daydaze/issues/1398)
 
-Previous: [#1443 fix(driving): detect glancing vehicle contacts continuously](../../2026-W52/pr-1443-fix-driving-detect-glancing-vehicle-cont/README.md)
+Previous: [#1443 fix(driving): detect glancing vehicle contacts continuously](../../2026-W52/pr-1443-fix-driving-detect-glancing-vehicle-cont/README.md) | Next: [#1444 fix(avatar): keep feet visible on the city pavement](../../2026-W52/pr-1444-fix-avatar-keep-feet-visible-on-the-city/README.md)
 
 ## What this PR did
 

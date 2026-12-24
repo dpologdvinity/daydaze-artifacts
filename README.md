@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 78 |
+| [2026-W52](shots/2026-W52/) | 79 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1444 fix(avatar): keep feet visible on the city pavement](https://github.com/dpologdvinity/daydaze/pull/1444)
+
+Merged 2026-12-24 04:07 UTC
+
+<a href="shots/2026-W52/pr-1444-fix-avatar-keep-feet-visible-on-the-city/"><img src="shots/2026-W52/pr-1444-fix-avatar-keep-feet-visible-on-the-city/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1466 fix(city): preserve driving position through page reload](https://github.com/dpologdvinity/daydaze/pull/1466)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 01:59 UTC
 Merged 2026-12-24 01:58 UTC
 
 <a href="shots/2026-W52/pr-1395-feat-ui-photo-booth-and-apartment-polaro/"><img src="shots/2026-W52/pr-1395-feat-ui-photo-booth-and-apartment-polaro/amusement-park-wide.jpg" width="320" alt="amusement-park-wide.jpg"></a>
-
-### [#1379 fix(avatar): retain original Miccall hair textures](https://github.com/dpologdvinity/daydaze/pull/1379)
-
-Merged 2026-12-24 01:35 UTC
-
-<a href="shots/2026-W52/pr-1379-fix-avatar-retain-original-miccall-hair/"><img src="shots/2026-W52/pr-1379-fix-avatar-retain-original-miccall-hair/hair-curl-updo-far-both-bodies.jpg" width="320" alt="hair-curl-updo-far-both-bodies.jpg"></a>
