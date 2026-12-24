@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1449 fix(net): use performance.now() when broadcasting player jump state](https://github.com/dpologdvinity/daydaze/pull/1449)
+
+Merged 2026-12-24 02:02 UTC. [2 screenshots](pr-1449-fix-net-use-performance-now-when-broadca/README.md)
+
+<a href="pr-1449-fix-net-use-performance-now-when-broadca/"><img src="pr-1449-fix-net-use-performance-now-when-broadca/friends-panel.jpg" alt="friends-panel.jpg"></a>
+
 ## [#1384 fix(avatar): restore eleven further original MakeHuman hair textures](https://github.com/dpologdvinity/daydaze/pull/1384)
 
 Merged 2026-12-24 01:59 UTC. [28 screenshots](pr-1384-fix-avatar-restore-eleven-further-origin/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 01:35 UTC. [20 screenshots](pr-1379-fix-avatar-retain-original
 
 Merged 2026-12-23 21:52 UTC. [6 screenshots](pr-1381-feat-game-add-fictional-weed-strain-coll/README.md)
 
-<a href="pr-1381-feat-game-add-fictional-weed-strain-coll/"><img src="pr-1381-feat-game-add-fictional-weed-strain-coll/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1381-feat-game-add-fictional-weed-strain-coll/"><img src="pr-1381-feat-game-add-fictional-weed-strain-coll/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1389 feat(city): add timed smuggling courier contracts](https://github.com/dpologdvinity/daydaze/pull/1389)
 
