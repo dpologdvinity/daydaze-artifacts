@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1462 refactor(assets): move loose doll-\*.png into public/models/doll/textures/ (#1296)](https://github.com/dpologdvinity/daydaze/pull/1462)
+
+Merged 2026-12-24 04:09 UTC. [5 screenshots](pr-1462-refactor-assets-move-loose-doll-png-into/README.md)
+
+<a href="pr-1462-refactor-assets-move-loose-doll-png-into/"><img src="pr-1462-refactor-assets-move-loose-doll-png-into/doll-face-3q.jpg" alt="doll-face-3q.jpg"></a>
+
 ## [#1444 fix(avatar): keep feet visible on the city pavement](https://github.com/dpologdvinity/daydaze/pull/1444)
 
 Merged 2026-12-24 04:07 UTC. [1 screenshot](pr-1444-fix-avatar-keep-feet-visible-on-the-city/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 02:31 UTC. [1 screenshot](pr-1466-fix-city-preserve-driving-po
 
 Merged 2026-12-24 02:20 UTC. [1 screenshot](pr-1443-fix-driving-detect-glancing-vehicle-cont/README.md)
 
-<a href="pr-1443-fix-driving-detect-glancing-vehicle-cont/"><img src="pr-1443-fix-driving-detect-glancing-vehicle-cont/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1443-fix-driving-detect-glancing-vehicle-cont/"><img src="pr-1443-fix-driving-detect-glancing-vehicle-cont/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1439 fix(ui): prevent farm seed picker and garden bed grid overflowing panel](https://github.com/dpologdvinity/daydaze/pull/1439)
 

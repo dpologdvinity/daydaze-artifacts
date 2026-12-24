@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 79 |
+| [2026-W52](shots/2026-W52/) | 80 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1462 refactor(assets): move loose doll-\*.png into public/models/doll/textures/ (#1296)](https://github.com/dpologdvinity/daydaze/pull/1462)
+
+Merged 2026-12-24 04:09 UTC
+
+<a href="shots/2026-W52/pr-1462-refactor-assets-move-loose-doll-png-into/"><img src="shots/2026-W52/pr-1462-refactor-assets-move-loose-doll-png-into/doll-face-3q.jpg" width="320" alt="doll-face-3q.jpg"></a>
 
 ### [#1444 fix(avatar): keep feet visible on the city pavement](https://github.com/dpologdvinity/daydaze/pull/1444)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 02:02 UTC
 Merged 2026-12-24 01:59 UTC
 
 <a href="shots/2026-W52/pr-1384-fix-avatar-restore-eleven-further-origin/"><img src="shots/2026-W52/pr-1384-fix-avatar-restore-eleven-further-origin/hair-claw-clip-far-both-bodies.jpg" width="320" alt="hair-claw-clip-far-both-bodies.jpg"></a>
-
-### [#1395 feat(ui): photo booth and apartment polaroid gallery](https://github.com/dpologdvinity/daydaze/pull/1395)
-
-Merged 2026-12-24 01:58 UTC
-
-<a href="shots/2026-W52/pr-1395-feat-ui-photo-booth-and-apartment-polaro/"><img src="shots/2026-W52/pr-1395-feat-ui-photo-booth-and-apartment-polaro/amusement-park-wide.jpg" width="320" alt="amusement-park-wide.jpg"></a>

@@ -6,7 +6,7 @@ Merged 2026-12-24 04:07 UTC as `0854b8f`. [All weeks](../../../README.md)
 
 Issues: [#1418](https://github.com/dpologdvinity/daydaze/issues/1418)
 
-Previous: [#1466 fix(city): preserve driving position through page reload](../../2026-W52/pr-1466-fix-city-preserve-driving-position-throu/README.md)
+Previous: [#1466 fix(city): preserve driving position through page reload](../../2026-W52/pr-1466-fix-city-preserve-driving-position-throu/README.md) | Next: [#1462 refactor(assets): move loose doll-\*.png into public/models/doll/textures/ (#1296)](../../2026-W52/pr-1462-refactor-assets-move-loose-doll-png-into/README.md)
 
 ## What this PR did
 
