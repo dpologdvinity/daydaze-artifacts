@@ -1,0 +1,3 @@
+Closes [#1392](https://github.com/dpologdvinity/daydaze/issues/1392). Vehicle contacts now play six fresh CC0 recordings, with two variants each for low-energy bumper impacts, heavy crashes and sideways scrapes. The strongest meaningful parked or moving-car contact is consumed once per rendered frame, and ambient traffic and chase crashes attenuate with distance. The shared SFX bus handles mute and volume, and city preloads still begin after audio unlock. Both Ogg and MP3 files ship.
+
+The unchanged source files and checksums are in `original-assets` at `bb962038a`. The source car crash was already archived there. The runtime credits match `docs/assets.md`.

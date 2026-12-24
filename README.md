@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 87 |
+| [2026-W52](shots/2026-W52/) | 88 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1445 feat(audio): play recorded vehicle impact and scrape sounds](https://github.com/dpologdvinity/daydaze/pull/1445)
+
+Merged 2026-12-24 08:26 UTC
+
+<a href="shots/2026-W52/pr-1445-feat-audio-play-recorded-vehicle-impact/"><img src="shots/2026-W52/pr-1445-feat-audio-play-recorded-vehicle-impact/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1416 feat(physics): add solid collisions, climbing, multi-tier cars, and auto-sit](https://github.com/dpologdvinity/daydaze/pull/1416)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 04:09 UTC
 Merged 2026-12-24 04:07 UTC
 
 <a href="shots/2026-W52/pr-1444-fix-avatar-keep-feet-visible-on-the-city/"><img src="shots/2026-W52/pr-1444-fix-avatar-keep-feet-visible-on-the-city/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1466 fix(city): preserve driving position through page reload](https://github.com/dpologdvinity/daydaze/pull/1466)
-
-Merged 2026-12-24 02:31 UTC
-
-<a href="shots/2026-W52/pr-1466-fix-city-preserve-driving-position-throu/"><img src="shots/2026-W52/pr-1466-fix-city-preserve-driving-position-throu/city-day.jpg" width="320" alt="city-day.jpg"></a>

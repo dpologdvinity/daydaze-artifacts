@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1445 feat(audio): play recorded vehicle impact and scrape sounds](https://github.com/dpologdvinity/daydaze/pull/1445)
+
+Merged 2026-12-24 08:26 UTC. [1 screenshot](pr-1445-feat-audio-play-recorded-vehicle-impact/README.md)
+
+<a href="pr-1445-feat-audio-play-recorded-vehicle-impact/"><img src="pr-1445-feat-audio-play-recorded-vehicle-impact/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1416 feat(physics): add solid collisions, climbing, multi-tier cars, and auto-sit](https://github.com/dpologdvinity/daydaze/pull/1416)
 
 Merged 2026-12-24 08:05 UTC. [6 screenshots](pr-1416-feat-physics-add-solid-collisions-climbi/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 08:05 UTC. [3 screenshots](pr-1454-fix-net-version-account-pro
 
 Merged 2026-12-24 07:15 UTC. [1 screenshot](pr-1483-feat-audio-play-a-recorded-shop-checkout/README.md)
 
-<a href="pr-1483-feat-audio-play-a-recorded-shop-checkout/"><img src="pr-1483-feat-audio-play-a-recorded-shop-checkout/shop-panel.jpg" alt="shop-panel.jpg"></a>
+<a href="pr-1483-feat-audio-play-a-recorded-shop-checkout/"><img src="pr-1483-feat-audio-play-a-recorded-shop-checkout/shop-panel.jpg" width="320" alt="shop-panel.jpg"></a>
 
 ## [#1440 feat(avatar): add wearable CC0 3D face mask mesh (#1363)](https://github.com/dpologdvinity/daydaze/pull/1440)
 

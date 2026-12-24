@@ -6,7 +6,7 @@ Merged 2026-12-24 08:05 UTC as `a751f03`. [All weeks](../../../README.md)
 
 Issues: [#765](https://github.com/dpologdvinity/daydaze/issues/765)
 
-Previous: [#1454 fix(net): version account progress responses across endpoint writes](../../2026-W52/pr-1454-fix-net-version-account-progress-respons/README.md)
+Previous: [#1454 fix(net): version account progress responses across endpoint writes](../../2026-W52/pr-1454-fix-net-version-account-progress-respons/README.md) | Next: [#1445 feat(audio): play recorded vehicle impact and scrape sounds](../../2026-W52/pr-1445-feat-audio-play-recorded-vehicle-impact/README.md)
 
 ## What this PR did
 
