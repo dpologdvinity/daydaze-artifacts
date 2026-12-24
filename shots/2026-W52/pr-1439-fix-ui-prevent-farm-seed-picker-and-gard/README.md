@@ -6,7 +6,7 @@ Merged 2026-12-24 02:18 UTC as `db203e9`. [All weeks](../../../README.md)
 
 Issues: [#1428](https://github.com/dpologdvinity/daydaze/issues/1428)
 
-Previous: [#1467 fix(city): preserve fruit stand detail at distance](../../2026-W52/pr-1467-fix-city-preserve-fruit-stand-detail-at/README.md)
+Previous: [#1467 fix(city): preserve fruit stand detail at distance](../../2026-W52/pr-1467-fix-city-preserve-fruit-stand-detail-at/README.md) | Next: [#1443 fix(driving): detect glancing vehicle contacts continuously](../../2026-W52/pr-1443-fix-driving-detect-glancing-vehicle-cont/README.md)
 
 ## What this PR did
 

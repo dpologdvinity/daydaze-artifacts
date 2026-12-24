@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 76 |
+| [2026-W52](shots/2026-W52/) | 77 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1443 fix(driving): detect glancing vehicle contacts continuously](https://github.com/dpologdvinity/daydaze/pull/1443)
+
+Merged 2026-12-24 02:20 UTC
+
+<a href="shots/2026-W52/pr-1443-fix-driving-detect-glancing-vehicle-cont/"><img src="shots/2026-W52/pr-1443-fix-driving-detect-glancing-vehicle-cont/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1439 fix(ui): prevent farm seed picker and garden bed grid overflowing panel](https://github.com/dpologdvinity/daydaze/pull/1439)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 01:35 UTC
 Merged 2026-12-23 21:52 UTC
 
 <a href="shots/2026-W52/pr-1381-feat-game-add-fictional-weed-strain-coll/"><img src="shots/2026-W52/pr-1381-feat-game-add-fictional-weed-strain-coll/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1389 feat(city): add timed smuggling courier contracts](https://github.com/dpologdvinity/daydaze/pull/1389)
-
-Merged 2026-12-23 19:58 UTC
-
-<a href="shots/2026-W52/pr-1389-feat-city-add-timed-smuggling-courier-co/"><img src="shots/2026-W52/pr-1389-feat-city-add-timed-smuggling-courier-co/closet-wardrobe.jpg" width="320" alt="closet-wardrobe.jpg"></a>

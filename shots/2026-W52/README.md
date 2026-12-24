@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1443 fix(driving): detect glancing vehicle contacts continuously](https://github.com/dpologdvinity/daydaze/pull/1443)
+
+Merged 2026-12-24 02:20 UTC. [1 screenshot](pr-1443-fix-driving-detect-glancing-vehicle-cont/README.md)
+
+<a href="pr-1443-fix-driving-detect-glancing-vehicle-cont/"><img src="pr-1443-fix-driving-detect-glancing-vehicle-cont/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1439 fix(ui): prevent farm seed picker and garden bed grid overflowing panel](https://github.com/dpologdvinity/daydaze/pull/1439)
 
 Merged 2026-12-24 02:18 UTC. [2 screenshots](pr-1439-fix-ui-prevent-farm-seed-picker-and-gard/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 02:14 UTC. [3 screenshots](pr-1467-fix-city-preserve-fruit-sta
 
 Merged 2026-12-24 02:09 UTC. [4 screenshots](pr-1456-build-avatar-bake-archived-hair-on-ci-ru/README.md)
 
-<a href="pr-1456-build-avatar-bake-archived-hair-on-ci-ru/"><img src="pr-1456-build-avatar-bake-archived-hair-on-ci-ru/doll-straight-jeans-boots.jpg" alt="doll-straight-jeans-boots.jpg"></a>
+<a href="pr-1456-build-avatar-bake-archived-hair-on-ci-ru/"><img src="pr-1456-build-avatar-bake-archived-hair-on-ci-ru/doll-straight-jeans-boots.jpg" width="320" alt="doll-straight-jeans-boots.jpg"></a>
 
 ## [#1452 fix(avatar): preserve unlit original hair materials](https://github.com/dpologdvinity/daydaze/pull/1452)
 
