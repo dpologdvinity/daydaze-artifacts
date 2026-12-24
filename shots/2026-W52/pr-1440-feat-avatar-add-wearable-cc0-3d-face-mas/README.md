@@ -6,7 +6,7 @@ Merged 2026-12-24 07:14 UTC as `8214d06`. [All weeks](../../../README.md)
 
 Issues: [#1363](https://github.com/dpologdvinity/daydaze/issues/1363)
 
-Previous: [#1465 fix(art): preserve fitted jacket seam precision in meshopt](../../2026-W52/pr-1465-fix-art-preserve-fitted-jacket-seam-prec/README.md)
+Previous: [#1465 fix(art): preserve fitted jacket seam precision in meshopt](../../2026-W52/pr-1465-fix-art-preserve-fitted-jacket-seam-prec/README.md) | Next: [#1483 feat(audio): play a recorded shop checkout cue](../../2026-W52/pr-1483-feat-audio-play-a-recorded-shop-checkout/README.md)
 
 ## What this PR did
 

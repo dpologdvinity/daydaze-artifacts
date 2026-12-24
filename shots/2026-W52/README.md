@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1483 feat(audio): play a recorded shop checkout cue](https://github.com/dpologdvinity/daydaze/pull/1483)
+
+Merged 2026-12-24 07:15 UTC. [1 screenshot](pr-1483-feat-audio-play-a-recorded-shop-checkout/README.md)
+
+<a href="pr-1483-feat-audio-play-a-recorded-shop-checkout/"><img src="pr-1483-feat-audio-play-a-recorded-shop-checkout/shop-panel.jpg" alt="shop-panel.jpg"></a>
+
 ## [#1440 feat(avatar): add wearable CC0 3D face mask mesh (#1363)](https://github.com/dpologdvinity/daydaze/pull/1440)
 
 Merged 2026-12-24 07:14 UTC. [3 screenshots](pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 06:55 UTC. [6 screenshots](pr-1465-fix-art-preserve-fitted-jac
 
 Merged 2026-12-24 04:31 UTC. [1 screenshot](pr-1468-refactor-game-group-karaoke-songbook-und/README.md)
 
-<a href="pr-1468-refactor-game-group-karaoke-songbook-und/"><img src="pr-1468-refactor-game-group-karaoke-songbook-und/karaoke-songbook-genres.jpg" alt="karaoke-songbook-genres.jpg"></a>
+<a href="pr-1468-refactor-game-group-karaoke-songbook-und/"><img src="pr-1468-refactor-game-group-karaoke-songbook-und/karaoke-songbook-genres.jpg" width="320" alt="karaoke-songbook-genres.jpg"></a>
 
 ## [#1442 refactor(assets): move loose space-\*.glb into public/models/space/ (#1297)](https://github.com/dpologdvinity/daydaze/pull/1442)
 

@@ -1,0 +1,1 @@
+Closes [#1480](https://github.com/dpologdvinity/daydaze/issues/1480). Part of [#1390](https://github.com/dpologdvinity/daydaze/issues/1390). Play a licensed register recording through the shared effects bus on successful clothing and accessory purchases. The original CC0 WAV is already archived on `original-assets` with its checksum. The runtime ships trimmed Ogg and MP3 files.
