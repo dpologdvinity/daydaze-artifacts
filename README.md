@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 93 |
+| [2026-W52](shots/2026-W52/) | 94 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1476 feat(audio): play recorded room and vehicle door sounds](https://github.com/dpologdvinity/daydaze/pull/1476)
+
+Merged 2026-12-25 06:59 UTC
+
+<a href="shots/2026-W52/pr-1476-feat-audio-play-recorded-room-and-vehicl/"><img src="shots/2026-W52/pr-1476-feat-audio-play-recorded-room-and-vehicl/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1506 feat(dev): add NPC teleport, walk speed, heal, and resize controls to dev panel](https://github.com/dpologdvinity/daydaze/pull/1506)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 08:05 UTC
 Merged 2026-12-24 07:15 UTC
 
 <a href="shots/2026-W52/pr-1483-feat-audio-play-a-recorded-shop-checkout/"><img src="shots/2026-W52/pr-1483-feat-audio-play-a-recorded-shop-checkout/shop-panel.jpg" width="320" alt="shop-panel.jpg"></a>
-
-### [#1440 feat(avatar): add wearable CC0 3D face mask mesh (#1363)](https://github.com/dpologdvinity/daydaze/pull/1440)
-
-Merged 2026-12-24 07:14 UTC
-
-<a href="shots/2026-W52/pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/"><img src="shots/2026-W52/pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/doll-wear-men.jpg" width="320" alt="doll-wear-men.jpg"></a>

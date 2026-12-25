@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1506
 
 Merged 2026-12-25 06:07 UTC as `364836e`. [All weeks](../../../README.md)
 
-Previous: [#1496 feat(minigames): add on-foot field games in Uptown Park](../../2026-W52/pr-1496-feat-minigames-add-on-foot-field-games-i/README.md)
+Previous: [#1496 feat(minigames): add on-foot field games in Uptown Park](../../2026-W52/pr-1496-feat-minigames-add-on-foot-field-games-i/README.md) | Next: [#1476 feat(audio): play recorded room and vehicle door sounds](../../2026-W52/pr-1476-feat-audio-play-recorded-room-and-vehicl/README.md)
 
 ## What this PR did
 

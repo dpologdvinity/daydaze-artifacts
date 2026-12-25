@@ -1,0 +1,1 @@
+Closes [#1472](https://github.com/dpologdvinity/daydaze/issues/1472). Part of [#1390](https://github.com/dpologdvinity/daydaze/issues/1390). Use recorded latch and door sounds for room travel, taxis, and the player-owned car. The original CC0 recordings are already archived under `original-assets:audio/city`. Each edited cue ships as Ogg and MP3 and preloads after audio unlock.
