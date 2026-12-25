@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1504
 
 Merged 2026-12-25 16:59 UTC as `22e58c9`. [All weeks](../../../README.md)
 
-Previous: [#1509 feat(city): add rotating car meets and parked-car check-ins](../../2026-W52/pr-1509-feat-city-add-rotating-car-meets-and-par/README.md)
+Previous: [#1509 feat(city): add rotating car meets and parked-car check-ins](../../2026-W52/pr-1509-feat-city-add-rotating-car-meets-and-par/README.md) | Next: [#1499 feat(city): add rooftop telescope and sky journal](../../2026-W52/pr-1499-feat-city-add-rooftop-telescope-and-sky/README.md)
 
 ## What this PR did
 

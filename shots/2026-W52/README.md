@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1499 feat(city): add rooftop telescope and sky journal](https://github.com/dpologdvinity/daydaze/pull/1499)
+
+Merged 2026-12-25 18:32 UTC. [6 screenshots](pr-1499-feat-city-add-rooftop-telescope-and-sky/README.md)
+
+<a href="pr-1499-feat-city-add-rooftop-telescope-and-sky/"><img src="pr-1499-feat-city-add-rooftop-telescope-and-sky/apartment-photos.jpg" alt="apartment-photos.jpg"></a>
+
 ## [#1504 fix(cold): preload/play real recorded SFX and fix Sick nearest NPC + labels](https://github.com/dpologdvinity/daydaze/pull/1504)
 
 Merged 2026-12-25 16:59 UTC. [1 screenshot](pr-1504-fix-cold-preload-play-real-recorded-sfx/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-25 13:58 UTC. [4 screenshots](pr-1509-feat-city-add-rotating-car-
 
 Merged 2026-12-25 09:09 UTC. [9 screenshots](pr-1400-feat-game-add-boxing-venue-combat-rules/README.md)
 
-<a href="pr-1400-feat-game-add-boxing-venue-combat-rules/"><img src="pr-1400-feat-game-add-boxing-venue-combat-rules/boxing-gym.jpg" alt="boxing-gym.jpg"></a>
+<a href="pr-1400-feat-game-add-boxing-venue-combat-rules/"><img src="pr-1400-feat-game-add-boxing-venue-combat-rules/boxing-gym.jpg" width="320" alt="boxing-gym.jpg"></a>
 
 ## [#1470 feat(audio): play recorded footsteps by surface and footwear](https://github.com/dpologdvinity/daydaze/pull/1470)
 
