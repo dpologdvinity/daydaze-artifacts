@@ -6,7 +6,7 @@ Merged 2026-12-25 13:58 UTC as `995461e`. [All weeks](../../../README.md)
 
 Issues: [#1492](https://github.com/dpologdvinity/daydaze/issues/1492)
 
-Previous: [#1400 feat(game): add boxing venue, combat rules and source assets](../../2026-W52/pr-1400-feat-game-add-boxing-venue-combat-rules/README.md)
+Previous: [#1400 feat(game): add boxing venue, combat rules and source assets](../../2026-W52/pr-1400-feat-game-add-boxing-venue-combat-rules/README.md) | Next: [#1504 fix(cold): preload/play real recorded SFX and fix Sick nearest NPC + labels](../../2026-W52/pr-1504-fix-cold-preload-play-real-recorded-sfx/README.md)
 
 ## What this PR did
 

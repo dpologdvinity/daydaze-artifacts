@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 98 |
+| [2026-W52](shots/2026-W52/) | 99 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1504 fix(cold): preload/play real recorded SFX and fix Sick nearest NPC + labels](https://github.com/dpologdvinity/daydaze/pull/1504)
+
+Merged 2026-12-25 16:59 UTC
+
+<a href="shots/2026-W52/pr-1504-fix-cold-preload-play-real-recorded-sfx/"><img src="shots/2026-W52/pr-1504-fix-cold-preload-play-real-recorded-sfx/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1509 feat(city): add rotating car meets and parked-car check-ins](https://github.com/dpologdvinity/daydaze/pull/1509)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 20:54 UTC
 Merged 2026-12-24 10:22 UTC
 
 <a href="shots/2026-W52/pr-1457-feat-audio-add-recorded-transit-and-nigh/"><img src="shots/2026-W52/pr-1457-feat-audio-add-recorded-transit-and-nigh/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1497 feat(avatar): show 3D FaceMask when coldDesk.cold.masked is on](https://github.com/dpologdvinity/daydaze/pull/1497)
-
-Merged 2026-12-24 09:16 UTC
-
-<a href="shots/2026-W52/pr-1497-feat-avatar-show-3d-facemask-when-coldde/"><img src="shots/2026-W52/pr-1497-feat-avatar-show-3d-facemask-when-coldde/plaza.jpg" width="320" alt="plaza.jpg"></a>

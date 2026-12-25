@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1504 fix(cold): preload/play real recorded SFX and fix Sick nearest NPC + labels](https://github.com/dpologdvinity/daydaze/pull/1504)
+
+Merged 2026-12-25 16:59 UTC. [1 screenshot](pr-1504-fix-cold-preload-play-real-recorded-sfx/README.md)
+
+<a href="pr-1504-fix-cold-preload-play-real-recorded-sfx/"><img src="pr-1504-fix-cold-preload-play-real-recorded-sfx/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1509 feat(city): add rotating car meets and parked-car check-ins](https://github.com/dpologdvinity/daydaze/pull/1509)
 
 Merged 2026-12-25 13:58 UTC. [4 screenshots](pr-1509-feat-city-add-rotating-car-meets-and-par/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-25 09:09 UTC. [9 screenshots](pr-1400-feat-game-add-boxing-venue-
 
 Merged 2026-12-25 08:10 UTC. [1 screenshot](pr-1470-feat-audio-play-recorded-footsteps-by-su/README.md)
 
-<a href="pr-1470-feat-audio-play-recorded-footsteps-by-su/"><img src="pr-1470-feat-audio-play-recorded-footsteps-by-su/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1470-feat-audio-play-recorded-footsteps-by-su/"><img src="pr-1470-feat-audio-play-recorded-footsteps-by-su/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1458 feat(city): add a red food truck and pani puri cart](https://github.com/dpologdvinity/daydaze/pull/1458)
 
