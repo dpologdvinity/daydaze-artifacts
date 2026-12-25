@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1496 feat(minigames): add on-foot field games in Uptown Park](https://github.com/dpologdvinity/daydaze/pull/1496)
+
+Merged 2026-12-25 05:51 UTC. [6 screenshots](pr-1496-feat-minigames-add-on-foot-field-games-i/README.md)
+
+<a href="pr-1496-feat-minigames-add-on-foot-field-games-i/"><img src="pr-1496-feat-minigames-add-on-foot-field-games-i/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1380 feat(city): add textured street food carts and vans](https://github.com/dpologdvinity/daydaze/pull/1380)
 
 Merged 2026-12-24 20:54 UTC. [6 screenshots](pr-1380-feat-city-add-textured-street-food-carts/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 10:22 UTC. [1 screenshot](pr-1457-feat-audio-add-recorded-tran
 
 Merged 2026-12-24 09:16 UTC. [1 screenshot](pr-1497-feat-avatar-show-3d-facemask-when-coldde/README.md)
 
-<a href="pr-1497-feat-avatar-show-3d-facemask-when-coldde/"><img src="pr-1497-feat-avatar-show-3d-facemask-when-coldde/plaza.jpg" alt="plaza.jpg"></a>
+<a href="pr-1497-feat-avatar-show-3d-facemask-when-coldde/"><img src="pr-1497-feat-avatar-show-3d-facemask-when-coldde/plaza.jpg" width="320" alt="plaza.jpg"></a>
 
 ## [#1445 feat(audio): play recorded vehicle impact and scrape sounds](https://github.com/dpologdvinity/daydaze/pull/1445)
 

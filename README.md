@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 91 |
+| [2026-W52](shots/2026-W52/) | 92 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1496 feat(minigames): add on-foot field games in Uptown Park](https://github.com/dpologdvinity/daydaze/pull/1496)
+
+Merged 2026-12-25 05:51 UTC
+
+<a href="shots/2026-W52/pr-1496-feat-minigames-add-on-foot-field-games-i/"><img src="shots/2026-W52/pr-1496-feat-minigames-add-on-foot-field-games-i/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1380 feat(city): add textured street food carts and vans](https://github.com/dpologdvinity/daydaze/pull/1380)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 07:14 UTC
 Merged 2026-12-24 06:55 UTC
 
 <a href="shots/2026-W52/pr-1465-fix-art-preserve-fitted-jacket-seam-prec/"><img src="shots/2026-W52/pr-1465-fix-art-preserve-fitted-jacket-seam-prec/courier-jacket-men.jpg" width="320" alt="courier-jacket-men.jpg"></a>
-
-### [#1468 refactor(game): group karaoke songbook under karaoke](https://github.com/dpologdvinity/daydaze/pull/1468)
-
-Merged 2026-12-24 04:31 UTC
-
-<a href="shots/2026-W52/pr-1468-refactor-game-group-karaoke-songbook-und/"><img src="shots/2026-W52/pr-1468-refactor-game-group-karaoke-songbook-und/karaoke-songbook-genres.jpg" width="320" alt="karaoke-songbook-genres.jpg"></a>

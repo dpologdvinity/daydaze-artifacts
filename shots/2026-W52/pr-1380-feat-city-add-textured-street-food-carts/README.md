@@ -6,7 +6,7 @@ Merged 2026-12-24 20:54 UTC as `fc3f1d5`. [All weeks](../../../README.md)
 
 Issues: [#1378](https://github.com/dpologdvinity/daydaze/issues/1378), [#1430](https://github.com/dpologdvinity/daydaze/issues/1430)
 
-Previous: [#1457 feat(audio): add recorded transit and night market sounds](../../2026-W52/pr-1457-feat-audio-add-recorded-transit-and-nigh/README.md)
+Previous: [#1457 feat(audio): add recorded transit and night market sounds](../../2026-W52/pr-1457-feat-audio-add-recorded-transit-and-nigh/README.md) | Next: [#1496 feat(minigames): add on-foot field games in Uptown Park](../../2026-W52/pr-1496-feat-minigames-add-on-foot-field-games-i/README.md)
 
 ## What this PR did
 
