@@ -6,7 +6,7 @@ Merged 2026-12-25 08:10 UTC as `f1473c8`. [All weeks](../../../README.md)
 
 Issues: [#1390](https://github.com/dpologdvinity/daydaze/issues/1390), [#1460](https://github.com/dpologdvinity/daydaze/issues/1460)
 
-Previous: [#1458 feat(city): add a red food truck and pani puri cart](../../2026-W52/pr-1458-feat-city-add-a-red-food-truck-and-pani/README.md)
+Previous: [#1458 feat(city): add a red food truck and pani puri cart](../../2026-W52/pr-1458-feat-city-add-a-red-food-truck-and-pani/README.md) | Next: [#1400 feat(game): add boxing venue, combat rules and source assets](../../2026-W52/pr-1400-feat-game-add-boxing-venue-combat-rules/README.md)
 
 ## What this PR did
 

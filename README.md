@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 96 |
+| [2026-W52](shots/2026-W52/) | 97 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1400 feat(game): add boxing venue, combat rules and source assets](https://github.com/dpologdvinity/daydaze/pull/1400)
+
+Merged 2026-12-25 09:09 UTC
+
+<a href="shots/2026-W52/pr-1400-feat-game-add-boxing-venue-combat-rules/"><img src="shots/2026-W52/pr-1400-feat-game-add-boxing-venue-combat-rules/boxing-gym.jpg" width="320" alt="boxing-gym.jpg"></a>
 
 ### [#1470 feat(audio): play recorded footsteps by surface and footwear](https://github.com/dpologdvinity/daydaze/pull/1470)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 09:16 UTC
 Merged 2026-12-24 08:26 UTC
 
 <a href="shots/2026-W52/pr-1445-feat-audio-play-recorded-vehicle-impact/"><img src="shots/2026-W52/pr-1445-feat-audio-play-recorded-vehicle-impact/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1416 feat(physics): add solid collisions, climbing, multi-tier cars, and auto-sit](https://github.com/dpologdvinity/daydaze/pull/1416)
-
-Merged 2026-12-24 08:05 UTC
-
-<a href="shots/2026-W52/pr-1416-feat-physics-add-solid-collisions-climbi/"><img src="shots/2026-W52/pr-1416-feat-physics-add-solid-collisions-climbi/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>

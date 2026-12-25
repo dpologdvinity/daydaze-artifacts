@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1400 feat(game): add boxing venue, combat rules and source assets](https://github.com/dpologdvinity/daydaze/pull/1400)
+
+Merged 2026-12-25 09:09 UTC. [9 screenshots](pr-1400-feat-game-add-boxing-venue-combat-rules/README.md)
+
+<a href="pr-1400-feat-game-add-boxing-venue-combat-rules/"><img src="pr-1400-feat-game-add-boxing-venue-combat-rules/boxing-gym.jpg" alt="boxing-gym.jpg"></a>
+
 ## [#1470 feat(audio): play recorded footsteps by surface and footwear](https://github.com/dpologdvinity/daydaze/pull/1470)
 
 Merged 2026-12-25 08:10 UTC. [1 screenshot](pr-1470-feat-audio-play-recorded-footsteps-by-su/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-25 07:33 UTC. [6 screenshots](pr-1458-feat-city-add-a-red-food-tr
 
 Merged 2026-12-25 06:59 UTC. [1 screenshot](pr-1476-feat-audio-play-recorded-room-and-vehicl/README.md)
 
-<a href="pr-1476-feat-audio-play-recorded-room-and-vehicl/"><img src="pr-1476-feat-audio-play-recorded-room-and-vehicl/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1476-feat-audio-play-recorded-room-and-vehicl/"><img src="pr-1476-feat-audio-play-recorded-room-and-vehicl/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1506 feat(dev): add NPC teleport, walk speed, heal, and resize controls to dev panel](https://github.com/dpologdvinity/daydaze/pull/1506)
 
