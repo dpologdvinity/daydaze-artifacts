@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1458 feat(city): add a red food truck and pani puri cart](https://github.com/dpologdvinity/daydaze/pull/1458)
+
+Merged 2026-12-25 07:33 UTC. [6 screenshots](pr-1458-feat-city-add-a-red-food-truck-and-pani/README.md)
+
+<a href="pr-1458-feat-city-add-a-red-food-truck-and-pani/"><img src="pr-1458-feat-city-add-a-red-food-truck-and-pani/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1476 feat(audio): play recorded room and vehicle door sounds](https://github.com/dpologdvinity/daydaze/pull/1476)
 
 Merged 2026-12-25 06:59 UTC. [1 screenshot](pr-1476-feat-audio-play-recorded-room-and-vehicl/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-25 06:07 UTC. [1 screenshot](pr-1506-feat-dev-add-npc-teleport-wa
 
 Merged 2026-12-25 05:51 UTC. [6 screenshots](pr-1496-feat-minigames-add-on-foot-field-games-i/README.md)
 
-<a href="pr-1496-feat-minigames-add-on-foot-field-games-i/"><img src="pr-1496-feat-minigames-add-on-foot-field-games-i/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1496-feat-minigames-add-on-foot-field-games-i/"><img src="pr-1496-feat-minigames-add-on-foot-field-games-i/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1380 feat(city): add textured street food carts and vans](https://github.com/dpologdvinity/daydaze/pull/1380)
 
