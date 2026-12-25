@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 101 |
+| [2026-W52](shots/2026-W52/) | 102 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1507 feat(audio): match sneeze and cough SFX to female/male characters](https://github.com/dpologdvinity/daydaze/pull/1507)
+
+Merged 2026-12-25 21:45 UTC
+
+<a href="shots/2026-W52/pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/"><img src="shots/2026-W52/pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1498 feat(photos): add city photography assignments and framed prints](https://github.com/dpologdvinity/daydaze/pull/1498)
 
@@ -67,9 +73,3 @@ Merged 2026-12-25 06:59 UTC
 Merged 2026-12-25 06:07 UTC
 
 <a href="shots/2026-W52/pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/"><img src="shots/2026-W52/pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1496 feat(minigames): add on-foot field games in Uptown Park](https://github.com/dpologdvinity/daydaze/pull/1496)
-
-Merged 2026-12-25 05:51 UTC
-
-<a href="shots/2026-W52/pr-1496-feat-minigames-add-on-foot-field-games-i/"><img src="shots/2026-W52/pr-1496-feat-minigames-add-on-foot-field-games-i/city-day.jpg" width="320" alt="city-day.jpg"></a>

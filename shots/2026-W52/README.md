@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1507 feat(audio): match sneeze and cough SFX to female/male characters](https://github.com/dpologdvinity/daydaze/pull/1507)
+
+Merged 2026-12-25 21:45 UTC. [1 screenshot](pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/README.md)
+
+<a href="pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/"><img src="pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1498 feat(photos): add city photography assignments and framed prints](https://github.com/dpologdvinity/daydaze/pull/1498)
 
 Merged 2026-12-25 21:07 UTC. [6 screenshots](pr-1498-feat-photos-add-city-photography-assignm/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-25 18:32 UTC. [6 screenshots](pr-1499-feat-city-add-rooftop-teles
 
 Merged 2026-12-25 16:59 UTC. [1 screenshot](pr-1504-fix-cold-preload-play-real-recorded-sfx/README.md)
 
-<a href="pr-1504-fix-cold-preload-play-real-recorded-sfx/"><img src="pr-1504-fix-cold-preload-play-real-recorded-sfx/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1504-fix-cold-preload-play-real-recorded-sfx/"><img src="pr-1504-fix-cold-preload-play-real-recorded-sfx/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1509 feat(city): add rotating car meets and parked-car check-ins](https://github.com/dpologdvinity/daydaze/pull/1509)
 

@@ -6,7 +6,7 @@ Merged 2026-12-25 21:07 UTC as `62b1fc7`. [All weeks](../../../README.md)
 
 Issues: [#1493](https://github.com/dpologdvinity/daydaze/issues/1493)
 
-Previous: [#1499 feat(city): add rooftop telescope and sky journal](../../2026-W52/pr-1499-feat-city-add-rooftop-telescope-and-sky/README.md)
+Previous: [#1499 feat(city): add rooftop telescope and sky journal](../../2026-W52/pr-1499-feat-city-add-rooftop-telescope-and-sky/README.md) | Next: [#1507 feat(audio): match sneeze and cough SFX to female/male characters](../../2026-W52/pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/README.md)
 
 ## What this PR did
 

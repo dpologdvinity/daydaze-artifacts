@@ -1,0 +1,3 @@
+Adds 3 CC0/CC-BY female cold recordings (`sneeze-f-b.ogg`, `cough-mild-f.ogg`, `cough-severe-f.ogg`, 39 KB total), splits `playSneeze` and `playCough` into male/female pools, and passes `female` from every caller (`App.tsx`, `Pedestrians.tsx`, `QueueCrowd.tsx`, `DevPanel.tsx` via `coldDesk.isFemale`). Credits added in `docs/assets.md` and `src/game/credits.ts`, author names added to `cspell-words.txt`.
+
+Screenshots: [README.md](https://github.com/dpologdvinity/daydaze/tree/screenshots/1507-feat-voiced-cold-sfx/README.md)
