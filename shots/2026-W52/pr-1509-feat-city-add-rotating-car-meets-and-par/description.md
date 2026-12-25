@@ -1,0 +1,3 @@
+Three themed car meets rotate through existing fuel forecourts on the shared clock. The meet board and city map locate the current and upcoming events. Check in by parking at the active site, exiting the car and standing nearby. A persistent attendance count prevents repeat claims, and guest players earn 20 Fame per meet. A photo button supports group photos through the existing city multiplayer and camera.
+
+Refs [#1492](https://github.com/dpologdvinity/daydaze/issues/1492). This first slice supports shared schedules and attendance; authoritative online Fame and displaying other parked cars are follow-up scope.

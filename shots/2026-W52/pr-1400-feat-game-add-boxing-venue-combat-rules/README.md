@@ -6,7 +6,7 @@ Merged 2026-12-25 09:09 UTC as `06dbe2a`. [All weeks](../../../README.md)
 
 Issues: [#222](https://github.com/dpologdvinity/daydaze/issues/222), [#227](https://github.com/dpologdvinity/daydaze/issues/227)
 
-Previous: [#1470 feat(audio): play recorded footsteps by surface and footwear](../../2026-W52/pr-1470-feat-audio-play-recorded-footsteps-by-su/README.md)
+Previous: [#1470 feat(audio): play recorded footsteps by surface and footwear](../../2026-W52/pr-1470-feat-audio-play-recorded-footsteps-by-su/README.md) | Next: [#1509 feat(city): add rotating car meets and parked-car check-ins](../../2026-W52/pr-1509-feat-city-add-rotating-car-meets-and-par/README.md)
 
 ## What this PR did
 

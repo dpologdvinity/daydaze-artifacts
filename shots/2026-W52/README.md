@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1509 feat(city): add rotating car meets and parked-car check-ins](https://github.com/dpologdvinity/daydaze/pull/1509)
+
+Merged 2026-12-25 13:58 UTC. [4 screenshots](pr-1509-feat-city-add-rotating-car-meets-and-par/README.md)
+
+<a href="pr-1509-feat-city-add-rotating-car-meets-and-par/"><img src="pr-1509-feat-city-add-rotating-car-meets-and-par/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1400 feat(game): add boxing venue, combat rules and source assets](https://github.com/dpologdvinity/daydaze/pull/1400)
 
 Merged 2026-12-25 09:09 UTC. [9 screenshots](pr-1400-feat-game-add-boxing-venue-combat-rules/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-25 08:10 UTC. [1 screenshot](pr-1470-feat-audio-play-recorded-foo
 
 Merged 2026-12-25 07:33 UTC. [6 screenshots](pr-1458-feat-city-add-a-red-food-truck-and-pani/README.md)
 
-<a href="pr-1458-feat-city-add-a-red-food-truck-and-pani/"><img src="pr-1458-feat-city-add-a-red-food-truck-and-pani/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1458-feat-city-add-a-red-food-truck-and-pani/"><img src="pr-1458-feat-city-add-a-red-food-truck-and-pani/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1476 feat(audio): play recorded room and vehicle door sounds](https://github.com/dpologdvinity/daydaze/pull/1476)
 
