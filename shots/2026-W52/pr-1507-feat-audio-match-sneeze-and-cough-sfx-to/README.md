@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1507
 
 Merged 2026-12-25 21:45 UTC as `d80731a`. [All weeks](../../../README.md)
 
-Previous: [#1498 feat(photos): add city photography assignments and framed prints](../../2026-W52/pr-1498-feat-photos-add-city-photography-assignm/README.md)
+Previous: [#1498 feat(photos): add city photography assignments and framed prints](../../2026-W52/pr-1498-feat-photos-add-city-photography-assignm/README.md) | Next: [#1512 fix(avatar): keep hair GLBs under the Workers 25 MiB asset limit](../../2026-W52/pr-1512-fix-avatar-keep-hair-glbs-under-the-work/README.md)
 
 ## What this PR did
 
