@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 100 |
+| [2026-W52](shots/2026-W52/) | 101 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1498 feat(photos): add city photography assignments and framed prints](https://github.com/dpologdvinity/daydaze/pull/1498)
+
+Merged 2026-12-25 21:07 UTC
+
+<a href="shots/2026-W52/pr-1498-feat-photos-add-city-photography-assignm/"><img src="shots/2026-W52/pr-1498-feat-photos-add-city-photography-assignm/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>
 
 ### [#1499 feat(city): add rooftop telescope and sky journal](https://github.com/dpologdvinity/daydaze/pull/1499)
 
@@ -67,9 +73,3 @@ Merged 2026-12-25 06:07 UTC
 Merged 2026-12-25 05:51 UTC
 
 <a href="shots/2026-W52/pr-1496-feat-minigames-add-on-foot-field-games-i/"><img src="shots/2026-W52/pr-1496-feat-minigames-add-on-foot-field-games-i/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1380 feat(city): add textured street food carts and vans](https://github.com/dpologdvinity/daydaze/pull/1380)
-
-Merged 2026-12-24 20:54 UTC
-
-<a href="shots/2026-W52/pr-1380-feat-city-add-textured-street-food-carts/"><img src="shots/2026-W52/pr-1380-feat-city-add-textured-street-food-carts/street-food-coffee.jpg" width="320" alt="street-food-coffee.jpg"></a>

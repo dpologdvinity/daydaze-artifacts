@@ -6,7 +6,7 @@ Merged 2026-12-25 18:32 UTC as `fc6726b`. [All weeks](../../../README.md)
 
 Issues: [#1488](https://github.com/dpologdvinity/daydaze/issues/1488)
 
-Previous: [#1504 fix(cold): preload/play real recorded SFX and fix Sick nearest NPC + labels](../../2026-W52/pr-1504-fix-cold-preload-play-real-recorded-sfx/README.md)
+Previous: [#1504 fix(cold): preload/play real recorded SFX and fix Sick nearest NPC + labels](../../2026-W52/pr-1504-fix-cold-preload-play-real-recorded-sfx/README.md) | Next: [#1498 feat(photos): add city photography assignments and framed prints](../../2026-W52/pr-1498-feat-photos-add-city-photography-assignm/README.md)
 
 ## What this PR did
 
