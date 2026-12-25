@@ -6,7 +6,7 @@ Merged 2026-12-25 07:33 UTC as `b876418`. [All weeks](../../../README.md)
 
 Issues: [#1415](https://github.com/dpologdvinity/daydaze/issues/1415)
 
-Previous: [#1476 feat(audio): play recorded room and vehicle door sounds](../../2026-W52/pr-1476-feat-audio-play-recorded-room-and-vehicl/README.md)
+Previous: [#1476 feat(audio): play recorded room and vehicle door sounds](../../2026-W52/pr-1476-feat-audio-play-recorded-room-and-vehicl/README.md) | Next: [#1470 feat(audio): play recorded footsteps by surface and footwear](../../2026-W52/pr-1470-feat-audio-play-recorded-footsteps-by-su/README.md)
 
 ## What this PR did
 

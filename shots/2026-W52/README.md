@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1470 feat(audio): play recorded footsteps by surface and footwear](https://github.com/dpologdvinity/daydaze/pull/1470)
+
+Merged 2026-12-25 08:10 UTC. [1 screenshot](pr-1470-feat-audio-play-recorded-footsteps-by-su/README.md)
+
+<a href="pr-1470-feat-audio-play-recorded-footsteps-by-su/"><img src="pr-1470-feat-audio-play-recorded-footsteps-by-su/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1458 feat(city): add a red food truck and pani puri cart](https://github.com/dpologdvinity/daydaze/pull/1458)
 
 Merged 2026-12-25 07:33 UTC. [6 screenshots](pr-1458-feat-city-add-a-red-food-truck-and-pani/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-25 06:59 UTC. [1 screenshot](pr-1476-feat-audio-play-recorded-roo
 
 Merged 2026-12-25 06:07 UTC. [1 screenshot](pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/README.md)
 
-<a href="pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/"><img src="pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/"><img src="pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1496 feat(minigames): add on-foot field games in Uptown Park](https://github.com/dpologdvinity/daydaze/pull/1496)
 

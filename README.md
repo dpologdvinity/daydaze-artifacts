@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 95 |
+| [2026-W52](shots/2026-W52/) | 96 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1470 feat(audio): play recorded footsteps by surface and footwear](https://github.com/dpologdvinity/daydaze/pull/1470)
+
+Merged 2026-12-25 08:10 UTC
+
+<a href="shots/2026-W52/pr-1470-feat-audio-play-recorded-footsteps-by-su/"><img src="shots/2026-W52/pr-1470-feat-audio-play-recorded-footsteps-by-su/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1458 feat(city): add a red food truck and pani puri cart](https://github.com/dpologdvinity/daydaze/pull/1458)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 08:26 UTC
 Merged 2026-12-24 08:05 UTC
 
 <a href="shots/2026-W52/pr-1416-feat-physics-add-solid-collisions-climbi/"><img src="shots/2026-W52/pr-1416-feat-physics-add-solid-collisions-climbi/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>
-
-### [#1454 fix(net): version account progress responses across endpoint writes](https://github.com/dpologdvinity/daydaze/pull/1454)
-
-Merged 2026-12-24 08:05 UTC
-
-<a href="shots/2026-W52/pr-1454-fix-net-version-account-progress-respons/"><img src="shots/2026-W52/pr-1454-fix-net-version-account-progress-respons/friends-panel.jpg" width="320" alt="friends-panel.jpg"></a>
