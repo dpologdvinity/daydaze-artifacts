@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 92 |
+| [2026-W52](shots/2026-W52/) | 93 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1506 feat(dev): add NPC teleport, walk speed, heal, and resize controls to dev panel](https://github.com/dpologdvinity/daydaze/pull/1506)
+
+Merged 2026-12-25 06:07 UTC
+
+<a href="shots/2026-W52/pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/"><img src="shots/2026-W52/pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1496 feat(minigames): add on-foot field games in Uptown Park](https://github.com/dpologdvinity/daydaze/pull/1496)
 
@@ -67,9 +73,3 @@ Merged 2026-12-24 07:15 UTC
 Merged 2026-12-24 07:14 UTC
 
 <a href="shots/2026-W52/pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/"><img src="shots/2026-W52/pr-1440-feat-avatar-add-wearable-cc0-3d-face-mas/doll-wear-men.jpg" width="320" alt="doll-wear-men.jpg"></a>
-
-### [#1465 fix(art): preserve fitted jacket seam precision in meshopt](https://github.com/dpologdvinity/daydaze/pull/1465)
-
-Merged 2026-12-24 06:55 UTC
-
-<a href="shots/2026-W52/pr-1465-fix-art-preserve-fitted-jacket-seam-prec/"><img src="shots/2026-W52/pr-1465-fix-art-preserve-fitted-jacket-seam-prec/courier-jacket-men.jpg" width="320" alt="courier-jacket-men.jpg"></a>

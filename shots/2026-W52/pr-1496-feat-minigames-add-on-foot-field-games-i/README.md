@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1496
 
 Merged 2026-12-25 05:51 UTC as `0aa609e`. [All weeks](../../../README.md)
 
-Previous: [#1380 feat(city): add textured street food carts and vans](../../2026-W52/pr-1380-feat-city-add-textured-street-food-carts/README.md)
+Previous: [#1380 feat(city): add textured street food carts and vans](../../2026-W52/pr-1380-feat-city-add-textured-street-food-carts/README.md) | Next: [#1506 feat(dev): add NPC teleport, walk speed, heal, and resize controls to dev panel](../../2026-W52/pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/README.md)
 
 ## What this PR did
 

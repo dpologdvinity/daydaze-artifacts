@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1506 feat(dev): add NPC teleport, walk speed, heal, and resize controls to dev panel](https://github.com/dpologdvinity/daydaze/pull/1506)
+
+Merged 2026-12-25 06:07 UTC. [1 screenshot](pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/README.md)
+
+<a href="pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/"><img src="pr-1506-feat-dev-add-npc-teleport-walk-speed-hea/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1496 feat(minigames): add on-foot field games in Uptown Park](https://github.com/dpologdvinity/daydaze/pull/1496)
 
 Merged 2026-12-25 05:51 UTC. [6 screenshots](pr-1496-feat-minigames-add-on-foot-field-games-i/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-24 20:54 UTC. [6 screenshots](pr-1380-feat-city-add-textured-stre
 
 Merged 2026-12-24 10:22 UTC. [1 screenshot](pr-1457-feat-audio-add-recorded-transit-and-nigh/README.md)
 
-<a href="pr-1457-feat-audio-add-recorded-transit-and-nigh/"><img src="pr-1457-feat-audio-add-recorded-transit-and-nigh/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1457-feat-audio-add-recorded-transit-and-nigh/"><img src="pr-1457-feat-audio-add-recorded-transit-and-nigh/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1497 feat(avatar): show 3D FaceMask when coldDesk.cold.masked is on](https://github.com/dpologdvinity/daydaze/pull/1497)
 
