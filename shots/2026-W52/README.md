@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1478 feat(assets): display plated home cooking recipes](https://github.com/dpologdvinity/daydaze/pull/1478)
+
+Merged 2026-12-26 05:36 UTC. [6 screenshots](pr-1478-feat-assets-display-plated-home-cooking/README.md)
+
+<a href="pr-1478-feat-assets-display-plated-home-cooking/"><img src="pr-1478-feat-assets-display-plated-home-cooking/apartment-cooking-high.jpg" alt="apartment-cooking-high.jpg"></a>
+
 ## [#1536 feat(dev): add scene type filters, solo, gizmo, texture info & edit ledger](https://github.com/dpologdvinity/daydaze/pull/1536)
 
 Merged 2026-12-26 05:05 UTC. [1 screenshot](pr-1536-feat-dev-add-scene-type-filters-solo-giz/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 05:05 UTC. [1 screenshot](pr-1533-feat-cold-realistic-cover-ra
 
 Merged 2026-12-26 03:59 UTC. [6 screenshots](pr-1505-feat-home-add-customizable-freshwater-aq/README.md)
 
-<a href="pr-1505-feat-home-add-customizable-freshwater-aq/"><img src="pr-1505-feat-home-add-customizable-freshwater-aq/apartment-cooking-high.jpg" alt="apartment-cooking-high.jpg"></a>
+<a href="pr-1505-feat-home-add-customizable-freshwater-aq/"><img src="pr-1505-feat-home-add-customizable-freshwater-aq/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>
 
 ## [#1501 feat(graphics): optimize LOD distances from perceptual testing and add Distance detail setting](https://github.com/dpologdvinity/daydaze/pull/1501)
 

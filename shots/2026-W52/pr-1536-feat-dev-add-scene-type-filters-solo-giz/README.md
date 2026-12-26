@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1536
 
 Merged 2026-12-26 05:05 UTC as `8726543`. [All weeks](../../../README.md)
 
-Previous: [#1533 feat(cold): realistic cover range and lingering uncovered germ clouds](../../2026-W52/pr-1533-feat-cold-realistic-cover-range-and-ling/README.md)
+Previous: [#1533 feat(cold): realistic cover range and lingering uncovered germ clouds](../../2026-W52/pr-1533-feat-cold-realistic-cover-range-and-ling/README.md) | Next: [#1478 feat(assets): display plated home cooking recipes](../../2026-W52/pr-1478-feat-assets-display-plated-home-cooking/README.md)
 
 ## What this PR did
 

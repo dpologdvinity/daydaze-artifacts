@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 114 |
+| [2026-W52](shots/2026-W52/) | 115 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1478 feat(assets): display plated home cooking recipes](https://github.com/dpologdvinity/daydaze/pull/1478)
+
+Merged 2026-12-26 05:36 UTC
+
+<a href="shots/2026-W52/pr-1478-feat-assets-display-plated-home-cooking/"><img src="shots/2026-W52/pr-1478-feat-assets-display-plated-home-cooking/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>
 
 ### [#1536 feat(dev): add scene type filters, solo, gizmo, texture info & edit ledger](https://github.com/dpologdvinity/daydaze/pull/1536)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 02:16 UTC
 Merged 2026-12-26 02:03 UTC
 
 <a href="shots/2026-W52/pr-1508-feat-dev-show-cold-flu-infection-reach-a/"><img src="shots/2026-W52/pr-1508-feat-dev-show-cold-flu-infection-reach-a/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1473 feat(assets): add detailed mature farm crops](https://github.com/dpologdvinity/daydaze/pull/1473)
-
-Merged 2026-12-26 00:48 UTC
-
-<a href="shots/2026-W52/pr-1473-feat-assets-add-detailed-mature-farm-cro/"><img src="shots/2026-W52/pr-1473-feat-assets-add-detailed-mature-farm-cro/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>
