@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1500 feat(garden): arrange harvested flowers into home bouquets](https://github.com/dpologdvinity/daydaze/pull/1500)
+
+Merged 2026-12-26 02:29 UTC. [2 screenshots](pr-1500-feat-garden-arrange-harvested-flowers-in/README.md)
+
+<a href="pr-1500-feat-garden-arrange-harvested-flowers-in/"><img src="pr-1500-feat-garden-arrange-harvested-flowers-in/florist.jpg" alt="florist.jpg"></a>
+
 ## [#1527 fix(city): stop ?still=1 scenes redrawing nonstop in dev, unblock car meet tests](https://github.com/dpologdvinity/daydaze/pull/1527)
 
 Merged 2026-12-26 02:18 UTC. [4 screenshots](pr-1527-fix-city-stop-still-1-scenes-redrawing-n/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 02:16 UTC. [6 screenshots](pr-1408-feat-crafting-assemble-and-
 
 Merged 2026-12-26 02:03 UTC. [1 screenshot](pr-1508-feat-dev-show-cold-flu-infection-reach-a/README.md)
 
-<a href="pr-1508-feat-dev-show-cold-flu-infection-reach-a/"><img src="pr-1508-feat-dev-show-cold-flu-infection-reach-a/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1508-feat-dev-show-cold-flu-infection-reach-a/"><img src="pr-1508-feat-dev-show-cold-flu-infection-reach-a/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1473 feat(assets): add detailed mature farm crops](https://github.com/dpologdvinity/daydaze/pull/1473)
 

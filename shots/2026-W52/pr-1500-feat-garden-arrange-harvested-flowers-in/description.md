@@ -1,0 +1,3 @@
+Grow roses and daisies, alongside sunflowers and herbs. A bouquet builder in the player's own apartment consumes harvested stems and displays the arrangement in a glass or Smithsonian ceramic vase. The vase includes three LODs and its complete original source has been archived.
+
+Refs [#1489](https://github.com/dpologdvinity/daydaze/issues/1489). This is the first playable slice. Friend gifting, additional placeable vases and authoritative Hustle rewards remain follow-up scope on the issue.

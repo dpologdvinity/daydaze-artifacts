@@ -6,7 +6,7 @@ Merged 2026-12-26 02:18 UTC as `64eb690`. [All weeks](../../../README.md)
 
 Issues: [#1510](https://github.com/dpologdvinity/daydaze/issues/1510)
 
-Previous: [#1408 feat(crafting): assemble and keep handmade crafts](../../2026-W52/pr-1408-feat-crafting-assemble-and-keep-handmade/README.md)
+Previous: [#1408 feat(crafting): assemble and keep handmade crafts](../../2026-W52/pr-1408-feat-crafting-assemble-and-keep-handmade/README.md) | Next: [#1500 feat(garden): arrange harvested flowers into home bouquets](../../2026-W52/pr-1500-feat-garden-arrange-harvested-flowers-in/README.md)
 
 ## What this PR did
 
