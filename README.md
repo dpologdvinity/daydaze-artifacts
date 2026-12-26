@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 104 |
+| [2026-W52](shots/2026-W52/) | 105 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1473 feat(assets): add detailed mature farm crops](https://github.com/dpologdvinity/daydaze/pull/1473)
+
+Merged 2026-12-26 00:48 UTC
+
+<a href="shots/2026-W52/pr-1473-feat-assets-add-detailed-mature-farm-cro/"><img src="shots/2026-W52/pr-1473-feat-assets-add-detailed-mature-farm-cro/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>
 
 ### [#1502 feat(home): restore a thrift antique for apartment decor](https://github.com/dpologdvinity/daydaze/pull/1502)
 
@@ -67,9 +73,3 @@ Merged 2026-12-25 09:09 UTC
 Merged 2026-12-25 08:10 UTC
 
 <a href="shots/2026-W52/pr-1470-feat-audio-play-recorded-footsteps-by-su/"><img src="shots/2026-W52/pr-1470-feat-audio-play-recorded-footsteps-by-su/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1458 feat(city): add a red food truck and pani puri cart](https://github.com/dpologdvinity/daydaze/pull/1458)
-
-Merged 2026-12-25 07:33 UTC
-
-<a href="shots/2026-W52/pr-1458-feat-city-add-a-red-food-truck-and-pani/"><img src="shots/2026-W52/pr-1458-feat-city-add-a-red-food-truck-and-pani/city-day.jpg" width="320" alt="city-day.jpg"></a>

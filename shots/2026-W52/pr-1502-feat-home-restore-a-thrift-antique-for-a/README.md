@@ -6,7 +6,7 @@ Merged 2026-12-26 00:04 UTC as `90cf896`. [All weeks](../../../README.md)
 
 Issues: [#1487](https://github.com/dpologdvinity/daydaze/issues/1487)
 
-Previous: [#1512 fix(avatar): keep hair GLBs under the Workers 25 MiB asset limit](../../2026-W52/pr-1512-fix-avatar-keep-hair-glbs-under-the-work/README.md)
+Previous: [#1512 fix(avatar): keep hair GLBs under the Workers 25 MiB asset limit](../../2026-W52/pr-1512-fix-avatar-keep-hair-glbs-under-the-work/README.md) | Next: [#1473 feat(assets): add detailed mature farm crops](../../2026-W52/pr-1473-feat-assets-add-detailed-mature-farm-cro/README.md)
 
 ## What this PR did
 

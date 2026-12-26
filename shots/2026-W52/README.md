@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1473 feat(assets): add detailed mature farm crops](https://github.com/dpologdvinity/daydaze/pull/1473)
+
+Merged 2026-12-26 00:48 UTC. [6 screenshots](pr-1473-feat-assets-add-detailed-mature-farm-cro/README.md)
+
+<a href="pr-1473-feat-assets-add-detailed-mature-farm-cro/"><img src="pr-1473-feat-assets-add-detailed-mature-farm-cro/apartment-cooking-high.jpg" alt="apartment-cooking-high.jpg"></a>
+
 ## [#1502 feat(home): restore a thrift antique for apartment decor](https://github.com/dpologdvinity/daydaze/pull/1502)
 
 Merged 2026-12-26 00:04 UTC. [6 screenshots](pr-1502-feat-home-restore-a-thrift-antique-for-a/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-25 22:08 UTC. [18 screenshots](pr-1512-fix-avatar-keep-hair-glbs-
 
 Merged 2026-12-25 21:45 UTC. [1 screenshot](pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/README.md)
 
-<a href="pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/"><img src="pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/"><img src="pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1498 feat(photos): add city photography assignments and framed prints](https://github.com/dpologdvinity/daydaze/pull/1498)
 
