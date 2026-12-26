@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 125 |
+| [2026-W52](shots/2026-W52/) | 126 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1548 test(client): import a GLB with an embedded texture in the character lab](https://github.com/dpologdvinity/daydaze/pull/1548)
+
+Merged 2026-12-26 11:19 UTC
+
+<a href="shots/2026-W52/pr-1548-test-client-import-a-glb-with-an-embedde/"><img src="shots/2026-W52/pr-1548-test-client-import-a-glb-with-an-embedde/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1550 fix(save): reconcile concurrent farm and garden harvests with receipts](https://github.com/dpologdvinity/daydaze/pull/1550)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 05:46 UTC
 Merged 2026-12-26 05:45 UTC
 
 <a href="shots/2026-W52/pr-1503-feat-museum-add-ordered-city-field-trail/"><img src="shots/2026-W52/pr-1503-feat-museum-add-ordered-city-field-trail/museum.jpg" width="320" alt="museum.jpg"></a>
-
-### [#1538 feat(dev): add Audio tab, Net filter, Player extras, CommandPalette & opacity](https://github.com/dpologdvinity/daydaze/pull/1538)
-
-Merged 2026-12-26 05:38 UTC
-
-<a href="shots/2026-W52/pr-1538-feat-dev-add-audio-tab-net-filter-player/"><img src="shots/2026-W52/pr-1538-feat-dev-add-audio-tab-net-filter-player/city-day.jpg" width="320" alt="city-day.jpg"></a>

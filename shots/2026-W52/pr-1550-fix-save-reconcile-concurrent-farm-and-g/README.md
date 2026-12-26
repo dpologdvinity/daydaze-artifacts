@@ -6,7 +6,7 @@ Merged 2026-12-26 10:03 UTC as `c13ac07`. [All weeks](../../../README.md)
 
 Issues: [#1424](https://github.com/dpologdvinity/daydaze/issues/1424)
 
-Previous: [#1539 feat(city): let venue staff, room crowds and queues catch, sneeze and cough colds](../../2026-W52/pr-1539-feat-city-let-venue-staff-room-crowds-an/README.md)
+Previous: [#1539 feat(city): let venue staff, room crowds and queues catch, sneeze and cough colds](../../2026-W52/pr-1539-feat-city-let-venue-staff-room-crowds-an/README.md) | Next: [#1548 test(client): import a GLB with an embedded texture in the character lab](../../2026-W52/pr-1548-test-client-import-a-glb-with-an-embedde/README.md)
 
 ## What this PR did
 

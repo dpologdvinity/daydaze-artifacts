@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1548 test(client): import a GLB with an embedded texture in the character lab](https://github.com/dpologdvinity/daydaze/pull/1548)
+
+Merged 2026-12-26 11:19 UTC. [3 screenshots](pr-1548-test-client-import-a-glb-with-an-embedde/README.md)
+
+<a href="pr-1548-test-client-import-a-glb-with-an-embedde/"><img src="pr-1548-test-client-import-a-glb-with-an-embedde/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1550 fix(save): reconcile concurrent farm and garden harvests with receipts](https://github.com/dpologdvinity/daydaze/pull/1550)
 
 Merged 2026-12-26 10:03 UTC. [2 screenshots](pr-1550-fix-save-reconcile-concurrent-farm-and-g/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 09:15 UTC. [5 screenshots](pr-1539-feat-city-let-venue-staff-r
 
 Merged 2026-12-26 09:13 UTC. [1 screenshot](pr-1541-fix-ui-use-kit-button-in-car-meet-panel/README.md)
 
-<a href="pr-1541-fix-ui-use-kit-button-in-car-meet-panel/"><img src="pr-1541-fix-ui-use-kit-button-in-car-meet-panel/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1541-fix-ui-use-kit-button-in-car-meet-panel/"><img src="pr-1541-fix-ui-use-kit-button-in-car-meet-panel/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1537 feat(dev): add view presets, turntable, HUD hide, hi-res shot & 3D overlays](https://github.com/dpologdvinity/daydaze/pull/1537)
 
