@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1536 feat(dev): add scene type filters, solo, gizmo, texture info & edit ledger](https://github.com/dpologdvinity/daydaze/pull/1536)
+
+Merged 2026-12-26 05:05 UTC. [1 screenshot](pr-1536-feat-dev-add-scene-type-filters-solo-giz/README.md)
+
+<a href="pr-1536-feat-dev-add-scene-type-filters-solo-giz/"><img src="pr-1536-feat-dev-add-scene-type-filters-solo-giz/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1505 feat(home): add customizable freshwater aquarium](https://github.com/dpologdvinity/daydaze/pull/1505)
 
 Merged 2026-12-26 03:59 UTC. [6 screenshots](pr-1505-feat-home-add-customizable-freshwater-aq/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 03:44 UTC. [6 screenshots](pr-1501-feat-graphics-optimize-lod-
 
 Merged 2026-12-26 03:16 UTC. [3 screenshots](pr-1523-refactor-city-remove-the-unreachable-pai/README.md)
 
-<a href="pr-1523-refactor-city-remove-the-unreachable-pai/"><img src="pr-1523-refactor-city-remove-the-unreachable-pai/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1523-refactor-city-remove-the-unreachable-pai/"><img src="pr-1523-refactor-city-remove-the-unreachable-pai/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1500 feat(garden): arrange harvested flowers into home bouquets](https://github.com/dpologdvinity/daydaze/pull/1500)
 
