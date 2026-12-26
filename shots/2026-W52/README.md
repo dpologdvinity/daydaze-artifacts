@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1501 feat(graphics): optimize LOD distances from perceptual testing and add Distance detail setting](https://github.com/dpologdvinity/daydaze/pull/1501)
+
+Merged 2026-12-26 03:44 UTC. [6 screenshots](pr-1501-feat-graphics-optimize-lod-distances-fro/README.md)
+
+<a href="pr-1501-feat-graphics-optimize-lod-distances-fro/"><img src="pr-1501-feat-graphics-optimize-lod-distances-fro/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1523 refactor(city): remove the unreachable painted water tower](https://github.com/dpologdvinity/daydaze/pull/1523)
 
 Merged 2026-12-26 03:16 UTC. [3 screenshots](pr-1523-refactor-city-remove-the-unreachable-pai/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 02:29 UTC. [2 screenshots](pr-1500-feat-garden-arrange-harvest
 
 Merged 2026-12-26 02:18 UTC. [4 screenshots](pr-1527-fix-city-stop-still-1-scenes-redrawing-n/README.md)
 
-<a href="pr-1527-fix-city-stop-still-1-scenes-redrawing-n/"><img src="pr-1527-fix-city-stop-still-1-scenes-redrawing-n/boxing-gym-door.jpg" alt="boxing-gym-door.jpg"></a>
+<a href="pr-1527-fix-city-stop-still-1-scenes-redrawing-n/"><img src="pr-1527-fix-city-stop-still-1-scenes-redrawing-n/boxing-gym-door.jpg" width="320" alt="boxing-gym-door.jpg"></a>
 
 ## [#1408 feat(crafting): assemble and keep handmade crafts](https://github.com/dpologdvinity/daydaze/pull/1408)
 

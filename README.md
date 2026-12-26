@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 110 |
+| [2026-W52](shots/2026-W52/) | 111 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1501 feat(graphics): optimize LOD distances from perceptual testing and add Distance detail setting](https://github.com/dpologdvinity/daydaze/pull/1501)
+
+Merged 2026-12-26 03:44 UTC
+
+<a href="shots/2026-W52/pr-1501-feat-graphics-optimize-lod-distances-fro/"><img src="shots/2026-W52/pr-1501-feat-graphics-optimize-lod-distances-fro/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1523 refactor(city): remove the unreachable painted water tower](https://github.com/dpologdvinity/daydaze/pull/1523)
 
@@ -67,9 +73,3 @@ Merged 2026-12-25 22:08 UTC
 Merged 2026-12-25 21:45 UTC
 
 <a href="shots/2026-W52/pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/"><img src="shots/2026-W52/pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1498 feat(photos): add city photography assignments and framed prints](https://github.com/dpologdvinity/daydaze/pull/1498)
-
-Merged 2026-12-25 21:07 UTC
-
-<a href="shots/2026-W52/pr-1498-feat-photos-add-city-photography-assignm/"><img src="shots/2026-W52/pr-1498-feat-photos-add-city-photography-assignm/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>

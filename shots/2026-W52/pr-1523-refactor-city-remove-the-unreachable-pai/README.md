@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1523
 
 Merged 2026-12-26 03:16 UTC as `036ed5c`. [All weeks](../../../README.md)
 
-Previous: [#1500 feat(garden): arrange harvested flowers into home bouquets](../../2026-W52/pr-1500-feat-garden-arrange-harvested-flowers-in/README.md)
+Previous: [#1500 feat(garden): arrange harvested flowers into home bouquets](../../2026-W52/pr-1500-feat-garden-arrange-harvested-flowers-in/README.md) | Next: [#1501 feat(graphics): optimize LOD distances from perceptual testing and add Distance detail setting](../../2026-W52/pr-1501-feat-graphics-optimize-lod-distances-fro/README.md)
 
 ## What this PR did
 
