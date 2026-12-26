@@ -6,7 +6,7 @@ Merged 2026-12-26 05:46 UTC as `3be7ed9`. [All weeks](../../../README.md)
 
 Issues: [#1494](https://github.com/dpologdvinity/daydaze/issues/1494)
 
-Previous: [#1503 feat(museum): add ordered city field trails and exhibits](../../2026-W52/pr-1503-feat-museum-add-ordered-city-field-trail/README.md)
+Previous: [#1503 feat(museum): add ordered city field trails and exhibits](../../2026-W52/pr-1503-feat-museum-add-ordered-city-field-trail/README.md) | Next: [#1535 feat(dev): add go history, bookmarks, share URL, timescale & schedule controls](../../2026-W52/pr-1535-feat-dev-add-go-history-bookmarks-share/README.md)
 
 ## What this PR did
 

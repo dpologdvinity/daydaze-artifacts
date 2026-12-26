@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1535 feat(dev): add go history, bookmarks, share URL, timescale & schedule controls](https://github.com/dpologdvinity/daydaze/pull/1535)
+
+Merged 2026-12-26 06:11 UTC. [1 screenshot](pr-1535-feat-dev-add-go-history-bookmarks-share/README.md)
+
+<a href="pr-1535-feat-dev-add-go-history-bookmarks-share/"><img src="pr-1535-feat-dev-add-go-history-bookmarks-share/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1495 feat(city): give NPCs daily routines and personal space](https://github.com/dpologdvinity/daydaze/pull/1495)
 
 Merged 2026-12-26 05:46 UTC. [6 screenshots](pr-1495-feat-city-give-npcs-daily-routines-and-p/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 05:45 UTC. [1 screenshot](pr-1503-feat-museum-add-ordered-city
 
 Merged 2026-12-26 05:38 UTC. [3 screenshots](pr-1538-feat-dev-add-audio-tab-net-filter-player/README.md)
 
-<a href="pr-1538-feat-dev-add-audio-tab-net-filter-player/"><img src="pr-1538-feat-dev-add-audio-tab-net-filter-player/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1538-feat-dev-add-audio-tab-net-filter-player/"><img src="pr-1538-feat-dev-add-audio-tab-net-filter-player/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1478 feat(assets): display plated home cooking recipes](https://github.com/dpologdvinity/daydaze/pull/1478)
 
