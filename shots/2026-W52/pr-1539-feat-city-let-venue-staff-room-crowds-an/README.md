@@ -6,7 +6,7 @@ Merged 2026-12-26 09:15 UTC as `237d0a8`. [All weeks](../../../README.md)
 
 Issues: [#1531](https://github.com/dpologdvinity/daydaze/issues/1531)
 
-Previous: [#1541 fix(ui): use kit Button in car meet panel](../../2026-W52/pr-1541-fix-ui-use-kit-button-in-car-meet-panel/README.md)
+Previous: [#1541 fix(ui): use kit Button in car meet panel](../../2026-W52/pr-1541-fix-ui-use-kit-button-in-car-meet-panel/README.md) | Next: [#1550 fix(save): reconcile concurrent farm and garden harvests with receipts](../../2026-W52/pr-1550-fix-save-reconcile-concurrent-farm-and-g/README.md)
 
 ## What this PR did
 

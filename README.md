@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 124 |
+| [2026-W52](shots/2026-W52/) | 125 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1550 fix(save): reconcile concurrent farm and garden harvests with receipts](https://github.com/dpologdvinity/daydaze/pull/1550)
+
+Merged 2026-12-26 10:03 UTC
+
+<a href="shots/2026-W52/pr-1550-fix-save-reconcile-concurrent-farm-and-g/"><img src="shots/2026-W52/pr-1550-fix-save-reconcile-concurrent-farm-and-g/menu-ladders.jpg" width="320" alt="menu-ladders.jpg"></a>
 
 ### [#1539 feat(city): let venue staff, room crowds and queues catch, sneeze and cough colds](https://github.com/dpologdvinity/daydaze/pull/1539)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 05:45 UTC
 Merged 2026-12-26 05:38 UTC
 
 <a href="shots/2026-W52/pr-1538-feat-dev-add-audio-tab-net-filter-player/"><img src="shots/2026-W52/pr-1538-feat-dev-add-audio-tab-net-filter-player/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1478 feat(assets): display plated home cooking recipes](https://github.com/dpologdvinity/daydaze/pull/1478)
-
-Merged 2026-12-26 05:36 UTC
-
-<a href="shots/2026-W52/pr-1478-feat-assets-display-plated-home-cooking/"><img src="shots/2026-W52/pr-1478-feat-assets-display-plated-home-cooking/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>

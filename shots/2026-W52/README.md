@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1550 fix(save): reconcile concurrent farm and garden harvests with receipts](https://github.com/dpologdvinity/daydaze/pull/1550)
+
+Merged 2026-12-26 10:03 UTC. [2 screenshots](pr-1550-fix-save-reconcile-concurrent-farm-and-g/README.md)
+
+<a href="pr-1550-fix-save-reconcile-concurrent-farm-and-g/"><img src="pr-1550-fix-save-reconcile-concurrent-farm-and-g/menu-ladders.jpg" alt="menu-ladders.jpg"></a>
+
 ## [#1539 feat(city): let venue staff, room crowds and queues catch, sneeze and cough colds](https://github.com/dpologdvinity/daydaze/pull/1539)
 
 Merged 2026-12-26 09:15 UTC. [5 screenshots](pr-1539-feat-city-let-venue-staff-room-crowds-an/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 09:13 UTC. [1 screenshot](pr-1541-fix-ui-use-kit-button-in-car
 
 Merged 2026-12-26 07:33 UTC. [1 screenshot](pr-1537-feat-dev-add-view-presets-turntable-hud/README.md)
 
-<a href="pr-1537-feat-dev-add-view-presets-turntable-hud/"><img src="pr-1537-feat-dev-add-view-presets-turntable-hud/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1537-feat-dev-add-view-presets-turntable-hud/"><img src="pr-1537-feat-dev-add-view-presets-turntable-hud/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1532 feat(ui): add close/hide X buttons to screen popups and status HUDs](https://github.com/dpologdvinity/daydaze/pull/1532)
 
