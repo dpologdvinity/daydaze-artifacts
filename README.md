@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 116 |
+| [2026-W52](shots/2026-W52/) | 117 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1503 feat(museum): add ordered city field trails and exhibits](https://github.com/dpologdvinity/daydaze/pull/1503)
+
+Merged 2026-12-26 05:45 UTC
+
+<a href="shots/2026-W52/pr-1503-feat-museum-add-ordered-city-field-trail/"><img src="shots/2026-W52/pr-1503-feat-museum-add-ordered-city-field-trail/museum.jpg" width="320" alt="museum.jpg"></a>
 
 ### [#1538 feat(dev): add Audio tab, Net filter, Player extras, CommandPalette & opacity](https://github.com/dpologdvinity/daydaze/pull/1538)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 02:29 UTC
 Merged 2026-12-26 02:18 UTC
 
 <a href="shots/2026-W52/pr-1527-fix-city-stop-still-1-scenes-redrawing-n/"><img src="shots/2026-W52/pr-1527-fix-city-stop-still-1-scenes-redrawing-n/boxing-gym-door.jpg" width="320" alt="boxing-gym-door.jpg"></a>
-
-### [#1408 feat(crafting): assemble and keep handmade crafts](https://github.com/dpologdvinity/daydaze/pull/1408)
-
-Merged 2026-12-26 02:16 UTC
-
-<a href="shots/2026-W52/pr-1408-feat-crafting-assemble-and-keep-handmade/"><img src="shots/2026-W52/pr-1408-feat-crafting-assemble-and-keep-handmade/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1503 feat(museum): add ordered city field trails and exhibits](https://github.com/dpologdvinity/daydaze/pull/1503)
+
+Merged 2026-12-26 05:45 UTC. [1 screenshot](pr-1503-feat-museum-add-ordered-city-field-trail/README.md)
+
+<a href="pr-1503-feat-museum-add-ordered-city-field-trail/"><img src="pr-1503-feat-museum-add-ordered-city-field-trail/museum.jpg" alt="museum.jpg"></a>
+
 ## [#1538 feat(dev): add Audio tab, Net filter, Player extras, CommandPalette & opacity](https://github.com/dpologdvinity/daydaze/pull/1538)
 
 Merged 2026-12-26 05:38 UTC. [3 screenshots](pr-1538-feat-dev-add-audio-tab-net-filter-player/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 05:36 UTC. [6 screenshots](pr-1478-feat-assets-display-plated-
 
 Merged 2026-12-26 05:05 UTC. [1 screenshot](pr-1536-feat-dev-add-scene-type-filters-solo-giz/README.md)
 
-<a href="pr-1536-feat-dev-add-scene-type-filters-solo-giz/"><img src="pr-1536-feat-dev-add-scene-type-filters-solo-giz/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1536-feat-dev-add-scene-type-filters-solo-giz/"><img src="pr-1536-feat-dev-add-scene-type-filters-solo-giz/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1533 feat(cold): realistic cover range and lingering uncovered germ clouds](https://github.com/dpologdvinity/daydaze/pull/1533)
 

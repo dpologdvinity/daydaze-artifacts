@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1538
 
 Merged 2026-12-26 05:38 UTC as `8d83436`. [All weeks](../../../README.md)
 
-Previous: [#1478 feat(assets): display plated home cooking recipes](../../2026-W52/pr-1478-feat-assets-display-plated-home-cooking/README.md)
+Previous: [#1478 feat(assets): display plated home cooking recipes](../../2026-W52/pr-1478-feat-assets-display-plated-home-cooking/README.md) | Next: [#1503 feat(museum): add ordered city field trails and exhibits](../../2026-W52/pr-1503-feat-museum-add-ordered-city-field-trail/README.md)
 
 ## What this PR did
 
