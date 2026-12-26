@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1541 fix(ui): use kit Button in car meet panel](https://github.com/dpologdvinity/daydaze/pull/1541)
+
+Merged 2026-12-26 09:13 UTC. [1 screenshot](pr-1541-fix-ui-use-kit-button-in-car-meet-panel/README.md)
+
+<a href="pr-1541-fix-ui-use-kit-button-in-car-meet-panel/"><img src="pr-1541-fix-ui-use-kit-button-in-car-meet-panel/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1537 feat(dev): add view presets, turntable, HUD hide, hi-res shot & 3D overlays](https://github.com/dpologdvinity/daydaze/pull/1537)
 
 Merged 2026-12-26 07:33 UTC. [1 screenshot](pr-1537-feat-dev-add-view-presets-turntable-hud/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 06:48 UTC. [6 screenshots](pr-1532-feat-ui-add-close-hide-x-bu
 
 Merged 2026-12-26 06:34 UTC. [1 screenshot](pr-1534-feat-dev-add-render-diagnostics-sparklin/README.md)
 
-<a href="pr-1534-feat-dev-add-render-diagnostics-sparklin/"><img src="pr-1534-feat-dev-add-render-diagnostics-sparklin/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1534-feat-dev-add-render-diagnostics-sparklin/"><img src="pr-1534-feat-dev-add-render-diagnostics-sparklin/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1535 feat(dev): add go history, bookmarks, share URL, timescale & schedule controls](https://github.com/dpologdvinity/daydaze/pull/1535)
 

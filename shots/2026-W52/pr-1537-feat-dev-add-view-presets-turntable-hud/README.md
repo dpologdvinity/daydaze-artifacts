@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1537
 
 Merged 2026-12-26 07:33 UTC as `a660259`. [All weeks](../../../README.md)
 
-Previous: [#1532 feat(ui): add close/hide X buttons to screen popups and status HUDs](../../2026-W52/pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/README.md)
+Previous: [#1532 feat(ui): add close/hide X buttons to screen popups and status HUDs](../../2026-W52/pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/README.md) | Next: [#1541 fix(ui): use kit Button in car meet panel](../../2026-W52/pr-1541-fix-ui-use-kit-button-in-car-meet-panel/README.md)
 
 ## What this PR did
 

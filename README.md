@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 122 |
+| [2026-W52](shots/2026-W52/) | 123 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1541 fix(ui): use kit Button in car meet panel](https://github.com/dpologdvinity/daydaze/pull/1541)
+
+Merged 2026-12-26 09:13 UTC
+
+<a href="shots/2026-W52/pr-1541-fix-ui-use-kit-button-in-car-meet-panel/"><img src="shots/2026-W52/pr-1541-fix-ui-use-kit-button-in-car-meet-panel/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1537 feat(dev): add view presets, turntable, HUD hide, hi-res shot & 3D overlays](https://github.com/dpologdvinity/daydaze/pull/1537)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 05:36 UTC
 Merged 2026-12-26 05:05 UTC
 
 <a href="shots/2026-W52/pr-1536-feat-dev-add-scene-type-filters-solo-giz/"><img src="shots/2026-W52/pr-1536-feat-dev-add-scene-type-filters-solo-giz/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1533 feat(cold): realistic cover range and lingering uncovered germ clouds](https://github.com/dpologdvinity/daydaze/pull/1533)
-
-Merged 2026-12-26 05:05 UTC
-
-<a href="shots/2026-W52/pr-1533-feat-cold-realistic-cover-range-and-ling/"><img src="shots/2026-W52/pr-1533-feat-cold-realistic-cover-range-and-ling/city-day.jpg" width="320" alt="city-day.jpg"></a>
