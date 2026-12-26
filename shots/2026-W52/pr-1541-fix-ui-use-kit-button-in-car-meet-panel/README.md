@@ -6,7 +6,7 @@ Merged 2026-12-26 09:13 UTC as `d3c8d4b`. [All weeks](../../../README.md)
 
 Issues: [#1526](https://github.com/dpologdvinity/daydaze/issues/1526)
 
-Previous: [#1537 feat(dev): add view presets, turntable, HUD hide, hi-res shot & 3D overlays](../../2026-W52/pr-1537-feat-dev-add-view-presets-turntable-hud/README.md)
+Previous: [#1537 feat(dev): add view presets, turntable, HUD hide, hi-res shot & 3D overlays](../../2026-W52/pr-1537-feat-dev-add-view-presets-turntable-hud/README.md) | Next: [#1539 feat(city): let venue staff, room crowds and queues catch, sneeze and cough colds](../../2026-W52/pr-1539-feat-city-let-venue-staff-room-crowds-an/README.md)
 
 ## What this PR did
 

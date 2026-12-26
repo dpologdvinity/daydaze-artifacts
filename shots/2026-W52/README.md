@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1539 feat(city): let venue staff, room crowds and queues catch, sneeze and cough colds](https://github.com/dpologdvinity/daydaze/pull/1539)
+
+Merged 2026-12-26 09:15 UTC. [5 screenshots](pr-1539-feat-city-let-venue-staff-room-crowds-an/README.md)
+
+<a href="pr-1539-feat-city-let-venue-staff-room-crowds-an/"><img src="pr-1539-feat-city-let-venue-staff-room-crowds-an/city-boardwalk-crowd.jpg" alt="city-boardwalk-crowd.jpg"></a>
+
 ## [#1541 fix(ui): use kit Button in car meet panel](https://github.com/dpologdvinity/daydaze/pull/1541)
 
 Merged 2026-12-26 09:13 UTC. [1 screenshot](pr-1541-fix-ui-use-kit-button-in-car-meet-panel/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 07:33 UTC. [1 screenshot](pr-1537-feat-dev-add-view-presets-tu
 
 Merged 2026-12-26 06:48 UTC. [6 screenshots](pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/README.md)
 
-<a href="pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/"><img src="pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/"><img src="pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1534 feat(dev): add render diagnostics, sparkline, fog, shadows & DPR controls](https://github.com/dpologdvinity/daydaze/pull/1534)
 
