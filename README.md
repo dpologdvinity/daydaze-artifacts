@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 120 |
+| [2026-W52](shots/2026-W52/) | 121 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1532 feat(ui): add close/hide X buttons to screen popups and status HUDs](https://github.com/dpologdvinity/daydaze/pull/1532)
+
+Merged 2026-12-26 06:48 UTC
+
+<a href="shots/2026-W52/pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/"><img src="shots/2026-W52/pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1534 feat(dev): add render diagnostics, sparkline, fog, shadows & DPR controls](https://github.com/dpologdvinity/daydaze/pull/1534)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 05:05 UTC
 Merged 2026-12-26 03:59 UTC
 
 <a href="shots/2026-W52/pr-1505-feat-home-add-customizable-freshwater-aq/"><img src="shots/2026-W52/pr-1505-feat-home-add-customizable-freshwater-aq/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>
-
-### [#1501 feat(graphics): optimize LOD distances from perceptual testing and add Distance detail setting](https://github.com/dpologdvinity/daydaze/pull/1501)
-
-Merged 2026-12-26 03:44 UTC
-
-<a href="shots/2026-W52/pr-1501-feat-graphics-optimize-lod-distances-fro/"><img src="shots/2026-W52/pr-1501-feat-graphics-optimize-lod-distances-fro/city-day.jpg" width="320" alt="city-day.jpg"></a>

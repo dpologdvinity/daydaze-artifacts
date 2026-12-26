@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1532 feat(ui): add close/hide X buttons to screen popups and status HUDs](https://github.com/dpologdvinity/daydaze/pull/1532)
+
+Merged 2026-12-26 06:48 UTC. [6 screenshots](pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/README.md)
+
+<a href="pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/"><img src="pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1534 feat(dev): add render diagnostics, sparkline, fog, shadows & DPR controls](https://github.com/dpologdvinity/daydaze/pull/1534)
 
 Merged 2026-12-26 06:34 UTC. [1 screenshot](pr-1534-feat-dev-add-render-diagnostics-sparklin/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 06:11 UTC. [1 screenshot](pr-1535-feat-dev-add-go-history-book
 
 Merged 2026-12-26 05:46 UTC. [6 screenshots](pr-1495-feat-city-give-npcs-daily-routines-and-p/README.md)
 
-<a href="pr-1495-feat-city-give-npcs-daily-routines-and-p/"><img src="pr-1495-feat-city-give-npcs-daily-routines-and-p/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1495-feat-city-give-npcs-daily-routines-and-p/"><img src="pr-1495-feat-city-give-npcs-daily-routines-and-p/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1503 feat(museum): add ordered city field trails and exhibits](https://github.com/dpologdvinity/daydaze/pull/1503)
 

@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1534
 
 Merged 2026-12-26 06:34 UTC as `48a610e`. [All weeks](../../../README.md)
 
-Previous: [#1535 feat(dev): add go history, bookmarks, share URL, timescale & schedule controls](../../2026-W52/pr-1535-feat-dev-add-go-history-bookmarks-share/README.md)
+Previous: [#1535 feat(dev): add go history, bookmarks, share URL, timescale & schedule controls](../../2026-W52/pr-1535-feat-dev-add-go-history-bookmarks-share/README.md) | Next: [#1532 feat(ui): add close/hide X buttons to screen popups and status HUDs](../../2026-W52/pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/README.md)
 
 ## What this PR did
 
