@@ -8,6 +8,12 @@ Merged 2026-12-26 05:05 UTC. [1 screenshot](pr-1536-feat-dev-add-scene-type-filt
 
 <a href="pr-1536-feat-dev-add-scene-type-filters-solo-giz/"><img src="pr-1536-feat-dev-add-scene-type-filters-solo-giz/city-day.jpg" alt="city-day.jpg"></a>
 
+## [#1533 feat(cold): realistic cover range and lingering uncovered germ clouds](https://github.com/dpologdvinity/daydaze/pull/1533)
+
+Merged 2026-12-26 05:05 UTC. [1 screenshot](pr-1533-feat-cold-realistic-cover-range-and-ling/README.md)
+
+<a href="pr-1533-feat-cold-realistic-cover-range-and-ling/"><img src="pr-1533-feat-cold-realistic-cover-range-and-ling/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1505 feat(home): add customizable freshwater aquarium](https://github.com/dpologdvinity/daydaze/pull/1505)
 
 Merged 2026-12-26 03:59 UTC. [6 screenshots](pr-1505-feat-home-add-customizable-freshwater-aq/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 03:59 UTC. [6 screenshots](pr-1505-feat-home-add-customizable-
 
 Merged 2026-12-26 03:44 UTC. [6 screenshots](pr-1501-feat-graphics-optimize-lod-distances-fro/README.md)
 
-<a href="pr-1501-feat-graphics-optimize-lod-distances-fro/"><img src="pr-1501-feat-graphics-optimize-lod-distances-fro/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1501-feat-graphics-optimize-lod-distances-fro/"><img src="pr-1501-feat-graphics-optimize-lod-distances-fro/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1523 refactor(city): remove the unreachable painted water tower](https://github.com/dpologdvinity/daydaze/pull/1523)
 

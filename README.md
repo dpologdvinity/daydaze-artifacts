@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 113 |
+| [2026-W52](shots/2026-W52/) | 114 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
@@ -19,6 +19,12 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 Merged 2026-12-26 05:05 UTC
 
 <a href="shots/2026-W52/pr-1536-feat-dev-add-scene-type-filters-solo-giz/"><img src="shots/2026-W52/pr-1536-feat-dev-add-scene-type-filters-solo-giz/city-day.jpg" width="320" alt="city-day.jpg"></a>
+
+### [#1533 feat(cold): realistic cover range and lingering uncovered germ clouds](https://github.com/dpologdvinity/daydaze/pull/1533)
+
+Merged 2026-12-26 05:05 UTC
+
+<a href="shots/2026-W52/pr-1533-feat-cold-realistic-cover-range-and-ling/"><img src="shots/2026-W52/pr-1533-feat-cold-realistic-cover-range-and-ling/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1505 feat(home): add customizable freshwater aquarium](https://github.com/dpologdvinity/daydaze/pull/1505)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 02:03 UTC
 Merged 2026-12-26 00:48 UTC
 
 <a href="shots/2026-W52/pr-1473-feat-assets-add-detailed-mature-farm-cro/"><img src="shots/2026-W52/pr-1473-feat-assets-add-detailed-mature-farm-cro/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>
-
-### [#1502 feat(home): restore a thrift antique for apartment decor](https://github.com/dpologdvinity/daydaze/pull/1502)
-
-Merged 2026-12-26 00:04 UTC
-
-<a href="shots/2026-W52/pr-1502-feat-home-restore-a-thrift-antique-for-a/"><img src="shots/2026-W52/pr-1502-feat-home-restore-a-thrift-antique-for-a/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>

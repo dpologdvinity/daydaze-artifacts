@@ -6,7 +6,7 @@ Merged 2026-12-26 03:59 UTC as `4f33a05`. [All weeks](../../../README.md)
 
 Issues: [#1490](https://github.com/dpologdvinity/daydaze/issues/1490)
 
-Previous: [#1501 feat(graphics): optimize LOD distances from perceptual testing and add Distance detail setting](../../2026-W52/pr-1501-feat-graphics-optimize-lod-distances-fro/README.md) | Next: [#1536 feat(dev): add scene type filters, solo, gizmo, texture info & edit ledger](../../2026-W52/pr-1536-feat-dev-add-scene-type-filters-solo-giz/README.md)
+Previous: [#1501 feat(graphics): optimize LOD distances from perceptual testing and add Distance detail setting](../../2026-W52/pr-1501-feat-graphics-optimize-lod-distances-fro/README.md) | Next: [#1533 feat(cold): realistic cover range and lingering uncovered germ clouds](../../2026-W52/pr-1533-feat-cold-realistic-cover-range-and-ling/README.md)
 
 ## What this PR did
 
