@@ -6,7 +6,7 @@ Merged 2026-12-26 05:36 UTC as `0cd57d6`. [All weeks](../../../README.md)
 
 Issues: [#269](https://github.com/dpologdvinity/daydaze/issues/269), [#1373](https://github.com/dpologdvinity/daydaze/issues/1373), [#1469](https://github.com/dpologdvinity/daydaze/issues/1469)
 
-Previous: [#1536 feat(dev): add scene type filters, solo, gizmo, texture info & edit ledger](../../2026-W52/pr-1536-feat-dev-add-scene-type-filters-solo-giz/README.md)
+Previous: [#1536 feat(dev): add scene type filters, solo, gizmo, texture info & edit ledger](../../2026-W52/pr-1536-feat-dev-add-scene-type-filters-solo-giz/README.md) | Next: [#1538 feat(dev): add Audio tab, Net filter, Player extras, CommandPalette & opacity](../../2026-W52/pr-1538-feat-dev-add-audio-tab-net-filter-player/README.md)
 
 ## What this PR did
 

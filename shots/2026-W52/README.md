@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1538 feat(dev): add Audio tab, Net filter, Player extras, CommandPalette & opacity](https://github.com/dpologdvinity/daydaze/pull/1538)
+
+Merged 2026-12-26 05:38 UTC. [3 screenshots](pr-1538-feat-dev-add-audio-tab-net-filter-player/README.md)
+
+<a href="pr-1538-feat-dev-add-audio-tab-net-filter-player/"><img src="pr-1538-feat-dev-add-audio-tab-net-filter-player/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1478 feat(assets): display plated home cooking recipes](https://github.com/dpologdvinity/daydaze/pull/1478)
 
 Merged 2026-12-26 05:36 UTC. [6 screenshots](pr-1478-feat-assets-display-plated-home-cooking/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 05:05 UTC. [1 screenshot](pr-1536-feat-dev-add-scene-type-filt
 
 Merged 2026-12-26 05:05 UTC. [1 screenshot](pr-1533-feat-cold-realistic-cover-range-and-ling/README.md)
 
-<a href="pr-1533-feat-cold-realistic-cover-range-and-ling/"><img src="pr-1533-feat-cold-realistic-cover-range-and-ling/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1533-feat-cold-realistic-cover-range-and-ling/"><img src="pr-1533-feat-cold-realistic-cover-range-and-ling/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1505 feat(home): add customizable freshwater aquarium](https://github.com/dpologdvinity/daydaze/pull/1505)
 

@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 115 |
+| [2026-W52](shots/2026-W52/) | 116 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1538 feat(dev): add Audio tab, Net filter, Player extras, CommandPalette & opacity](https://github.com/dpologdvinity/daydaze/pull/1538)
+
+Merged 2026-12-26 05:38 UTC
+
+<a href="shots/2026-W52/pr-1538-feat-dev-add-audio-tab-net-filter-player/"><img src="shots/2026-W52/pr-1538-feat-dev-add-audio-tab-net-filter-player/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1478 feat(assets): display plated home cooking recipes](https://github.com/dpologdvinity/daydaze/pull/1478)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 02:18 UTC
 Merged 2026-12-26 02:16 UTC
 
 <a href="shots/2026-W52/pr-1408-feat-crafting-assemble-and-keep-handmade/"><img src="shots/2026-W52/pr-1408-feat-crafting-assemble-and-keep-handmade/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>
-
-### [#1508 feat(dev): show cold/flu infection reach and distances in dev panel](https://github.com/dpologdvinity/daydaze/pull/1508)
-
-Merged 2026-12-26 02:03 UTC
-
-<a href="shots/2026-W52/pr-1508-feat-dev-show-cold-flu-infection-reach-a/"><img src="shots/2026-W52/pr-1508-feat-dev-show-cold-flu-infection-reach-a/city-day.jpg" width="320" alt="city-day.jpg"></a>
