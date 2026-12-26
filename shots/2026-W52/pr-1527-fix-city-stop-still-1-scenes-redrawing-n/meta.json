@@ -1,0 +1,1 @@
+{"number":1527,"title":"fix(city): stop ?still=1 scenes redrawing nonstop in dev, unblock car meet tests","url":"https://github.com/dpologdvinity/daydaze/pull/1527","mergedAt":"2026-12-26T02:18:34Z","mergeCommit":"64eb69009a23c80ca314dac93b759e1cb438d430","headSha":"e2d387d12d26d279240ff72f0069316c5048d7a0","issues":[1510]}

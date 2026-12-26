@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 107 |
+| [2026-W52](shots/2026-W52/) | 108 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1527 fix(city): stop ?still=1 scenes redrawing nonstop in dev, unblock car meet tests](https://github.com/dpologdvinity/daydaze/pull/1527)
+
+Merged 2026-12-26 02:18 UTC
+
+<a href="shots/2026-W52/pr-1527-fix-city-stop-still-1-scenes-redrawing-n/"><img src="shots/2026-W52/pr-1527-fix-city-stop-still-1-scenes-redrawing-n/boxing-gym-door.jpg" width="320" alt="boxing-gym-door.jpg"></a>
 
 ### [#1408 feat(crafting): assemble and keep handmade crafts](https://github.com/dpologdvinity/daydaze/pull/1408)
 
@@ -67,9 +73,3 @@ Merged 2026-12-25 18:32 UTC
 Merged 2026-12-25 16:59 UTC
 
 <a href="shots/2026-W52/pr-1504-fix-cold-preload-play-real-recorded-sfx/"><img src="shots/2026-W52/pr-1504-fix-cold-preload-play-real-recorded-sfx/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1509 feat(city): add rotating car meets and parked-car check-ins](https://github.com/dpologdvinity/daydaze/pull/1509)
-
-Merged 2026-12-25 13:58 UTC
-
-<a href="shots/2026-W52/pr-1509-feat-city-add-rotating-car-meets-and-par/"><img src="shots/2026-W52/pr-1509-feat-city-add-rotating-car-meets-and-par/city-day.jpg" width="320" alt="city-day.jpg"></a>

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1527 fix(city): stop ?still=1 scenes redrawing nonstop in dev, unblock car meet tests](https://github.com/dpologdvinity/daydaze/pull/1527)
+
+Merged 2026-12-26 02:18 UTC. [4 screenshots](pr-1527-fix-city-stop-still-1-scenes-redrawing-n/README.md)
+
+<a href="pr-1527-fix-city-stop-still-1-scenes-redrawing-n/"><img src="pr-1527-fix-city-stop-still-1-scenes-redrawing-n/boxing-gym-door.jpg" alt="boxing-gym-door.jpg"></a>
+
 ## [#1408 feat(crafting): assemble and keep handmade crafts](https://github.com/dpologdvinity/daydaze/pull/1408)
 
 Merged 2026-12-26 02:16 UTC. [6 screenshots](pr-1408-feat-crafting-assemble-and-keep-handmade/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 02:03 UTC. [1 screenshot](pr-1508-feat-dev-show-cold-flu-infec
 
 Merged 2026-12-26 00:48 UTC. [6 screenshots](pr-1473-feat-assets-add-detailed-mature-farm-cro/README.md)
 
-<a href="pr-1473-feat-assets-add-detailed-mature-farm-cro/"><img src="pr-1473-feat-assets-add-detailed-mature-farm-cro/apartment-cooking-high.jpg" alt="apartment-cooking-high.jpg"></a>
+<a href="pr-1473-feat-assets-add-detailed-mature-farm-cro/"><img src="pr-1473-feat-assets-add-detailed-mature-farm-cro/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>
 
 ## [#1502 feat(home): restore a thrift antique for apartment decor](https://github.com/dpologdvinity/daydaze/pull/1502)
 

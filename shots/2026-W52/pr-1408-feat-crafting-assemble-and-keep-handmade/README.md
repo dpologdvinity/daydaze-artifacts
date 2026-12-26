@@ -6,7 +6,7 @@ Merged 2026-12-26 02:16 UTC as `0925c17`. [All weeks](../../../README.md)
 
 Issues: [#1374](https://github.com/dpologdvinity/daydaze/issues/1374)
 
-Previous: [#1508 feat(dev): show cold/flu infection reach and distances in dev panel](../../2026-W52/pr-1508-feat-dev-show-cold-flu-infection-reach-a/README.md)
+Previous: [#1508 feat(dev): show cold/flu infection reach and distances in dev panel](../../2026-W52/pr-1508-feat-dev-show-cold-flu-infection-reach-a/README.md) | Next: [#1527 fix(city): stop ?still=1 scenes redrawing nonstop in dev, unblock car meet tests](../../2026-W52/pr-1527-fix-city-stop-still-1-scenes-redrawing-n/README.md)
 
 ## What this PR did
 
