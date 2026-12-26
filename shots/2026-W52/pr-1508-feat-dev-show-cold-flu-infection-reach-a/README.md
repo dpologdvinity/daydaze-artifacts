@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1508
 
 Merged 2026-12-26 02:03 UTC as `aa8611a`. [All weeks](../../../README.md)
 
-Previous: [#1473 feat(assets): add detailed mature farm crops](../../2026-W52/pr-1473-feat-assets-add-detailed-mature-farm-cro/README.md)
+Previous: [#1473 feat(assets): add detailed mature farm crops](../../2026-W52/pr-1473-feat-assets-add-detailed-mature-farm-cro/README.md) | Next: [#1408 feat(crafting): assemble and keep handmade crafts](../../2026-W52/pr-1408-feat-crafting-assemble-and-keep-handmade/README.md)
 
 ## What this PR did
 

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1408 feat(crafting): assemble and keep handmade crafts](https://github.com/dpologdvinity/daydaze/pull/1408)
+
+Merged 2026-12-26 02:16 UTC. [6 screenshots](pr-1408-feat-crafting-assemble-and-keep-handmade/README.md)
+
+<a href="pr-1408-feat-crafting-assemble-and-keep-handmade/"><img src="pr-1408-feat-crafting-assemble-and-keep-handmade/apartment-cooking-high.jpg" alt="apartment-cooking-high.jpg"></a>
+
 ## [#1508 feat(dev): show cold/flu infection reach and distances in dev panel](https://github.com/dpologdvinity/daydaze/pull/1508)
 
 Merged 2026-12-26 02:03 UTC. [1 screenshot](pr-1508-feat-dev-show-cold-flu-infection-reach-a/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 00:48 UTC. [6 screenshots](pr-1473-feat-assets-add-detailed-ma
 
 Merged 2026-12-26 00:04 UTC. [6 screenshots](pr-1502-feat-home-restore-a-thrift-antique-for-a/README.md)
 
-<a href="pr-1502-feat-home-restore-a-thrift-antique-for-a/"><img src="pr-1502-feat-home-restore-a-thrift-antique-for-a/apartment-photos.jpg" alt="apartment-photos.jpg"></a>
+<a href="pr-1502-feat-home-restore-a-thrift-antique-for-a/"><img src="pr-1502-feat-home-restore-a-thrift-antique-for-a/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>
 
 ## [#1512 fix(avatar): keep hair GLBs under the Workers 25 MiB asset limit](https://github.com/dpologdvinity/daydaze/pull/1512)
 

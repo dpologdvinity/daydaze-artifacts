@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 106 |
+| [2026-W52](shots/2026-W52/) | 107 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1408 feat(crafting): assemble and keep handmade crafts](https://github.com/dpologdvinity/daydaze/pull/1408)
+
+Merged 2026-12-26 02:16 UTC
+
+<a href="shots/2026-W52/pr-1408-feat-crafting-assemble-and-keep-handmade/"><img src="shots/2026-W52/pr-1408-feat-crafting-assemble-and-keep-handmade/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>
 
 ### [#1508 feat(dev): show cold/flu infection reach and distances in dev panel](https://github.com/dpologdvinity/daydaze/pull/1508)
 
@@ -67,9 +73,3 @@ Merged 2026-12-25 16:59 UTC
 Merged 2026-12-25 13:58 UTC
 
 <a href="shots/2026-W52/pr-1509-feat-city-add-rotating-car-meets-and-par/"><img src="shots/2026-W52/pr-1509-feat-city-add-rotating-car-meets-and-par/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1400 feat(game): add boxing venue, combat rules and source assets](https://github.com/dpologdvinity/daydaze/pull/1400)
-
-Merged 2026-12-25 09:09 UTC
-
-<a href="shots/2026-W52/pr-1400-feat-game-add-boxing-venue-combat-rules/"><img src="shots/2026-W52/pr-1400-feat-game-add-boxing-venue-combat-rules/boxing-gym.jpg" width="320" alt="boxing-gym.jpg"></a>
