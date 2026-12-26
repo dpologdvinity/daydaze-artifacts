@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1544 fix(wanted): re-dispatch a foot officer stalled on an obstacle](https://github.com/dpologdvinity/daydaze/pull/1544)
+
+Merged 2026-12-26 18:04 UTC. [1 screenshot](pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/README.md)
+
+<a href="pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/"><img src="pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1459 feat(assets): diversify named city collectibles](https://github.com/dpologdvinity/daydaze/pull/1459)
 
 Merged 2026-12-26 12:05 UTC. [6 screenshots](pr-1459-feat-assets-diversify-named-city-collect/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 11:19 UTC. [3 screenshots](pr-1548-test-client-import-a-glb-wi
 
 Merged 2026-12-26 10:03 UTC. [2 screenshots](pr-1550-fix-save-reconcile-concurrent-farm-and-g/README.md)
 
-<a href="pr-1550-fix-save-reconcile-concurrent-farm-and-g/"><img src="pr-1550-fix-save-reconcile-concurrent-farm-and-g/menu-ladders.jpg" alt="menu-ladders.jpg"></a>
+<a href="pr-1550-fix-save-reconcile-concurrent-farm-and-g/"><img src="pr-1550-fix-save-reconcile-concurrent-farm-and-g/menu-ladders.jpg" width="320" alt="menu-ladders.jpg"></a>
 
 ## [#1539 feat(city): let venue staff, room crowds and queues catch, sneeze and cough colds](https://github.com/dpologdvinity/daydaze/pull/1539)
 

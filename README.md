@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 127 |
+| [2026-W52](shots/2026-W52/) | 128 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1544 fix(wanted): re-dispatch a foot officer stalled on an obstacle](https://github.com/dpologdvinity/daydaze/pull/1544)
+
+Merged 2026-12-26 18:04 UTC
+
+<a href="shots/2026-W52/pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/"><img src="shots/2026-W52/pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1459 feat(assets): diversify named city collectibles](https://github.com/dpologdvinity/daydaze/pull/1459)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 06:34 UTC
 Merged 2026-12-26 06:11 UTC
 
 <a href="shots/2026-W52/pr-1535-feat-dev-add-go-history-bookmarks-share/"><img src="shots/2026-W52/pr-1535-feat-dev-add-go-history-bookmarks-share/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1495 feat(city): give NPCs daily routines and personal space](https://github.com/dpologdvinity/daydaze/pull/1495)
-
-Merged 2026-12-26 05:46 UTC
-
-<a href="shots/2026-W52/pr-1495-feat-city-give-npcs-daily-routines-and-p/"><img src="shots/2026-W52/pr-1495-feat-city-give-npcs-daily-routines-and-p/city-day.jpg" width="320" alt="city-day.jpg"></a>

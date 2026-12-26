@@ -6,7 +6,7 @@ Merged 2026-12-26 12:05 UTC as `767bb4a`. [All weeks](../../../README.md)
 
 Issues: [#269](https://github.com/dpologdvinity/daydaze/issues/269), [#1411](https://github.com/dpologdvinity/daydaze/issues/1411), [#1434](https://github.com/dpologdvinity/daydaze/issues/1434)
 
-Previous: [#1548 test(client): import a GLB with an embedded texture in the character lab](../../2026-W52/pr-1548-test-client-import-a-glb-with-an-embedde/README.md)
+Previous: [#1548 test(client): import a GLB with an embedded texture in the character lab](../../2026-W52/pr-1548-test-client-import-a-glb-with-an-embedde/README.md) | Next: [#1544 fix(wanted): re-dispatch a foot officer stalled on an obstacle](../../2026-W52/pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/README.md)
 
 ## What this PR did
 
