@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1534 feat(dev): add render diagnostics, sparkline, fog, shadows & DPR controls](https://github.com/dpologdvinity/daydaze/pull/1534)
+
+Merged 2026-12-26 06:34 UTC. [1 screenshot](pr-1534-feat-dev-add-render-diagnostics-sparklin/README.md)
+
+<a href="pr-1534-feat-dev-add-render-diagnostics-sparklin/"><img src="pr-1534-feat-dev-add-render-diagnostics-sparklin/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1535 feat(dev): add go history, bookmarks, share URL, timescale & schedule controls](https://github.com/dpologdvinity/daydaze/pull/1535)
 
 Merged 2026-12-26 06:11 UTC. [1 screenshot](pr-1535-feat-dev-add-go-history-bookmarks-share/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 05:46 UTC. [6 screenshots](pr-1495-feat-city-give-npcs-daily-r
 
 Merged 2026-12-26 05:45 UTC. [1 screenshot](pr-1503-feat-museum-add-ordered-city-field-trail/README.md)
 
-<a href="pr-1503-feat-museum-add-ordered-city-field-trail/"><img src="pr-1503-feat-museum-add-ordered-city-field-trail/museum.jpg" alt="museum.jpg"></a>
+<a href="pr-1503-feat-museum-add-ordered-city-field-trail/"><img src="pr-1503-feat-museum-add-ordered-city-field-trail/museum.jpg" width="320" alt="museum.jpg"></a>
 
 ## [#1538 feat(dev): add Audio tab, Net filter, Player extras, CommandPalette & opacity](https://github.com/dpologdvinity/daydaze/pull/1538)
 

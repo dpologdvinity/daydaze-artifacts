@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1535
 
 Merged 2026-12-26 06:11 UTC as `ac990a3`. [All weeks](../../../README.md)
 
-Previous: [#1495 feat(city): give NPCs daily routines and personal space](../../2026-W52/pr-1495-feat-city-give-npcs-daily-routines-and-p/README.md)
+Previous: [#1495 feat(city): give NPCs daily routines and personal space](../../2026-W52/pr-1495-feat-city-give-npcs-daily-routines-and-p/README.md) | Next: [#1534 feat(dev): add render diagnostics, sparkline, fog, shadows & DPR controls](../../2026-W52/pr-1534-feat-dev-add-render-diagnostics-sparklin/README.md)
 
 ## What this PR did
 
