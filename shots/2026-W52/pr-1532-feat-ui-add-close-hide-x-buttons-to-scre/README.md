@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1532
 
 Merged 2026-12-26 06:48 UTC as `01d2ca8`. [All weeks](../../../README.md)
 
-Previous: [#1534 feat(dev): add render diagnostics, sparkline, fog, shadows & DPR controls](../../2026-W52/pr-1534-feat-dev-add-render-diagnostics-sparklin/README.md)
+Previous: [#1534 feat(dev): add render diagnostics, sparkline, fog, shadows & DPR controls](../../2026-W52/pr-1534-feat-dev-add-render-diagnostics-sparklin/README.md) | Next: [#1537 feat(dev): add view presets, turntable, HUD hide, hi-res shot & 3D overlays](../../2026-W52/pr-1537-feat-dev-add-view-presets-turntable-hud/README.md)
 
 ## What this PR did
 

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1537 feat(dev): add view presets, turntable, HUD hide, hi-res shot & 3D overlays](https://github.com/dpologdvinity/daydaze/pull/1537)
+
+Merged 2026-12-26 07:33 UTC. [1 screenshot](pr-1537-feat-dev-add-view-presets-turntable-hud/README.md)
+
+<a href="pr-1537-feat-dev-add-view-presets-turntable-hud/"><img src="pr-1537-feat-dev-add-view-presets-turntable-hud/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1532 feat(ui): add close/hide X buttons to screen popups and status HUDs](https://github.com/dpologdvinity/daydaze/pull/1532)
 
 Merged 2026-12-26 06:48 UTC. [6 screenshots](pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 06:34 UTC. [1 screenshot](pr-1534-feat-dev-add-render-diagnost
 
 Merged 2026-12-26 06:11 UTC. [1 screenshot](pr-1535-feat-dev-add-go-history-bookmarks-share/README.md)
 
-<a href="pr-1535-feat-dev-add-go-history-bookmarks-share/"><img src="pr-1535-feat-dev-add-go-history-bookmarks-share/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1535-feat-dev-add-go-history-bookmarks-share/"><img src="pr-1535-feat-dev-add-go-history-bookmarks-share/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1495 feat(city): give NPCs daily routines and personal space](https://github.com/dpologdvinity/daydaze/pull/1495)
 
