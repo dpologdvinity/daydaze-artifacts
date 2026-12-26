@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1512
 
 Merged 2026-12-25 22:08 UTC as `55d27a7`. [All weeks](../../../README.md)
 
-Previous: [#1507 feat(audio): match sneeze and cough SFX to female/male characters](../../2026-W52/pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/README.md)
+Previous: [#1507 feat(audio): match sneeze and cough SFX to female/male characters](../../2026-W52/pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/README.md) | Next: [#1502 feat(home): restore a thrift antique for apartment decor](../../2026-W52/pr-1502-feat-home-restore-a-thrift-antique-for-a/README.md)
 
 ## What this PR did
 

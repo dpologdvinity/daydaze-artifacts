@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1502 feat(home): restore a thrift antique for apartment decor](https://github.com/dpologdvinity/daydaze/pull/1502)
+
+Merged 2026-12-26 00:04 UTC. [6 screenshots](pr-1502-feat-home-restore-a-thrift-antique-for-a/README.md)
+
+<a href="pr-1502-feat-home-restore-a-thrift-antique-for-a/"><img src="pr-1502-feat-home-restore-a-thrift-antique-for-a/apartment-photos.jpg" alt="apartment-photos.jpg"></a>
+
 ## [#1512 fix(avatar): keep hair GLBs under the Workers 25 MiB asset limit](https://github.com/dpologdvinity/daydaze/pull/1512)
 
 Merged 2026-12-25 22:08 UTC. [18 screenshots](pr-1512-fix-avatar-keep-hair-glbs-under-the-work/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-25 21:45 UTC. [1 screenshot](pr-1507-feat-audio-match-sneeze-and-
 
 Merged 2026-12-25 21:07 UTC. [6 screenshots](pr-1498-feat-photos-add-city-photography-assignm/README.md)
 
-<a href="pr-1498-feat-photos-add-city-photography-assignm/"><img src="pr-1498-feat-photos-add-city-photography-assignm/apartment-photos.jpg" alt="apartment-photos.jpg"></a>
+<a href="pr-1498-feat-photos-add-city-photography-assignm/"><img src="pr-1498-feat-photos-add-city-photography-assignm/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>
 
 ## [#1499 feat(city): add rooftop telescope and sky journal](https://github.com/dpologdvinity/daydaze/pull/1499)
 

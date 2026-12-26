@@ -1,0 +1,3 @@
+Buy a worn drum bookcase table from the Thrift Temple, clean and sand it at home, then select a natural oil or dark walnut finish. The finished item is owned in the furniture stash, can be placed on the apartment grid and persists across reloads. The original Sketchfab download is archived and the runtime has three detail tiers.
+
+Refs [#1487](https://github.com/dpologdvinity/daydaze/issues/1487). This first project is playable. More antiques and authoritative Hustle milestones remain on the issue.
