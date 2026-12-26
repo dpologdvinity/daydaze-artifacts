@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 111 |
+| [2026-W52](shots/2026-W52/) | 112 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1505 feat(home): add customizable freshwater aquarium](https://github.com/dpologdvinity/daydaze/pull/1505)
+
+Merged 2026-12-26 03:59 UTC
+
+<a href="shots/2026-W52/pr-1505-feat-home-add-customizable-freshwater-aq/"><img src="shots/2026-W52/pr-1505-feat-home-add-customizable-freshwater-aq/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>
 
 ### [#1501 feat(graphics): optimize LOD distances from perceptual testing and add Distance detail setting](https://github.com/dpologdvinity/daydaze/pull/1501)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 00:04 UTC
 Merged 2026-12-25 22:08 UTC
 
 <a href="shots/2026-W52/pr-1512-fix-avatar-keep-hair-glbs-under-the-work/"><img src="shots/2026-W52/pr-1512-fix-avatar-keep-hair-glbs-under-the-work/hair-blunt-bob-near-both-bodies.jpg" width="320" alt="hair-blunt-bob-near-both-bodies.jpg"></a>
-
-### [#1507 feat(audio): match sneeze and cough SFX to female/male characters](https://github.com/dpologdvinity/daydaze/pull/1507)
-
-Merged 2026-12-25 21:45 UTC
-
-<a href="shots/2026-W52/pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/"><img src="shots/2026-W52/pr-1507-feat-audio-match-sneeze-and-cough-sfx-to/city-day.jpg" width="320" alt="city-day.jpg"></a>

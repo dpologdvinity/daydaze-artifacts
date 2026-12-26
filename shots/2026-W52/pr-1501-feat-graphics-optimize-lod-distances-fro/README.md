@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1501
 
 Merged 2026-12-26 03:44 UTC as `0ded418`. [All weeks](../../../README.md)
 
-Previous: [#1523 refactor(city): remove the unreachable painted water tower](../../2026-W52/pr-1523-refactor-city-remove-the-unreachable-pai/README.md)
+Previous: [#1523 refactor(city): remove the unreachable painted water tower](../../2026-W52/pr-1523-refactor-city-remove-the-unreachable-pai/README.md) | Next: [#1505 feat(home): add customizable freshwater aquarium](../../2026-W52/pr-1505-feat-home-add-customizable-freshwater-aq/README.md)
 
 ## What this PR did
 

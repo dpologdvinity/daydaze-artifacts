@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1505 feat(home): add customizable freshwater aquarium](https://github.com/dpologdvinity/daydaze/pull/1505)
+
+Merged 2026-12-26 03:59 UTC. [6 screenshots](pr-1505-feat-home-add-customizable-freshwater-aq/README.md)
+
+<a href="pr-1505-feat-home-add-customizable-freshwater-aq/"><img src="pr-1505-feat-home-add-customizable-freshwater-aq/apartment-cooking-high.jpg" alt="apartment-cooking-high.jpg"></a>
+
 ## [#1501 feat(graphics): optimize LOD distances from perceptual testing and add Distance detail setting](https://github.com/dpologdvinity/daydaze/pull/1501)
 
 Merged 2026-12-26 03:44 UTC. [6 screenshots](pr-1501-feat-graphics-optimize-lod-distances-fro/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 03:16 UTC. [3 screenshots](pr-1523-refactor-city-remove-the-un
 
 Merged 2026-12-26 02:29 UTC. [2 screenshots](pr-1500-feat-garden-arrange-harvested-flowers-in/README.md)
 
-<a href="pr-1500-feat-garden-arrange-harvested-flowers-in/"><img src="pr-1500-feat-garden-arrange-harvested-flowers-in/florist.jpg" alt="florist.jpg"></a>
+<a href="pr-1500-feat-garden-arrange-harvested-flowers-in/"><img src="pr-1500-feat-garden-arrange-harvested-flowers-in/florist.jpg" width="320" alt="florist.jpg"></a>
 
 ## [#1527 fix(city): stop ?still=1 scenes redrawing nonstop in dev, unblock car meet tests](https://github.com/dpologdvinity/daydaze/pull/1527)
 

@@ -1,0 +1,3 @@
+Buy and place one freshwater aquarium. Choose fish, plants, rock or scanned driftwood and lighting; visiting the Uptown Aquarium unlocks additional freshwater species. Appearance is part of the validated home save so apartment guests see the owner's tank. The new driftwood's original Sketchfab archive and three runtime detail tiers are recorded.
+
+Closes [#1490](https://github.com/dpologdvinity/daydaze/issues/1490)
