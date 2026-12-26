@@ -1,0 +1,1 @@
+`MESHY_TANKS` is a constant `true`, so the painted water tower in `buildingGeometry` (about 100 lines) could never run: the Meshy tank in `MeshyStreet.tsx` is placed from `waterTowerSpots()`, which is unchanged. Found while raising coverage; this is the one uncovered block left in `realFacade.ts`. Building geometry is unchanged (the existing `realFacade` tests pass).

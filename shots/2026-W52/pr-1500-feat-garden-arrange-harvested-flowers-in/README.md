@@ -6,7 +6,7 @@ Merged 2026-12-26 02:29 UTC as `6ed120b`. [All weeks](../../../README.md)
 
 Issues: [#1489](https://github.com/dpologdvinity/daydaze/issues/1489)
 
-Previous: [#1527 fix(city): stop ?still=1 scenes redrawing nonstop in dev, unblock car meet tests](../../2026-W52/pr-1527-fix-city-stop-still-1-scenes-redrawing-n/README.md)
+Previous: [#1527 fix(city): stop ?still=1 scenes redrawing nonstop in dev, unblock car meet tests](../../2026-W52/pr-1527-fix-city-stop-still-1-scenes-redrawing-n/README.md) | Next: [#1523 refactor(city): remove the unreachable painted water tower](../../2026-W52/pr-1523-refactor-city-remove-the-unreachable-pai/README.md)
 
 ## What this PR did
 

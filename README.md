@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 109 |
+| [2026-W52](shots/2026-W52/) | 110 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1523 refactor(city): remove the unreachable painted water tower](https://github.com/dpologdvinity/daydaze/pull/1523)
+
+Merged 2026-12-26 03:16 UTC
+
+<a href="shots/2026-W52/pr-1523-refactor-city-remove-the-unreachable-pai/"><img src="shots/2026-W52/pr-1523-refactor-city-remove-the-unreachable-pai/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1500 feat(garden): arrange harvested flowers into home bouquets](https://github.com/dpologdvinity/daydaze/pull/1500)
 
@@ -67,9 +73,3 @@ Merged 2026-12-25 21:45 UTC
 Merged 2026-12-25 21:07 UTC
 
 <a href="shots/2026-W52/pr-1498-feat-photos-add-city-photography-assignm/"><img src="shots/2026-W52/pr-1498-feat-photos-add-city-photography-assignm/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>
-
-### [#1499 feat(city): add rooftop telescope and sky journal](https://github.com/dpologdvinity/daydaze/pull/1499)
-
-Merged 2026-12-25 18:32 UTC
-
-<a href="shots/2026-W52/pr-1499-feat-city-add-rooftop-telescope-and-sky/"><img src="shots/2026-W52/pr-1499-feat-city-add-rooftop-telescope-and-sky/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>

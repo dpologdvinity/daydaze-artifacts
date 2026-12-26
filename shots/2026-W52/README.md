@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1523 refactor(city): remove the unreachable painted water tower](https://github.com/dpologdvinity/daydaze/pull/1523)
+
+Merged 2026-12-26 03:16 UTC. [3 screenshots](pr-1523-refactor-city-remove-the-unreachable-pai/README.md)
+
+<a href="pr-1523-refactor-city-remove-the-unreachable-pai/"><img src="pr-1523-refactor-city-remove-the-unreachable-pai/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1500 feat(garden): arrange harvested flowers into home bouquets](https://github.com/dpologdvinity/daydaze/pull/1500)
 
 Merged 2026-12-26 02:29 UTC. [2 screenshots](pr-1500-feat-garden-arrange-harvested-flowers-in/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 02:18 UTC. [4 screenshots](pr-1527-fix-city-stop-still-1-scene
 
 Merged 2026-12-26 02:16 UTC. [6 screenshots](pr-1408-feat-crafting-assemble-and-keep-handmade/README.md)
 
-<a href="pr-1408-feat-crafting-assemble-and-keep-handmade/"><img src="pr-1408-feat-crafting-assemble-and-keep-handmade/apartment-cooking-high.jpg" alt="apartment-cooking-high.jpg"></a>
+<a href="pr-1408-feat-crafting-assemble-and-keep-handmade/"><img src="pr-1408-feat-crafting-assemble-and-keep-handmade/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>
 
 ## [#1508 feat(dev): show cold/flu infection reach and distances in dev panel](https://github.com/dpologdvinity/daydaze/pull/1508)
 
