@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 117 |
+| [2026-W52](shots/2026-W52/) | 118 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1495 feat(city): give NPCs daily routines and personal space](https://github.com/dpologdvinity/daydaze/pull/1495)
+
+Merged 2026-12-26 05:46 UTC
+
+<a href="shots/2026-W52/pr-1495-feat-city-give-npcs-daily-routines-and-p/"><img src="shots/2026-W52/pr-1495-feat-city-give-npcs-daily-routines-and-p/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1503 feat(museum): add ordered city field trails and exhibits](https://github.com/dpologdvinity/daydaze/pull/1503)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 03:16 UTC
 Merged 2026-12-26 02:29 UTC
 
 <a href="shots/2026-W52/pr-1500-feat-garden-arrange-harvested-flowers-in/"><img src="shots/2026-W52/pr-1500-feat-garden-arrange-harvested-flowers-in/florist.jpg" width="320" alt="florist.jpg"></a>
-
-### [#1527 fix(city): stop ?still=1 scenes redrawing nonstop in dev, unblock car meet tests](https://github.com/dpologdvinity/daydaze/pull/1527)
-
-Merged 2026-12-26 02:18 UTC
-
-<a href="shots/2026-W52/pr-1527-fix-city-stop-still-1-scenes-redrawing-n/"><img src="shots/2026-W52/pr-1527-fix-city-stop-still-1-scenes-redrawing-n/boxing-gym-door.jpg" width="320" alt="boxing-gym-door.jpg"></a>

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1495 feat(city): give NPCs daily routines and personal space](https://github.com/dpologdvinity/daydaze/pull/1495)
+
+Merged 2026-12-26 05:46 UTC. [6 screenshots](pr-1495-feat-city-give-npcs-daily-routines-and-p/README.md)
+
+<a href="pr-1495-feat-city-give-npcs-daily-routines-and-p/"><img src="pr-1495-feat-city-give-npcs-daily-routines-and-p/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1503 feat(museum): add ordered city field trails and exhibits](https://github.com/dpologdvinity/daydaze/pull/1503)
 
 Merged 2026-12-26 05:45 UTC. [1 screenshot](pr-1503-feat-museum-add-ordered-city-field-trail/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 05:38 UTC. [3 screenshots](pr-1538-feat-dev-add-audio-tab-net-
 
 Merged 2026-12-26 05:36 UTC. [6 screenshots](pr-1478-feat-assets-display-plated-home-cooking/README.md)
 
-<a href="pr-1478-feat-assets-display-plated-home-cooking/"><img src="pr-1478-feat-assets-display-plated-home-cooking/apartment-cooking-high.jpg" alt="apartment-cooking-high.jpg"></a>
+<a href="pr-1478-feat-assets-display-plated-home-cooking/"><img src="pr-1478-feat-assets-display-plated-home-cooking/apartment-cooking-high.jpg" width="320" alt="apartment-cooking-high.jpg"></a>
 
 ## [#1536 feat(dev): add scene type filters, solo, gizmo, texture info & edit ledger](https://github.com/dpologdvinity/daydaze/pull/1536)
 

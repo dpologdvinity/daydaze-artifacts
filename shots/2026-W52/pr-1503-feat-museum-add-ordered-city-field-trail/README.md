@@ -6,7 +6,7 @@ Merged 2026-12-26 05:45 UTC as `7036e71`. [All weeks](../../../README.md)
 
 Issues: [#1491](https://github.com/dpologdvinity/daydaze/issues/1491)
 
-Previous: [#1538 feat(dev): add Audio tab, Net filter, Player extras, CommandPalette & opacity](../../2026-W52/pr-1538-feat-dev-add-audio-tab-net-filter-player/README.md)
+Previous: [#1538 feat(dev): add Audio tab, Net filter, Player extras, CommandPalette & opacity](../../2026-W52/pr-1538-feat-dev-add-audio-tab-net-filter-player/README.md) | Next: [#1495 feat(city): give NPCs daily routines and personal space](../../2026-W52/pr-1495-feat-city-give-npcs-daily-routines-and-p/README.md)
 
 ## What this PR did
 
