@@ -6,7 +6,7 @@ Merged 2026-12-26 11:19 UTC as `8bd41ac`. [All weeks](../../../README.md)
 
 Issues: [#1525](https://github.com/dpologdvinity/daydaze/issues/1525)
 
-Previous: [#1550 fix(save): reconcile concurrent farm and garden harvests with receipts](../../2026-W52/pr-1550-fix-save-reconcile-concurrent-farm-and-g/README.md)
+Previous: [#1550 fix(save): reconcile concurrent farm and garden harvests with receipts](../../2026-W52/pr-1550-fix-save-reconcile-concurrent-farm-and-g/README.md) | Next: [#1459 feat(assets): diversify named city collectibles](../../2026-W52/pr-1459-feat-assets-diversify-named-city-collect/README.md)
 
 ## What this PR did
 

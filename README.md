@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 126 |
+| [2026-W52](shots/2026-W52/) | 127 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1459 feat(assets): diversify named city collectibles](https://github.com/dpologdvinity/daydaze/pull/1459)
+
+Merged 2026-12-26 12:05 UTC
+
+<a href="shots/2026-W52/pr-1459-feat-assets-diversify-named-city-collect/"><img src="shots/2026-W52/pr-1459-feat-assets-diversify-named-city-collect/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1548 test(client): import a GLB with an embedded texture in the character lab](https://github.com/dpologdvinity/daydaze/pull/1548)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 06:11 UTC
 Merged 2026-12-26 05:46 UTC
 
 <a href="shots/2026-W52/pr-1495-feat-city-give-npcs-daily-routines-and-p/"><img src="shots/2026-W52/pr-1495-feat-city-give-npcs-daily-routines-and-p/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1503 feat(museum): add ordered city field trails and exhibits](https://github.com/dpologdvinity/daydaze/pull/1503)
-
-Merged 2026-12-26 05:45 UTC
-
-<a href="shots/2026-W52/pr-1503-feat-museum-add-ordered-city-field-trail/"><img src="shots/2026-W52/pr-1503-feat-museum-add-ordered-city-field-trail/museum.jpg" width="320" alt="museum.jpg"></a>

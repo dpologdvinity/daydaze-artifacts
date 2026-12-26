@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1459 feat(assets): diversify named city collectibles](https://github.com/dpologdvinity/daydaze/pull/1459)
+
+Merged 2026-12-26 12:05 UTC. [6 screenshots](pr-1459-feat-assets-diversify-named-city-collect/README.md)
+
+<a href="pr-1459-feat-assets-diversify-named-city-collect/"><img src="pr-1459-feat-assets-diversify-named-city-collect/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1548 test(client): import a GLB with an embedded texture in the character lab](https://github.com/dpologdvinity/daydaze/pull/1548)
 
 Merged 2026-12-26 11:19 UTC. [3 screenshots](pr-1548-test-client-import-a-glb-with-an-embedde/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 10:03 UTC. [2 screenshots](pr-1550-fix-save-reconcile-concurre
 
 Merged 2026-12-26 09:15 UTC. [5 screenshots](pr-1539-feat-city-let-venue-staff-room-crowds-an/README.md)
 
-<a href="pr-1539-feat-city-let-venue-staff-room-crowds-an/"><img src="pr-1539-feat-city-let-venue-staff-room-crowds-an/city-boardwalk-crowd.jpg" alt="city-boardwalk-crowd.jpg"></a>
+<a href="pr-1539-feat-city-let-venue-staff-room-crowds-an/"><img src="pr-1539-feat-city-let-venue-staff-room-crowds-an/city-boardwalk-crowd.jpg" width="320" alt="city-boardwalk-crowd.jpg"></a>
 
 ## [#1541 fix(ui): use kit Button in car meet panel](https://github.com/dpologdvinity/daydaze/pull/1541)
 
