@@ -6,7 +6,7 @@ Merged 2026-12-26 00:48 UTC as `86b70ff`. [All weeks](../../../README.md)
 
 Issues: [#269](https://github.com/dpologdvinity/daydaze/issues/269), [#1371](https://github.com/dpologdvinity/daydaze/issues/1371), [#1453](https://github.com/dpologdvinity/daydaze/issues/1453)
 
-Previous: [#1502 feat(home): restore a thrift antique for apartment decor](../../2026-W52/pr-1502-feat-home-restore-a-thrift-antique-for-a/README.md)
+Previous: [#1502 feat(home): restore a thrift antique for apartment decor](../../2026-W52/pr-1502-feat-home-restore-a-thrift-antique-for-a/README.md) | Next: [#1508 feat(dev): show cold/flu infection reach and distances in dev panel](../../2026-W52/pr-1508-feat-dev-show-cold-flu-infection-reach-a/README.md)
 
 ## What this PR did
 

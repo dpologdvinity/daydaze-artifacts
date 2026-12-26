@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1508 feat(dev): show cold/flu infection reach and distances in dev panel](https://github.com/dpologdvinity/daydaze/pull/1508)
+
+Merged 2026-12-26 02:03 UTC. [1 screenshot](pr-1508-feat-dev-show-cold-flu-infection-reach-a/README.md)
+
+<a href="pr-1508-feat-dev-show-cold-flu-infection-reach-a/"><img src="pr-1508-feat-dev-show-cold-flu-infection-reach-a/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1473 feat(assets): add detailed mature farm crops](https://github.com/dpologdvinity/daydaze/pull/1473)
 
 Merged 2026-12-26 00:48 UTC. [6 screenshots](pr-1473-feat-assets-add-detailed-mature-farm-cro/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 00:04 UTC. [6 screenshots](pr-1502-feat-home-restore-a-thrift-
 
 Merged 2026-12-25 22:08 UTC. [18 screenshots](pr-1512-fix-avatar-keep-hair-glbs-under-the-work/README.md)
 
-<a href="pr-1512-fix-avatar-keep-hair-glbs-under-the-work/"><img src="pr-1512-fix-avatar-keep-hair-glbs-under-the-work/hair-blunt-bob-near-both-bodies.jpg" alt="hair-blunt-bob-near-both-bodies.jpg"></a>
+<a href="pr-1512-fix-avatar-keep-hair-glbs-under-the-work/"><img src="pr-1512-fix-avatar-keep-hair-glbs-under-the-work/hair-blunt-bob-near-both-bodies.jpg" width="320" alt="hair-blunt-bob-near-both-bodies.jpg"></a>
 
 ## [#1507 feat(audio): match sneeze and cough SFX to female/male characters](https://github.com/dpologdvinity/daydaze/pull/1507)
 
