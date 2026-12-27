@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 133 |
+| [2026-W52](shots/2026-W52/) | 134 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1609 feat(city): make the storm event look like a thunderstorm](https://github.com/dpologdvinity/daydaze/pull/1609)
+
+Merged 2026-12-27 22:16 UTC
+
+<a href="shots/2026-W52/pr-1609-feat-city-make-the-storm-event-look-like/"><img src="shots/2026-W52/pr-1609-feat-city-make-the-storm-event-look-like/city-storm.jpg" width="320" alt="city-storm.jpg"></a>
 
 ### [#1608 fix(avatar): bring far twins of locs, box braids and braided crown curls within far-hair budget](https://github.com/dpologdvinity/daydaze/pull/1608)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 11:19 UTC
 Merged 2026-12-26 10:03 UTC
 
 <a href="shots/2026-W52/pr-1550-fix-save-reconcile-concurrent-farm-and-g/"><img src="shots/2026-W52/pr-1550-fix-save-reconcile-concurrent-farm-and-g/menu-ladders.jpg" width="320" alt="menu-ladders.jpg"></a>
-
-### [#1539 feat(city): let venue staff, room crowds and queues catch, sneeze and cough colds](https://github.com/dpologdvinity/daydaze/pull/1539)
-
-Merged 2026-12-26 09:15 UTC
-
-<a href="shots/2026-W52/pr-1539-feat-city-let-venue-staff-room-crowds-an/"><img src="shots/2026-W52/pr-1539-feat-city-let-venue-staff-room-crowds-an/city-boardwalk-crowd.jpg" width="320" alt="city-boardwalk-crowd.jpg"></a>

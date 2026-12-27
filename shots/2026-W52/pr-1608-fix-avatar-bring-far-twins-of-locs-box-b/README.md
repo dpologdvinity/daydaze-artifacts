@@ -6,7 +6,7 @@ Merged 2026-12-27 22:15 UTC as `692db0f`. [All weeks](../../../README.md)
 
 Issues: [#1167](https://github.com/dpologdvinity/daydaze/issues/1167)
 
-Previous: [#1613 feat(city): add upcoming rotating car meet schedule board](../../2026-W52/pr-1613-feat-city-add-upcoming-rotating-car-meet/README.md)
+Previous: [#1613 feat(city): add upcoming rotating car meet schedule board](../../2026-W52/pr-1613-feat-city-add-upcoming-rotating-car-meet/README.md) | Next: [#1609 feat(city): make the storm event look like a thunderstorm](../../2026-W52/pr-1609-feat-city-make-the-storm-event-look-like/README.md)
 
 ## What this PR did
 

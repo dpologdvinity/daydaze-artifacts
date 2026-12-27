@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1609 feat(city): make the storm event look like a thunderstorm](https://github.com/dpologdvinity/daydaze/pull/1609)
+
+Merged 2026-12-27 22:16 UTC. [2 screenshots](pr-1609-feat-city-make-the-storm-event-look-like/README.md)
+
+<a href="pr-1609-feat-city-make-the-storm-event-look-like/"><img src="pr-1609-feat-city-make-the-storm-event-look-like/city-storm.jpg" alt="city-storm.jpg"></a>
+
 ## [#1608 fix(avatar): bring far twins of locs, box braids and braided crown curls within far-hair budget](https://github.com/dpologdvinity/daydaze/pull/1608)
 
 Merged 2026-12-27 22:15 UTC. [6 screenshots](pr-1608-fix-avatar-bring-far-twins-of-locs-box-b/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-27 21:50 UTC. [1 screenshot](pr-1613-feat-city-add-upcoming-rotat
 
 Merged 2026-12-27 21:40 UTC. [3 screenshots](pr-1614-feat-garden-display-arranged-bouquets-in/README.md)
 
-<a href="pr-1614-feat-garden-display-arranged-bouquets-in/"><img src="pr-1614-feat-garden-display-arranged-bouquets-in/apartment-photos.jpg" alt="apartment-photos.jpg"></a>
+<a href="pr-1614-feat-garden-display-arranged-bouquets-in/"><img src="pr-1614-feat-garden-display-arranged-bouquets-in/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>
 
 ## [#1610 perf(city): disable transmission pass on instanced city props](https://github.com/dpologdvinity/daydaze/pull/1610)
 
