@@ -6,7 +6,7 @@ Merged 2026-12-27 21:50 UTC as `e3b96ee`. [All weeks](../../../README.md)
 
 Issues: [#1492](https://github.com/dpologdvinity/daydaze/issues/1492)
 
-Previous: [#1614 feat(garden): display arranged bouquets in placed apartment vases](../../2026-W52/pr-1614-feat-garden-display-arranged-bouquets-in/README.md)
+Previous: [#1614 feat(garden): display arranged bouquets in placed apartment vases](../../2026-W52/pr-1614-feat-garden-display-arranged-bouquets-in/README.md) | Next: [#1608 fix(avatar): bring far twins of locs, box braids and braided crown curls within far-hair budget](../../2026-W52/pr-1608-fix-avatar-bring-far-twins-of-locs-box-b/README.md)
 
 ## What this PR did
 

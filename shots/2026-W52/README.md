@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1608 fix(avatar): bring far twins of locs, box braids and braided crown curls within far-hair budget](https://github.com/dpologdvinity/daydaze/pull/1608)
+
+Merged 2026-12-27 22:15 UTC. [6 screenshots](pr-1608-fix-avatar-bring-far-twins-of-locs-box-b/README.md)
+
+<a href="pr-1608-fix-avatar-bring-far-twins-of-locs-box-b/"><img src="pr-1608-fix-avatar-bring-far-twins-of-locs-box-b/hair-close-men-back.jpg" alt="hair-close-men-back.jpg"></a>
+
 ## [#1613 feat(city): add upcoming rotating car meet schedule board](https://github.com/dpologdvinity/daydaze/pull/1613)
 
 Merged 2026-12-27 21:50 UTC. [1 screenshot](pr-1613-feat-city-add-upcoming-rotating-car-meet/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-27 21:40 UTC. [3 screenshots](pr-1614-feat-garden-display-arrange
 
 Merged 2026-12-27 21:30 UTC. [1 screenshot](pr-1610-perf-city-disable-transmission-pass-on-i/README.md)
 
-<a href="pr-1610-perf-city-disable-transmission-pass-on-i/"><img src="pr-1610-perf-city-disable-transmission-pass-on-i/street-food-vietnam.jpg" alt="street-food-vietnam.jpg"></a>
+<a href="pr-1610-perf-city-disable-transmission-pass-on-i/"><img src="pr-1610-perf-city-disable-transmission-pass-on-i/street-food-vietnam.jpg" width="320" alt="street-food-vietnam.jpg"></a>
 
 ## [#1603 feat(rooms): show event-night decor inside walk-in venues](https://github.com/dpologdvinity/daydaze/pull/1603)
 

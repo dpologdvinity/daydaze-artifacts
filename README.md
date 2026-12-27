@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 132 |
+| [2026-W52](shots/2026-W52/) | 133 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1608 fix(avatar): bring far twins of locs, box braids and braided crown curls within far-hair budget](https://github.com/dpologdvinity/daydaze/pull/1608)
+
+Merged 2026-12-27 22:15 UTC
+
+<a href="shots/2026-W52/pr-1608-fix-avatar-bring-far-twins-of-locs-box-b/"><img src="shots/2026-W52/pr-1608-fix-avatar-bring-far-twins-of-locs-box-b/hair-close-men-back.jpg" width="320" alt="hair-close-men-back.jpg"></a>
 
 ### [#1613 feat(city): add upcoming rotating car meet schedule board](https://github.com/dpologdvinity/daydaze/pull/1613)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 10:03 UTC
 Merged 2026-12-26 09:15 UTC
 
 <a href="shots/2026-W52/pr-1539-feat-city-let-venue-staff-room-crowds-an/"><img src="shots/2026-W52/pr-1539-feat-city-let-venue-staff-room-crowds-an/city-boardwalk-crowd.jpg" width="320" alt="city-boardwalk-crowd.jpg"></a>
-
-### [#1541 fix(ui): use kit Button in car meet panel](https://github.com/dpologdvinity/daydaze/pull/1541)
-
-Merged 2026-12-26 09:13 UTC
-
-<a href="shots/2026-W52/pr-1541-fix-ui-use-kit-button-in-car-meet-panel/"><img src="shots/2026-W52/pr-1541-fix-ui-use-kit-button-in-car-meet-panel/city-day.jpg" width="320" alt="city-day.jpg"></a>
