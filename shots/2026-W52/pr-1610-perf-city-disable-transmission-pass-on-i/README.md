@@ -6,7 +6,7 @@ Merged 2026-12-27 21:30 UTC as `36c4146`. [All weeks](../../../README.md)
 
 Issues: [#1432](https://github.com/dpologdvinity/daydaze/issues/1432)
 
-Previous: [#1603 feat(rooms): show event-night decor inside walk-in venues](../../2026-W52/pr-1603-feat-rooms-show-event-night-decor-inside/README.md)
+Previous: [#1603 feat(rooms): show event-night decor inside walk-in venues](../../2026-W52/pr-1603-feat-rooms-show-event-night-decor-inside/README.md) | Next: [#1614 feat(garden): display arranged bouquets in placed apartment vases](../../2026-W52/pr-1614-feat-garden-display-arranged-bouquets-in/README.md)
 
 ## What this PR did
 

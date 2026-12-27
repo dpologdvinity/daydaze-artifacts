@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1614 feat(garden): display arranged bouquets in placed apartment vases](https://github.com/dpologdvinity/daydaze/pull/1614)
+
+Merged 2026-12-27 21:40 UTC. [3 screenshots](pr-1614-feat-garden-display-arranged-bouquets-in/README.md)
+
+<a href="pr-1614-feat-garden-display-arranged-bouquets-in/"><img src="pr-1614-feat-garden-display-arranged-bouquets-in/apartment-photos.jpg" alt="apartment-photos.jpg"></a>
+
 ## [#1610 perf(city): disable transmission pass on instanced city props](https://github.com/dpologdvinity/daydaze/pull/1610)
 
 Merged 2026-12-27 21:30 UTC. [1 screenshot](pr-1610-perf-city-disable-transmission-pass-on-i/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-27 21:30 UTC. [4 screenshots](pr-1603-feat-rooms-show-event-night
 
 Merged 2026-12-26 18:04 UTC. [1 screenshot](pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/README.md)
 
-<a href="pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/"><img src="pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/"><img src="pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1459 feat(assets): diversify named city collectibles](https://github.com/dpologdvinity/daydaze/pull/1459)
 
