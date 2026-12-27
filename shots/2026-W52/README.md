@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1610 perf(city): disable transmission pass on instanced city props](https://github.com/dpologdvinity/daydaze/pull/1610)
+
+Merged 2026-12-27 21:30 UTC. [1 screenshot](pr-1610-perf-city-disable-transmission-pass-on-i/README.md)
+
+<a href="pr-1610-perf-city-disable-transmission-pass-on-i/"><img src="pr-1610-perf-city-disable-transmission-pass-on-i/street-food-vietnam.jpg" alt="street-food-vietnam.jpg"></a>
+
 ## [#1544 fix(wanted): re-dispatch a foot officer stalled on an obstacle](https://github.com/dpologdvinity/daydaze/pull/1544)
 
 Merged 2026-12-26 18:04 UTC. [1 screenshot](pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 12:05 UTC. [6 screenshots](pr-1459-feat-assets-diversify-named
 
 Merged 2026-12-26 11:19 UTC. [3 screenshots](pr-1548-test-client-import-a-glb-with-an-embedde/README.md)
 
-<a href="pr-1548-test-client-import-a-glb-with-an-embedde/"><img src="pr-1548-test-client-import-a-glb-with-an-embedde/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1548-test-client-import-a-glb-with-an-embedde/"><img src="pr-1548-test-client-import-a-glb-with-an-embedde/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1550 fix(save): reconcile concurrent farm and garden harvests with receipts](https://github.com/dpologdvinity/daydaze/pull/1550)
 

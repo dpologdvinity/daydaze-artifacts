@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 128 |
+| [2026-W52](shots/2026-W52/) | 129 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1610 perf(city): disable transmission pass on instanced city props](https://github.com/dpologdvinity/daydaze/pull/1610)
+
+Merged 2026-12-27 21:30 UTC
+
+<a href="shots/2026-W52/pr-1610-perf-city-disable-transmission-pass-on-i/"><img src="shots/2026-W52/pr-1610-perf-city-disable-transmission-pass-on-i/street-food-vietnam.jpg" width="320" alt="street-food-vietnam.jpg"></a>
 
 ### [#1544 fix(wanted): re-dispatch a foot officer stalled on an obstacle](https://github.com/dpologdvinity/daydaze/pull/1544)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 06:48 UTC
 Merged 2026-12-26 06:34 UTC
 
 <a href="shots/2026-W52/pr-1534-feat-dev-add-render-diagnostics-sparklin/"><img src="shots/2026-W52/pr-1534-feat-dev-add-render-diagnostics-sparklin/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1535 feat(dev): add go history, bookmarks, share URL, timescale & schedule controls](https://github.com/dpologdvinity/daydaze/pull/1535)
-
-Merged 2026-12-26 06:11 UTC
-
-<a href="shots/2026-W52/pr-1535-feat-dev-add-go-history-bookmarks-share/"><img src="shots/2026-W52/pr-1535-feat-dev-add-go-history-bookmarks-share/city-day.jpg" width="320" alt="city-day.jpg"></a>
