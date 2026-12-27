@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 129 |
+| [2026-W52](shots/2026-W52/) | 130 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
@@ -19,6 +19,12 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 Merged 2026-12-27 21:30 UTC
 
 <a href="shots/2026-W52/pr-1610-perf-city-disable-transmission-pass-on-i/"><img src="shots/2026-W52/pr-1610-perf-city-disable-transmission-pass-on-i/street-food-vietnam.jpg" width="320" alt="street-food-vietnam.jpg"></a>
+
+### [#1603 feat(rooms): show event-night decor inside walk-in venues](https://github.com/dpologdvinity/daydaze/pull/1603)
+
+Merged 2026-12-27 21:30 UTC
+
+<a href="shots/2026-W52/pr-1603-feat-rooms-show-event-night-decor-inside/"><img src="shots/2026-W52/pr-1603-feat-rooms-show-event-night-decor-inside/room-city-quality-low-time-23-30-night-jpop-night-at-333-5-50-3-cam-331-1-8-50-3-336-1-2-50-3.jpg" width="320" alt="room-city-quality-low-time-23-30-night-jpop-night-at-333-5-50-3-cam-331-1-8-50-3-336-1-2-50-3.jpg"></a>
 
 ### [#1544 fix(wanted): re-dispatch a foot officer stalled on an obstacle](https://github.com/dpologdvinity/daydaze/pull/1544)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 07:33 UTC
 Merged 2026-12-26 06:48 UTC
 
 <a href="shots/2026-W52/pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/"><img src="shots/2026-W52/pr-1532-feat-ui-add-close-hide-x-buttons-to-scre/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1534 feat(dev): add render diagnostics, sparkline, fog, shadows & DPR controls](https://github.com/dpologdvinity/daydaze/pull/1534)
-
-Merged 2026-12-26 06:34 UTC
-
-<a href="shots/2026-W52/pr-1534-feat-dev-add-render-diagnostics-sparklin/"><img src="shots/2026-W52/pr-1534-feat-dev-add-render-diagnostics-sparklin/city-day.jpg" width="320" alt="city-day.jpg"></a>

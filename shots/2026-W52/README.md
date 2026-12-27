@@ -8,6 +8,12 @@ Merged 2026-12-27 21:30 UTC. [1 screenshot](pr-1610-perf-city-disable-transmissi
 
 <a href="pr-1610-perf-city-disable-transmission-pass-on-i/"><img src="pr-1610-perf-city-disable-transmission-pass-on-i/street-food-vietnam.jpg" alt="street-food-vietnam.jpg"></a>
 
+## [#1603 feat(rooms): show event-night decor inside walk-in venues](https://github.com/dpologdvinity/daydaze/pull/1603)
+
+Merged 2026-12-27 21:30 UTC. [4 screenshots](pr-1603-feat-rooms-show-event-night-decor-inside/README.md)
+
+<a href="pr-1603-feat-rooms-show-event-night-decor-inside/"><img src="pr-1603-feat-rooms-show-event-night-decor-inside/room-city-quality-low-time-23-30-night-jpop-night-at-333-5-50-3-cam-331-1-8-50-3-336-1-2-50-3.jpg" alt="room-city-quality-low-time-23-30-night-jpop-night-at-333-5-50-3-cam-331-1-8-50-3-336-1-2-50-3.jpg"></a>
+
 ## [#1544 fix(wanted): re-dispatch a foot officer stalled on an obstacle](https://github.com/dpologdvinity/daydaze/pull/1544)
 
 Merged 2026-12-26 18:04 UTC. [1 screenshot](pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-26 18:04 UTC. [1 screenshot](pr-1544-fix-wanted-re-dispatch-a-foo
 
 Merged 2026-12-26 12:05 UTC. [6 screenshots](pr-1459-feat-assets-diversify-named-city-collect/README.md)
 
-<a href="pr-1459-feat-assets-diversify-named-city-collect/"><img src="pr-1459-feat-assets-diversify-named-city-collect/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1459-feat-assets-diversify-named-city-collect/"><img src="pr-1459-feat-assets-diversify-named-city-collect/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1548 test(client): import a GLB with an embedded texture in the character lab](https://github.com/dpologdvinity/daydaze/pull/1548)
 

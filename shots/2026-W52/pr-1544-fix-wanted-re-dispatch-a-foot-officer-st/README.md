@@ -6,7 +6,7 @@ Merged 2026-12-26 18:04 UTC as `2e928a0`. [All weeks](../../../README.md)
 
 Issues: [#1519](https://github.com/dpologdvinity/daydaze/issues/1519)
 
-Previous: [#1459 feat(assets): diversify named city collectibles](../../2026-W52/pr-1459-feat-assets-diversify-named-city-collect/README.md) | Next: [#1610 perf(city): disable transmission pass on instanced city props](../../2026-W52/pr-1610-perf-city-disable-transmission-pass-on-i/README.md)
+Previous: [#1459 feat(assets): diversify named city collectibles](../../2026-W52/pr-1459-feat-assets-diversify-named-city-collect/README.md) | Next: [#1603 feat(rooms): show event-night decor inside walk-in venues](../../2026-W52/pr-1603-feat-rooms-show-event-night-decor-inside/README.md)
 
 ## What this PR did
 
