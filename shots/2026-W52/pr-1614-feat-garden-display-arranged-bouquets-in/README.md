@@ -6,7 +6,7 @@ Merged 2026-12-27 21:40 UTC as `22289ec`. [All weeks](../../../README.md)
 
 Issues: [#1489](https://github.com/dpologdvinity/daydaze/issues/1489)
 
-Previous: [#1610 perf(city): disable transmission pass on instanced city props](../../2026-W52/pr-1610-perf-city-disable-transmission-pass-on-i/README.md)
+Previous: [#1610 perf(city): disable transmission pass on instanced city props](../../2026-W52/pr-1610-perf-city-disable-transmission-pass-on-i/README.md) | Next: [#1613 feat(city): add upcoming rotating car meet schedule board](../../2026-W52/pr-1613-feat-city-add-upcoming-rotating-car-meet/README.md)
 
 ## What this PR did
 

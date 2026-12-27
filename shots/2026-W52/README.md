@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1613 feat(city): add upcoming rotating car meet schedule board](https://github.com/dpologdvinity/daydaze/pull/1613)
+
+Merged 2026-12-27 21:50 UTC. [1 screenshot](pr-1613-feat-city-add-upcoming-rotating-car-meet/README.md)
+
+<a href="pr-1613-feat-city-add-upcoming-rotating-car-meet/"><img src="pr-1613-feat-city-add-upcoming-rotating-car-meet/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1614 feat(garden): display arranged bouquets in placed apartment vases](https://github.com/dpologdvinity/daydaze/pull/1614)
 
 Merged 2026-12-27 21:40 UTC. [3 screenshots](pr-1614-feat-garden-display-arranged-bouquets-in/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-27 21:30 UTC. [1 screenshot](pr-1610-perf-city-disable-transmissi
 
 Merged 2026-12-27 21:30 UTC. [4 screenshots](pr-1603-feat-rooms-show-event-night-decor-inside/README.md)
 
-<a href="pr-1603-feat-rooms-show-event-night-decor-inside/"><img src="pr-1603-feat-rooms-show-event-night-decor-inside/room-city-quality-low-time-23-30-night-jpop-night-at-333-5-50-3-cam-331-1-8-50-3-336-1-2-50-3.jpg" alt="room-city-quality-low-time-23-30-night-jpop-night-at-333-5-50-3-cam-331-1-8-50-3-336-1-2-50-3.jpg"></a>
+<a href="pr-1603-feat-rooms-show-event-night-decor-inside/"><img src="pr-1603-feat-rooms-show-event-night-decor-inside/room-city-quality-low-time-23-30-night-jpop-night-at-333-5-50-3-cam-331-1-8-50-3-336-1-2-50-3.jpg" width="320" alt="room-city-quality-low-time-23-30-night-jpop-night-at-333-5-50-3-cam-331-1-8-50-3-336-1-2-50-3.jpg"></a>
 
 ## [#1544 fix(wanted): re-dispatch a foot officer stalled on an obstacle](https://github.com/dpologdvinity/daydaze/pull/1544)
 
