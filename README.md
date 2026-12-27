@@ -8,11 +8,17 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W52](shots/2026-W52/) | 134 |
+| [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1617 feat(city): register Little Manila plaza spec, luminaire, and bandstand](https://github.com/dpologdvinity/daydaze/pull/1617)
+
+Merged 2026-12-27 22:32 UTC
+
+<a href="shots/2026-W52/pr-1617-feat-city-register-little-manila-plaza-s/"><img src="shots/2026-W52/pr-1617-feat-city-register-little-manila-plaza-s/room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg" width="320" alt="room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg"></a>
 
 ### [#1609 feat(city): make the storm event look like a thunderstorm](https://github.com/dpologdvinity/daydaze/pull/1609)
 
@@ -67,9 +73,3 @@ Merged 2026-12-26 12:05 UTC
 Merged 2026-12-26 11:19 UTC
 
 <a href="shots/2026-W52/pr-1548-test-client-import-a-glb-with-an-embedde/"><img src="shots/2026-W52/pr-1548-test-client-import-a-glb-with-an-embedde/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1550 fix(save): reconcile concurrent farm and garden harvests with receipts](https://github.com/dpologdvinity/daydaze/pull/1550)
-
-Merged 2026-12-26 10:03 UTC
-
-<a href="shots/2026-W52/pr-1550-fix-save-reconcile-concurrent-farm-and-g/"><img src="shots/2026-W52/pr-1550-fix-save-reconcile-concurrent-farm-and-g/menu-ladders.jpg" width="320" alt="menu-ladders.jpg"></a>

@@ -6,7 +6,7 @@ Merged 2026-12-27 22:16 UTC as `6b0a688`. [All weeks](../../../README.md)
 
 Issues: [#1019](https://github.com/dpologdvinity/daydaze/issues/1019)
 
-Previous: [#1608 fix(avatar): bring far twins of locs, box braids and braided crown curls within far-hair budget](../../2026-W52/pr-1608-fix-avatar-bring-far-twins-of-locs-box-b/README.md)
+Previous: [#1608 fix(avatar): bring far twins of locs, box braids and braided crown curls within far-hair budget](../../2026-W52/pr-1608-fix-avatar-bring-far-twins-of-locs-box-b/README.md) | Next: [#1617 feat(city): register Little Manila plaza spec, luminaire, and bandstand](../../2026-W52/pr-1617-feat-city-register-little-manila-plaza-s/README.md)
 
 ## What this PR did
 

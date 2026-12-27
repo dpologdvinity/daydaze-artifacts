@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1617 feat(city): register Little Manila plaza spec, luminaire, and bandstand](https://github.com/dpologdvinity/daydaze/pull/1617)
+
+Merged 2026-12-27 22:32 UTC. [2 screenshots](pr-1617-feat-city-register-little-manila-plaza-s/README.md)
+
+<a href="pr-1617-feat-city-register-little-manila-plaza-s/"><img src="pr-1617-feat-city-register-little-manila-plaza-s/room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg" alt="room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg"></a>
+
 ## [#1609 feat(city): make the storm event look like a thunderstorm](https://github.com/dpologdvinity/daydaze/pull/1609)
 
 Merged 2026-12-27 22:16 UTC. [2 screenshots](pr-1609-feat-city-make-the-storm-event-look-like/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-27 22:15 UTC. [6 screenshots](pr-1608-fix-avatar-bring-far-twins-
 
 Merged 2026-12-27 21:50 UTC. [1 screenshot](pr-1613-feat-city-add-upcoming-rotating-car-meet/README.md)
 
-<a href="pr-1613-feat-city-add-upcoming-rotating-car-meet/"><img src="pr-1613-feat-city-add-upcoming-rotating-car-meet/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1613-feat-city-add-upcoming-rotating-car-meet/"><img src="pr-1613-feat-city-add-upcoming-rotating-car-meet/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1614 feat(garden): display arranged bouquets in placed apartment vases](https://github.com/dpologdvinity/daydaze/pull/1614)
 
