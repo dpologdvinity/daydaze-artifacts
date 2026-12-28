@@ -8,11 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
+| [2026-W53](shots/2026-W53/) | 1 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1616 fix(avatar): improve tall boot clearance under existing garments](https://github.com/dpologdvinity/daydaze/pull/1616)
+
+Merged 2026-12-28 01:23 UTC
+
+<a href="shots/2026-W53/pr-1616-fix-avatar-improve-tall-boot-clearance-u/"><img src="shots/2026-W53/pr-1616-fix-avatar-improve-tall-boot-clearance-u/doll-bottoms-men.jpg" width="320" alt="doll-bottoms-men.jpg"></a>
 
 ### [#1617 feat(city): register Little Manila plaza spec, luminaire, and bandstand](https://github.com/dpologdvinity/daydaze/pull/1617)
 
@@ -67,9 +74,3 @@ Merged 2026-12-26 18:04 UTC
 Merged 2026-12-26 12:05 UTC
 
 <a href="shots/2026-W52/pr-1459-feat-assets-diversify-named-city-collect/"><img src="shots/2026-W52/pr-1459-feat-assets-diversify-named-city-collect/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1548 test(client): import a GLB with an embedded texture in the character lab](https://github.com/dpologdvinity/daydaze/pull/1548)
-
-Merged 2026-12-26 11:19 UTC
-
-<a href="shots/2026-W52/pr-1548-test-client-import-a-glb-with-an-embedde/"><img src="shots/2026-W52/pr-1548-test-client-import-a-glb-with-an-embedde/city-day.jpg" width="320" alt="city-day.jpg"></a>

@@ -6,7 +6,7 @@ Merged 2026-12-27 22:32 UTC as `65b7099`. [All weeks](../../../README.md)
 
 Issues: [#1024](https://github.com/dpologdvinity/daydaze/issues/1024)
 
-Previous: [#1609 feat(city): make the storm event look like a thunderstorm](../../2026-W52/pr-1609-feat-city-make-the-storm-event-look-like/README.md)
+Previous: [#1609 feat(city): make the storm event look like a thunderstorm](../../2026-W52/pr-1609-feat-city-make-the-storm-event-look-like/README.md) | Next: [#1616 fix(avatar): improve tall boot clearance under existing garments](../../2026-W53/pr-1616-fix-avatar-improve-tall-boot-clearance-u/README.md)
 
 ## What this PR did
 
