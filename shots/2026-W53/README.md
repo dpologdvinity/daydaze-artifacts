@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1661 feat(art): add Meshy decor to Haunted House](https://github.com/dpologdvinity/daydaze/pull/1661)
+
+Merged 2026-12-28 09:25 UTC. [3 screenshots](pr-1661-feat-art-add-meshy-decor-to-haunted-hous/README.md)
+
+<a href="pr-1661-feat-art-add-meshy-decor-to-haunted-hous/"><img src="pr-1661-feat-art-add-meshy-decor-to-haunted-hous/haunted-clock.jpg" alt="haunted-clock.jpg"></a>
+
 ## [#1644 fix(avatar): keep natural lashes as before, release them, make bold, puppy and dark edge distinct](https://github.com/dpologdvinity/daydaze/pull/1644)
 
 Merged 2026-12-28 08:38 UTC. [4 screenshots](pr-1644-fix-avatar-keep-natural-lashes-as-before/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 08:12 UTC. [2 screenshots](pr-1647-feat-ui-refine-photo-booth-
 
 Merged 2026-12-28 08:12 UTC. [1 screenshot](pr-1654-feat-farm-add-farmhand-npc-with-handwrit/README.md)
 
-<a href="pr-1654-feat-farm-add-farmhand-npc-with-handwrit/"><img src="pr-1654-feat-farm-add-farmhand-npc-with-handwrit/room-farm.jpg" alt="room-farm.jpg"></a>
+<a href="pr-1654-feat-farm-add-farmhand-npc-with-handwrit/"><img src="pr-1654-feat-farm-add-farmhand-npc-with-handwrit/room-farm.jpg" width="320" alt="room-farm.jpg"></a>
 
 ## [#1625 fix(avatar): rebuild slick-pony with full source geometry and matching root cap](https://github.com/dpologdvinity/daydaze/pull/1625)
 

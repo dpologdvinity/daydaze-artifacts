@@ -6,7 +6,7 @@ Merged 2026-12-28 08:38 UTC as `533c23f`. [All weeks](../../../README.md)
 
 Issues: [#1642](https://github.com/dpologdvinity/daydaze/issues/1642)
 
-Previous: [#1647 feat(ui): refine photo booth session edge cases and visual details](../../2026-W53/pr-1647-feat-ui-refine-photo-booth-session-edge/README.md)
+Previous: [#1647 feat(ui): refine photo booth session edge cases and visual details](../../2026-W53/pr-1647-feat-ui-refine-photo-booth-session-edge/README.md) | Next: [#1661 feat(art): add Meshy decor to Haunted House](../../2026-W53/pr-1661-feat-art-add-meshy-decor-to-haunted-hous/README.md)
 
 ## What this PR did
 
