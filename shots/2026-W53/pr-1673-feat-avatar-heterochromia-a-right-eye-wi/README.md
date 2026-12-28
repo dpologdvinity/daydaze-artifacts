@@ -6,7 +6,7 @@ Merged 2026-12-28 18:07 UTC as `9ec04ba`. [All weeks](../../../README.md)
 
 Issues: [#1193](https://github.com/dpologdvinity/daydaze/issues/1193), [#1672](https://github.com/dpologdvinity/daydaze/issues/1672)
 
-Previous: [#1671 fix(avatar): paint brows as hair, not scribbles](../../2026-W53/pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/README.md)
+Previous: [#1671 fix(avatar): paint brows as hair, not scribbles](../../2026-W53/pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/README.md) | Next: [#1670 feat(avatar): any skin color, not only the catalog tones](../../2026-W53/pr-1670-feat-avatar-any-skin-color-not-only-the/README.md)
 
 ## What this PR did
 

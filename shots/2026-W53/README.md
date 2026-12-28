@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1670 feat(avatar): any skin color, not only the catalog tones](https://github.com/dpologdvinity/daydaze/pull/1670)
+
+Merged 2026-12-28 18:07 UTC. [1 screenshot](pr-1670-feat-avatar-any-skin-color-not-only-the/README.md)
+
+<a href="pr-1670-feat-avatar-any-skin-color-not-only-the/"><img src="pr-1670-feat-avatar-any-skin-color-not-only-the/closet-mirror.jpg" alt="closet-mirror.jpg"></a>
+
 ## [#1673 feat(avatar): heterochromia, a right eye with its own color](https://github.com/dpologdvinity/daydaze/pull/1673)
 
 Merged 2026-12-28 18:07 UTC. [2 screenshots](pr-1673-feat-avatar-heterochromia-a-right-eye-wi/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 15:00 UTC. [4 screenshots](pr-1671-fix-avatar-paint-brows-as-h
 
 Merged 2026-12-28 14:49 UTC. [7 screenshots](pr-1665-feat-avatar-under-eye-circles-and-bags-d/README.md)
 
-<a href="pr-1665-feat-avatar-under-eye-circles-and-bags-d/"><img src="pr-1665-feat-avatar-under-eye-circles-and-bags-d/shot-eyetile-skin-3-makeup-01000400000000000000000000300-hair-bald.jpg" alt="shot-eyetile-skin-3-makeup-01000400000000000000000000300-hair-bald.jpg"></a>
+<a href="pr-1665-feat-avatar-under-eye-circles-and-bags-d/"><img src="pr-1665-feat-avatar-under-eye-circles-and-bags-d/shot-eyetile-skin-3-makeup-01000400000000000000000000300-hair-bald.jpg" width="320" alt="shot-eyetile-skin-3-makeup-01000400000000000000000000300-hair-bald.jpg"></a>
 
 ## [#1652 fix(avatar): blush as broad washes on every skin tone, more placements and shades, softer highlighter](https://github.com/dpologdvinity/daydaze/pull/1652)
 
