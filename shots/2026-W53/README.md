@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1647 feat(ui): refine photo booth session edge cases and visual details](https://github.com/dpologdvinity/daydaze/pull/1647)
+
+Merged 2026-12-28 08:12 UTC. [2 screenshots](pr-1647-feat-ui-refine-photo-booth-session-edge/README.md)
+
+<a href="pr-1647-feat-ui-refine-photo-booth-session-edge/"><img src="pr-1647-feat-ui-refine-photo-booth-session-edge/photo-booth-exterior.jpg" alt="photo-booth-exterior.jpg"></a>
+
 ## [#1654 feat(farm): add farmhand NPC with handwritten lines at Sunny Acres](https://github.com/dpologdvinity/daydaze/pull/1654)
 
 Merged 2026-12-28 08:12 UTC. [1 screenshot](pr-1654-feat-farm-add-farmhand-npc-with-handwrit/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 05:18 UTC. [3 screenshots](pr-1625-fix-avatar-rebuild-slick-po
 
 Merged 2026-12-28 05:17 UTC. [3 screenshots](pr-1631-perf-city-merge-walkinshells-proxy-meshe/README.md)
 
-<a href="pr-1631-perf-city-merge-walkinshells-proxy-meshe/"><img src="pr-1631-perf-city-merge-walkinshells-proxy-meshe/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1631-perf-city-merge-walkinshells-proxy-meshe/"><img src="pr-1631-perf-city-merge-walkinshells-proxy-meshe/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1606 perf(city): cull occluded city detail inside walk-ins on low tier](https://github.com/dpologdvinity/daydaze/pull/1606)
 

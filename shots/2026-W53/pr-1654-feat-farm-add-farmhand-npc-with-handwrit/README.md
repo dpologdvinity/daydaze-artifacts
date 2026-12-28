@@ -6,7 +6,7 @@ Merged 2026-12-28 08:12 UTC as `1f70988`. [All weeks](../../../README.md)
 
 Issues: [#913](https://github.com/dpologdvinity/daydaze/issues/913)
 
-Previous: [#1625 fix(avatar): rebuild slick-pony with full source geometry and matching root cap](../../2026-W53/pr-1625-fix-avatar-rebuild-slick-pony-with-full/README.md)
+Previous: [#1625 fix(avatar): rebuild slick-pony with full source geometry and matching root cap](../../2026-W53/pr-1625-fix-avatar-rebuild-slick-pony-with-full/README.md) | Next: [#1647 feat(ui): refine photo booth session edge cases and visual details](../../2026-W53/pr-1647-feat-ui-refine-photo-booth-session-edge/README.md)
 
 ## What this PR did
 
