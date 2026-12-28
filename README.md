@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 16 |
+| [2026-W53](shots/2026-W53/) | 17 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1673 feat(avatar): heterochromia, a right eye with its own color](https://github.com/dpologdvinity/daydaze/pull/1673)
+
+Merged 2026-12-28 18:07 UTC
+
+<a href="shots/2026-W53/pr-1673-feat-avatar-heterochromia-a-right-eye-wi/"><img src="shots/2026-W53/pr-1673-feat-avatar-heterochromia-a-right-eye-wi/shot-eyetile-eye2-3f7a4a-hair-bald.jpg" width="320" alt="shot-eyetile-eye2-3f7a4a-hair-bald.jpg"></a>
 
 ### [#1671 fix(avatar): paint brows as hair, not scribbles](https://github.com/dpologdvinity/daydaze/pull/1671)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 09:32 UTC
 Merged 2026-12-28 09:25 UTC
 
 <a href="shots/2026-W53/pr-1661-feat-art-add-meshy-decor-to-haunted-hous/"><img src="shots/2026-W53/pr-1661-feat-art-add-meshy-decor-to-haunted-hous/haunted-clock.jpg" width="320" alt="haunted-clock.jpg"></a>
-
-### [#1644 fix(avatar): keep natural lashes as before, release them, make bold, puppy and dark edge distinct](https://github.com/dpologdvinity/daydaze/pull/1644)
-
-Merged 2026-12-28 08:38 UTC
-
-<a href="shots/2026-W53/pr-1644-fix-avatar-keep-natural-lashes-as-before/"><img src="shots/2026-W53/pr-1644-fix-avatar-keep-natural-lashes-as-before/shot-eyetile-makeup-01000400000000000000001000-hair-bald.jpg" width="320" alt="shot-eyetile-makeup-01000400000000000000001000-hair-bald.jpg"></a>

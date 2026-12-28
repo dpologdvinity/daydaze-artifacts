@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1673 feat(avatar): heterochromia, a right eye with its own color](https://github.com/dpologdvinity/daydaze/pull/1673)
+
+Merged 2026-12-28 18:07 UTC. [2 screenshots](pr-1673-feat-avatar-heterochromia-a-right-eye-wi/README.md)
+
+<a href="pr-1673-feat-avatar-heterochromia-a-right-eye-wi/"><img src="pr-1673-feat-avatar-heterochromia-a-right-eye-wi/shot-eyetile-eye2-3f7a4a-hair-bald.jpg" alt="shot-eyetile-eye2-3f7a4a-hair-bald.jpg"></a>
+
 ## [#1671 fix(avatar): paint brows as hair, not scribbles](https://github.com/dpologdvinity/daydaze/pull/1671)
 
 Merged 2026-12-28 15:00 UTC. [4 screenshots](pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 14:49 UTC. [7 screenshots](pr-1665-feat-avatar-under-eye-circl
 
 Merged 2026-12-28 14:35 UTC. [8 screenshots](pr-1652-fix-avatar-blush-as-broad-washes-on-ever/README.md)
 
-<a href="pr-1652-fix-avatar-blush-as-broad-washes-on-ever/"><img src="pr-1652-fix-avatar-blush-as-broad-washes-on-ever/shot-face-skin-10-makeup-01120400000000000000000000-hair-bald.jpg" alt="shot-face-skin-10-makeup-01120400000000000000000000-hair-bald.jpg"></a>
+<a href="pr-1652-fix-avatar-blush-as-broad-washes-on-ever/"><img src="pr-1652-fix-avatar-blush-as-broad-washes-on-ever/shot-face-skin-10-makeup-01120400000000000000000000-hair-bald.jpg" width="320" alt="shot-face-skin-10-makeup-01120400000000000000000000-hair-bald.jpg"></a>
 
 ## [#1676 feat(avatar): 1024 px hair texture twins for the low model detail](https://github.com/dpologdvinity/daydaze/pull/1676)
 

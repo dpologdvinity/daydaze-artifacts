@@ -6,7 +6,7 @@ Merged 2026-12-28 15:00 UTC as `962cf56`. [All weeks](../../../README.md)
 
 Issues: [#1193](https://github.com/dpologdvinity/daydaze/issues/1193), [#1663](https://github.com/dpologdvinity/daydaze/issues/1663)
 
-Previous: [#1665 feat(avatar): under-eye circles and bags, dimples and smile lines](../../2026-W53/pr-1665-feat-avatar-under-eye-circles-and-bags-d/README.md)
+Previous: [#1665 feat(avatar): under-eye circles and bags, dimples and smile lines](../../2026-W53/pr-1665-feat-avatar-under-eye-circles-and-bags-d/README.md) | Next: [#1673 feat(avatar): heterochromia, a right eye with its own color](../../2026-W53/pr-1673-feat-avatar-heterochromia-a-right-eye-wi/README.md)
 
 ## What this PR did
 
