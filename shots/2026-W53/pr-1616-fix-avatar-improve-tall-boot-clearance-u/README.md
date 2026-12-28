@@ -6,7 +6,7 @@ Merged 2026-12-28 01:23 UTC as `61d79f4`. [All weeks](../../../README.md)
 
 Issues: [#1417](https://github.com/dpologdvinity/daydaze/issues/1417)
 
-Previous: [#1617 feat(city): register Little Manila plaza spec, luminaire, and bandstand](../../2026-W52/pr-1617-feat-city-register-little-manila-plaza-s/README.md)
+Previous: [#1617 feat(city): register Little Manila plaza spec, luminaire, and bandstand](../../2026-W52/pr-1617-feat-city-register-little-manila-plaza-s/README.md) | Next: [#1606 perf(city): cull occluded city detail inside walk-ins on low tier](../../2026-W53/pr-1606-perf-city-cull-occluded-city-detail-insi/README.md)
 
 ## What this PR did
 

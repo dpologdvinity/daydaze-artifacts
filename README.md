@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 1 |
+| [2026-W53](shots/2026-W53/) | 2 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1606 perf(city): cull occluded city detail inside walk-ins on low tier](https://github.com/dpologdvinity/daydaze/pull/1606)
+
+Merged 2026-12-28 03:28 UTC
+
+<a href="shots/2026-W53/pr-1606-perf-city-cull-occluded-city-detail-insi/"><img src="shots/2026-W53/pr-1606-perf-city-cull-occluded-city-detail-insi/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1616 fix(avatar): improve tall boot clearance under existing garments](https://github.com/dpologdvinity/daydaze/pull/1616)
 
@@ -68,9 +74,3 @@ Merged 2026-12-27 21:30 UTC
 Merged 2026-12-26 18:04 UTC
 
 <a href="shots/2026-W52/pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/"><img src="shots/2026-W52/pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1459 feat(assets): diversify named city collectibles](https://github.com/dpologdvinity/daydaze/pull/1459)
-
-Merged 2026-12-26 12:05 UTC
-
-<a href="shots/2026-W52/pr-1459-feat-assets-diversify-named-city-collect/"><img src="shots/2026-W52/pr-1459-feat-assets-diversify-named-city-collect/city-day.jpg" width="320" alt="city-day.jpg"></a>
