@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 4 |
+| [2026-W53](shots/2026-W53/) | 5 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1654 feat(farm): add farmhand NPC with handwritten lines at Sunny Acres](https://github.com/dpologdvinity/daydaze/pull/1654)
+
+Merged 2026-12-28 08:12 UTC
+
+<a href="shots/2026-W53/pr-1654-feat-farm-add-farmhand-npc-with-handwrit/"><img src="shots/2026-W53/pr-1654-feat-farm-add-farmhand-npc-with-handwrit/room-farm.jpg" width="320" alt="room-farm.jpg"></a>
 
 ### [#1625 fix(avatar): rebuild slick-pony with full source geometry and matching root cap](https://github.com/dpologdvinity/daydaze/pull/1625)
 
@@ -68,9 +74,3 @@ Merged 2026-12-27 21:50 UTC
 Merged 2026-12-27 21:40 UTC
 
 <a href="shots/2026-W52/pr-1614-feat-garden-display-arranged-bouquets-in/"><img src="shots/2026-W52/pr-1614-feat-garden-display-arranged-bouquets-in/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>
-
-### [#1610 perf(city): disable transmission pass on instanced city props](https://github.com/dpologdvinity/daydaze/pull/1610)
-
-Merged 2026-12-27 21:30 UTC
-
-<a href="shots/2026-W52/pr-1610-perf-city-disable-transmission-pass-on-i/"><img src="shots/2026-W52/pr-1610-perf-city-disable-transmission-pass-on-i/street-food-vietnam.jpg" width="320" alt="street-food-vietnam.jpg"></a>

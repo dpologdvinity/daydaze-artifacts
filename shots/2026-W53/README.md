@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1654 feat(farm): add farmhand NPC with handwritten lines at Sunny Acres](https://github.com/dpologdvinity/daydaze/pull/1654)
+
+Merged 2026-12-28 08:12 UTC. [1 screenshot](pr-1654-feat-farm-add-farmhand-npc-with-handwrit/README.md)
+
+<a href="pr-1654-feat-farm-add-farmhand-npc-with-handwrit/"><img src="pr-1654-feat-farm-add-farmhand-npc-with-handwrit/room-farm.jpg" alt="room-farm.jpg"></a>
+
 ## [#1625 fix(avatar): rebuild slick-pony with full source geometry and matching root cap](https://github.com/dpologdvinity/daydaze/pull/1625)
 
 Merged 2026-12-28 05:18 UTC. [3 screenshots](pr-1625-fix-avatar-rebuild-slick-pony-with-full/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 05:17 UTC. [3 screenshots](pr-1631-perf-city-merge-walkinshell
 
 Merged 2026-12-28 03:28 UTC. [6 screenshots](pr-1606-perf-city-cull-occluded-city-detail-insi/README.md)
 
-<a href="pr-1606-perf-city-cull-occluded-city-detail-insi/"><img src="pr-1606-perf-city-cull-occluded-city-detail-insi/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1606-perf-city-cull-occluded-city-detail-insi/"><img src="pr-1606-perf-city-cull-occluded-city-detail-insi/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1616 fix(avatar): improve tall boot clearance under existing garments](https://github.com/dpologdvinity/daydaze/pull/1616)
 

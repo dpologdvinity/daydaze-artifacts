@@ -6,7 +6,7 @@ Merged 2026-12-28 05:18 UTC as `a3821ab`. [All weeks](../../../README.md)
 
 Issues: [#1107](https://github.com/dpologdvinity/daydaze/issues/1107)
 
-Previous: [#1631 perf(city): merge WalkInShells proxy meshes and drop unused cityDream.set](../../2026-W53/pr-1631-perf-city-merge-walkinshells-proxy-meshe/README.md)
+Previous: [#1631 perf(city): merge WalkInShells proxy meshes and drop unused cityDream.set](../../2026-W53/pr-1631-perf-city-merge-walkinshells-proxy-meshe/README.md) | Next: [#1654 feat(farm): add farmhand NPC with handwritten lines at Sunny Acres](../../2026-W53/pr-1654-feat-farm-add-farmhand-npc-with-handwrit/README.md)
 
 ## What this PR did
 
