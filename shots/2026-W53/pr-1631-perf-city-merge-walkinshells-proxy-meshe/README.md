@@ -6,7 +6,7 @@ Merged 2026-12-28 05:17 UTC as `d181879`. [All weeks](../../../README.md)
 
 Issues: [#1629](https://github.com/dpologdvinity/daydaze/issues/1629)
 
-Previous: [#1606 perf(city): cull occluded city detail inside walk-ins on low tier](../../2026-W53/pr-1606-perf-city-cull-occluded-city-detail-insi/README.md)
+Previous: [#1606 perf(city): cull occluded city detail inside walk-ins on low tier](../../2026-W53/pr-1606-perf-city-cull-occluded-city-detail-insi/README.md) | Next: [#1625 fix(avatar): rebuild slick-pony with full source geometry and matching root cap](../../2026-W53/pr-1625-fix-avatar-rebuild-slick-pony-with-full/README.md)
 
 ## What this PR did
 

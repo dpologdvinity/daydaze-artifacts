@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 3 |
+| [2026-W53](shots/2026-W53/) | 4 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1625 fix(avatar): rebuild slick-pony with full source geometry and matching root cap](https://github.com/dpologdvinity/daydaze/pull/1625)
+
+Merged 2026-12-28 05:18 UTC
+
+<a href="shots/2026-W53/pr-1625-fix-avatar-rebuild-slick-pony-with-full/"><img src="shots/2026-W53/pr-1625-fix-avatar-rebuild-slick-pony-with-full/hair-close-women-back.jpg" width="320" alt="hair-close-women-back.jpg"></a>
 
 ### [#1631 perf(city): merge WalkInShells proxy meshes and drop unused cityDream.set](https://github.com/dpologdvinity/daydaze/pull/1631)
 
@@ -68,9 +74,3 @@ Merged 2026-12-27 21:40 UTC
 Merged 2026-12-27 21:30 UTC
 
 <a href="shots/2026-W52/pr-1610-perf-city-disable-transmission-pass-on-i/"><img src="shots/2026-W52/pr-1610-perf-city-disable-transmission-pass-on-i/street-food-vietnam.jpg" width="320" alt="street-food-vietnam.jpg"></a>
-
-### [#1603 feat(rooms): show event-night decor inside walk-in venues](https://github.com/dpologdvinity/daydaze/pull/1603)
-
-Merged 2026-12-27 21:30 UTC
-
-<a href="shots/2026-W52/pr-1603-feat-rooms-show-event-night-decor-inside/"><img src="shots/2026-W52/pr-1603-feat-rooms-show-event-night-decor-inside/room-city-quality-low-time-23-30-night-jpop-night-at-333-5-50-3-cam-331-1-8-50-3-336-1-2-50-3.jpg" width="320" alt="room-city-quality-low-time-23-30-night-jpop-night-at-333-5-50-3-cam-331-1-8-50-3-336-1-2-50-3.jpg"></a>

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1625 fix(avatar): rebuild slick-pony with full source geometry and matching root cap](https://github.com/dpologdvinity/daydaze/pull/1625)
+
+Merged 2026-12-28 05:18 UTC. [3 screenshots](pr-1625-fix-avatar-rebuild-slick-pony-with-full/README.md)
+
+<a href="pr-1625-fix-avatar-rebuild-slick-pony-with-full/"><img src="pr-1625-fix-avatar-rebuild-slick-pony-with-full/hair-close-women-back.jpg" alt="hair-close-women-back.jpg"></a>
+
 ## [#1631 perf(city): merge WalkInShells proxy meshes and drop unused cityDream.set](https://github.com/dpologdvinity/daydaze/pull/1631)
 
 Merged 2026-12-28 05:17 UTC. [3 screenshots](pr-1631-perf-city-merge-walkinshells-proxy-meshe/README.md)
@@ -18,4 +24,4 @@ Merged 2026-12-28 03:28 UTC. [6 screenshots](pr-1606-perf-city-cull-occluded-cit
 
 Merged 2026-12-28 01:23 UTC. [6 screenshots](pr-1616-fix-avatar-improve-tall-boot-clearance-u/README.md)
 
-<a href="pr-1616-fix-avatar-improve-tall-boot-clearance-u/"><img src="pr-1616-fix-avatar-improve-tall-boot-clearance-u/doll-bottoms-men.jpg" alt="doll-bottoms-men.jpg"></a>
+<a href="pr-1616-fix-avatar-improve-tall-boot-clearance-u/"><img src="pr-1616-fix-avatar-improve-tall-boot-clearance-u/doll-bottoms-men.jpg" width="320" alt="doll-bottoms-men.jpg"></a>
