@@ -1,0 +1,5 @@
+Five real mesh eyelash looks beside the painted card ones: three strand meshes (natural, wispy, thick) from Mindfront's CC0 `eyelashes01` pack and two classic textured cards from MakeHuman's system assets. They are fitted to both bodies in Blender with the same proxy fit as the glasses (`art/doll/blender/eyelashes.py`), bound to the head, and keep the face shape keys, so they follow the eye-size and lid sliders. The strand styles are upper lashes only: the packs' lower lashes and lid strip hung off the lid once fitted, so Blender drops every face below the eye's midline and players keep the painted lower-lashes choice. The mascara color tints them. Choosing one hides the painted card. Natural stays at index 0.
+
+The catalog now has 11 lash entries, so this branch includes the base-36 makeup code from [#1651](https://github.com/dpologdvinity/daydaze/issues/1651) (merge it first; this PR then shrinks to the lash work).
+
+Refs [#238](https://github.com/dpologdvinity/daydaze/issues/238) [#1193](https://github.com/dpologdvinity/daydaze/issues/1193)

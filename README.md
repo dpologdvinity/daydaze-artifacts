@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 24 |
+| [2026-W53](shots/2026-W53/) | 25 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1658 feat(avatar): mesh eyelash styles from the MakeHuman packs](https://github.com/dpologdvinity/daydaze/pull/1658)
+
+Merged 2026-12-28 22:40 UTC
+
+<a href="shots/2026-W53/pr-1658-feat-avatar-mesh-eyelash-styles-from-the/"><img src="shots/2026-W53/pr-1658-feat-avatar-mesh-eyelash-styles-from-the/lashes-mh-default.jpg" width="320" alt="lashes-mh-default.jpg"></a>
 
 ### [#1703 fix(graphics): honor model detail across props and wardrobe](https://github.com/dpologdvinity/daydaze/pull/1703)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 18:07 UTC
 Merged 2026-12-28 15:00 UTC
 
 <a href="shots/2026-W53/pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/"><img src="shots/2026-W53/pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/shot-eyetile-hair-bald-skin-3.jpg" width="320" alt="shot-eyetile-hair-bald-skin-3.jpg"></a>
-
-### [#1665 feat(avatar): under-eye circles and bags, dimples and smile lines](https://github.com/dpologdvinity/daydaze/pull/1665)
-
-Merged 2026-12-28 14:49 UTC
-
-<a href="shots/2026-W53/pr-1665-feat-avatar-under-eye-circles-and-bags-d/"><img src="shots/2026-W53/pr-1665-feat-avatar-under-eye-circles-and-bags-d/shot-eyetile-skin-3-makeup-01000400000000000000000000300-hair-bald.jpg" width="320" alt="shot-eyetile-skin-3-makeup-01000400000000000000000000300-hair-bald.jpg"></a>

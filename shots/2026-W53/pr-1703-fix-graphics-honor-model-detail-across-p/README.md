@@ -6,7 +6,7 @@ Merged 2026-12-28 22:17 UTC as `8939c5a`. [All weeks](../../../README.md)
 
 Issues: [#1388](https://github.com/dpologdvinity/daydaze/issues/1388)
 
-Previous: [#1686 feat(avatar): skin redness, hyperpigmentation and tan lines](../../2026-W53/pr-1686-feat-avatar-skin-redness-hyperpigmentati/README.md)
+Previous: [#1686 feat(avatar): skin redness, hyperpigmentation and tan lines](../../2026-W53/pr-1686-feat-avatar-skin-redness-hyperpigmentati/README.md) | Next: [#1658 feat(avatar): mesh eyelash styles from the MakeHuman packs](../../2026-W53/pr-1658-feat-avatar-mesh-eyelash-styles-from-the/README.md)
 
 ## What this PR did
 

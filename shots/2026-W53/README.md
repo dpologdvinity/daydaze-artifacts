@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1658 feat(avatar): mesh eyelash styles from the MakeHuman packs](https://github.com/dpologdvinity/daydaze/pull/1658)
+
+Merged 2026-12-28 22:40 UTC. [8 screenshots](pr-1658-feat-avatar-mesh-eyelash-styles-from-the/README.md)
+
+<a href="pr-1658-feat-avatar-mesh-eyelash-styles-from-the/"><img src="pr-1658-feat-avatar-mesh-eyelash-styles-from-the/lashes-mh-default.jpg" alt="lashes-mh-default.jpg"></a>
+
 ## [#1703 fix(graphics): honor model detail across props and wardrobe](https://github.com/dpologdvinity/daydaze/pull/1703)
 
 Merged 2026-12-28 22:17 UTC. [3 screenshots](pr-1703-fix-graphics-honor-model-detail-across-p/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 21:52 UTC. [8 screenshots](pr-1686-feat-avatar-skin-redness-hy
 
 Merged 2026-12-28 20:28 UTC. [3 screenshots](pr-1684-feat-art-dress-up-the-catwalk-with-downl/README.md)
 
-<a href="pr-1684-feat-art-dress-up-the-catwalk-with-downl/"><img src="pr-1684-feat-art-dress-up-the-catwalk-with-downl/catwalk-backstage.jpg" alt="catwalk-backstage.jpg"></a>
+<a href="pr-1684-feat-art-dress-up-the-catwalk-with-downl/"><img src="pr-1684-feat-art-dress-up-the-catwalk-with-downl/catwalk-backstage.jpg" width="320" alt="catwalk-backstage.jpg"></a>
 
 ## [#1691 feat(dialogue): Sloane's runway-theme lines and a {theme} token](https://github.com/dpologdvinity/daydaze/pull/1691)
 
