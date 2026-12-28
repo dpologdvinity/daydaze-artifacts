@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 21 |
+| [2026-W53](shots/2026-W53/) | 22 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1684 feat(art): dress up the Catwalk with downloaded props and lighting](https://github.com/dpologdvinity/daydaze/pull/1684)
+
+Merged 2026-12-28 20:28 UTC
+
+<a href="shots/2026-W53/pr-1684-feat-art-dress-up-the-catwalk-with-downl/"><img src="shots/2026-W53/pr-1684-feat-art-dress-up-the-catwalk-with-downl/catwalk-backstage.jpg" width="320" alt="catwalk-backstage.jpg"></a>
 
 ### [#1691 feat(dialogue): Sloane's runway-theme lines and a {theme} token](https://github.com/dpologdvinity/daydaze/pull/1691)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 14:35 UTC
 Merged 2026-12-28 14:34 UTC
 
 <a href="shots/2026-W53/pr-1676-feat-avatar-1024-px-hair-texture-twins-f/"><img src="shots/2026-W53/pr-1676-feat-avatar-1024-px-hair-texture-twins-f/shot-hairs-styles-bob-slick-pony-puffs-quality-high.jpg" width="320" alt="shot-hairs-styles-bob-slick-pony-puffs-quality-high.jpg"></a>
-
-### [#1668 feat(avatar): skin texture, blemishes and scars](https://github.com/dpologdvinity/daydaze/pull/1668)
-
-Merged 2026-12-28 14:34 UTC
-
-<a href="shots/2026-W53/pr-1668-feat-avatar-skin-texture-blemishes-and-s/"><img src="shots/2026-W53/pr-1668-feat-avatar-skin-texture-blemishes-and-s/shot-eyetile-skin-3-makeup-01000400000000000000000000000001-hair-bald.jpg" width="320" alt="shot-eyetile-skin-3-makeup-01000400000000000000000000000001-hair-bald.jpg"></a>

@@ -6,7 +6,7 @@ Merged 2026-12-28 20:25 UTC as `7915f2b`. [All weeks](../../../README.md)
 
 Issues: [#861](https://github.com/dpologdvinity/daydaze/issues/861)
 
-Previous: [#1690 feat(city): replace trashcan.glb with Quaternius CC0 model](../../2026-W53/pr-1690-feat-city-replace-trashcan-glb-with-quat/README.md)
+Previous: [#1690 feat(city): replace trashcan.glb with Quaternius CC0 model](../../2026-W53/pr-1690-feat-city-replace-trashcan-glb-with-quat/README.md) | Next: [#1684 feat(art): dress up the Catwalk with downloaded props and lighting](../../2026-W53/pr-1684-feat-art-dress-up-the-catwalk-with-downl/README.md)
 
 ## What this PR did
 

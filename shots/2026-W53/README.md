@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1684 feat(art): dress up the Catwalk with downloaded props and lighting](https://github.com/dpologdvinity/daydaze/pull/1684)
+
+Merged 2026-12-28 20:28 UTC. [3 screenshots](pr-1684-feat-art-dress-up-the-catwalk-with-downl/README.md)
+
+<a href="pr-1684-feat-art-dress-up-the-catwalk-with-downl/"><img src="pr-1684-feat-art-dress-up-the-catwalk-with-downl/catwalk-backstage.jpg" alt="catwalk-backstage.jpg"></a>
+
 ## [#1691 feat(dialogue): Sloane's runway-theme lines and a {theme} token](https://github.com/dpologdvinity/daydaze/pull/1691)
 
 Merged 2026-12-28 20:25 UTC. [1 screenshot](pr-1691-feat-dialogue-sloane-s-runway-theme-line/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 20:18 UTC. [1 screenshot](pr-1690-feat-city-replace-trashcan-g
 
 Merged 2026-12-28 18:09 UTC. [1 screenshot](pr-1680-feat-catwalk-offline-fashion-show-in-the/README.md)
 
-<a href="pr-1680-feat-catwalk-offline-fashion-show-in-the/"><img src="pr-1680-feat-catwalk-offline-fashion-show-in-the/catwalk-theme.jpg" alt="catwalk-theme.jpg"></a>
+<a href="pr-1680-feat-catwalk-offline-fashion-show-in-the/"><img src="pr-1680-feat-catwalk-offline-fashion-show-in-the/catwalk-theme.jpg" width="320" alt="catwalk-theme.jpg"></a>
 
 ## [#1670 feat(avatar): any skin color, not only the catalog tones](https://github.com/dpologdvinity/daydaze/pull/1670)
 
