@@ -6,7 +6,7 @@ Merged 2026-12-28 14:49 UTC as `b5d0f1c`. [All weeks](../../../README.md)
 
 Issues: [#1193](https://github.com/dpologdvinity/daydaze/issues/1193), [#1664](https://github.com/dpologdvinity/daydaze/issues/1664)
 
-Previous: [#1652 fix(avatar): blush as broad washes on every skin tone, more placements and shades, softer highlighter](../../2026-W53/pr-1652-fix-avatar-blush-as-broad-washes-on-ever/README.md)
+Previous: [#1652 fix(avatar): blush as broad washes on every skin tone, more placements and shades, softer highlighter](../../2026-W53/pr-1652-fix-avatar-blush-as-broad-washes-on-ever/README.md) | Next: [#1671 fix(avatar): paint brows as hair, not scribbles](../../2026-W53/pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/README.md)
 
 ## What this PR did
 

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1671 fix(avatar): paint brows as hair, not scribbles](https://github.com/dpologdvinity/daydaze/pull/1671)
+
+Merged 2026-12-28 15:00 UTC. [4 screenshots](pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/README.md)
+
+<a href="pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/"><img src="pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/shot-eyetile-hair-bald-skin-3.jpg" alt="shot-eyetile-hair-bald-skin-3.jpg"></a>
+
 ## [#1665 feat(avatar): under-eye circles and bags, dimples and smile lines](https://github.com/dpologdvinity/daydaze/pull/1665)
 
 Merged 2026-12-28 14:49 UTC. [7 screenshots](pr-1665-feat-avatar-under-eye-circles-and-bags-d/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 14:35 UTC. [8 screenshots](pr-1652-fix-avatar-blush-as-broad-w
 
 Merged 2026-12-28 14:34 UTC. [2 screenshots](pr-1676-feat-avatar-1024-px-hair-texture-twins-f/README.md)
 
-<a href="pr-1676-feat-avatar-1024-px-hair-texture-twins-f/"><img src="pr-1676-feat-avatar-1024-px-hair-texture-twins-f/shot-hairs-styles-bob-slick-pony-puffs-quality-high.jpg" alt="shot-hairs-styles-bob-slick-pony-puffs-quality-high.jpg"></a>
+<a href="pr-1676-feat-avatar-1024-px-hair-texture-twins-f/"><img src="pr-1676-feat-avatar-1024-px-hair-texture-twins-f/shot-hairs-styles-bob-slick-pony-puffs-quality-high.jpg" width="320" alt="shot-hairs-styles-bob-slick-pony-puffs-quality-high.jpg"></a>
 
 ## [#1668 feat(avatar): skin texture, blemishes and scars](https://github.com/dpologdvinity/daydaze/pull/1668)
 
