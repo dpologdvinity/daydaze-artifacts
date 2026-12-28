@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1680 feat(catwalk): offline fashion show in the Runway Walk](https://github.com/dpologdvinity/daydaze/pull/1680)
+
+Merged 2026-12-28 18:09 UTC. [1 screenshot](pr-1680-feat-catwalk-offline-fashion-show-in-the/README.md)
+
+<a href="pr-1680-feat-catwalk-offline-fashion-show-in-the/"><img src="pr-1680-feat-catwalk-offline-fashion-show-in-the/catwalk-theme.jpg" alt="catwalk-theme.jpg"></a>
+
 ## [#1670 feat(avatar): any skin color, not only the catalog tones](https://github.com/dpologdvinity/daydaze/pull/1670)
 
 Merged 2026-12-28 18:07 UTC. [1 screenshot](pr-1670-feat-avatar-any-skin-color-not-only-the/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 18:07 UTC. [2 screenshots](pr-1673-feat-avatar-heterochromia-a
 
 Merged 2026-12-28 15:00 UTC. [4 screenshots](pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/README.md)
 
-<a href="pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/"><img src="pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/shot-eyetile-hair-bald-skin-3.jpg" alt="shot-eyetile-hair-bald-skin-3.jpg"></a>
+<a href="pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/"><img src="pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/shot-eyetile-hair-bald-skin-3.jpg" width="320" alt="shot-eyetile-hair-bald-skin-3.jpg"></a>
 
 ## [#1665 feat(avatar): under-eye circles and bags, dimples and smile lines](https://github.com/dpologdvinity/daydaze/pull/1665)
 

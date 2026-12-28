@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 18 |
+| [2026-W53](shots/2026-W53/) | 19 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1680 feat(catwalk): offline fashion show in the Runway Walk](https://github.com/dpologdvinity/daydaze/pull/1680)
+
+Merged 2026-12-28 18:09 UTC
+
+<a href="shots/2026-W53/pr-1680-feat-catwalk-offline-fashion-show-in-the/"><img src="shots/2026-W53/pr-1680-feat-catwalk-offline-fashion-show-in-the/catwalk-theme.jpg" width="320" alt="catwalk-theme.jpg"></a>
 
 ### [#1670 feat(avatar): any skin color, not only the catalog tones](https://github.com/dpologdvinity/daydaze/pull/1670)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 11:20 UTC
 Merged 2026-12-28 10:27 UTC
 
 <a href="shots/2026-W53/pr-1660-feat-art-add-meshy-decor-to-sugar-rush/"><img src="shots/2026-W53/pr-1660-feat-art-add-meshy-decor-to-sugar-rush/sugar-rush-moon.jpg" width="320" alt="sugar-rush-moon.jpg"></a>
-
-### [#1662 feat(wardrobe): a tidier dressing room: grouped, collapsible controls and compact chips](https://github.com/dpologdvinity/daydaze/pull/1662)
-
-Merged 2026-12-28 09:32 UTC
-
-<a href="shots/2026-W53/pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/"><img src="shots/2026-W53/pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/closet-makeup-find.jpg" width="320" alt="closet-makeup-find.jpg"></a>

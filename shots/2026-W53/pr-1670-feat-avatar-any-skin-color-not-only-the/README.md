@@ -6,7 +6,7 @@ Merged 2026-12-28 18:07 UTC as `9ec04ba`. [All weeks](../../../README.md)
 
 Issues: [#1193](https://github.com/dpologdvinity/daydaze/issues/1193), [#1669](https://github.com/dpologdvinity/daydaze/issues/1669)
 
-Previous: [#1673 feat(avatar): heterochromia, a right eye with its own color](../../2026-W53/pr-1673-feat-avatar-heterochromia-a-right-eye-wi/README.md)
+Previous: [#1673 feat(avatar): heterochromia, a right eye with its own color](../../2026-W53/pr-1673-feat-avatar-heterochromia-a-right-eye-wi/README.md) | Next: [#1680 feat(catwalk): offline fashion show in the Runway Walk](../../2026-W53/pr-1680-feat-catwalk-offline-fashion-show-in-the/README.md)
 
 ## What this PR did
 
