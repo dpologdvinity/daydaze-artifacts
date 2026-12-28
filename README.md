@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 19 |
+| [2026-W53](shots/2026-W53/) | 20 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1690 feat(city): replace trashcan.glb with Quaternius CC0 model](https://github.com/dpologdvinity/daydaze/pull/1690)
+
+Merged 2026-12-28 20:18 UTC
+
+<a href="shots/2026-W53/pr-1690-feat-city-replace-trashcan-glb-with-quat/"><img src="shots/2026-W53/pr-1690-feat-city-replace-trashcan-glb-with-quat/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1680 feat(catwalk): offline fashion show in the Runway Walk](https://github.com/dpologdvinity/daydaze/pull/1680)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 14:34 UTC
 Merged 2026-12-28 11:20 UTC
 
 <a href="shots/2026-W53/pr-1648-feat-art-add-meshy-decor-to-pride-parade/"><img src="shots/2026-W53/pr-1648-feat-art-add-meshy-decor-to-pride-parade/city-parade-float.jpg" width="320" alt="city-parade-float.jpg"></a>
-
-### [#1660 feat(art): add Meshy decor to Sugar Rush](https://github.com/dpologdvinity/daydaze/pull/1660)
-
-Merged 2026-12-28 10:27 UTC
-
-<a href="shots/2026-W53/pr-1660-feat-art-add-meshy-decor-to-sugar-rush/"><img src="shots/2026-W53/pr-1660-feat-art-add-meshy-decor-to-sugar-rush/sugar-rush-moon.jpg" width="320" alt="sugar-rush-moon.jpg"></a>

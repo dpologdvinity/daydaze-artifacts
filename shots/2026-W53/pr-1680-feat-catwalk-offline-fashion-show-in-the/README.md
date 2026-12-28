@@ -6,7 +6,7 @@ Merged 2026-12-28 18:09 UTC as `a7377a9`. [All weeks](../../../README.md)
 
 Issues: [#856](https://github.com/dpologdvinity/daydaze/issues/856)
 
-Previous: [#1670 feat(avatar): any skin color, not only the catalog tones](../../2026-W53/pr-1670-feat-avatar-any-skin-color-not-only-the/README.md)
+Previous: [#1670 feat(avatar): any skin color, not only the catalog tones](../../2026-W53/pr-1670-feat-avatar-any-skin-color-not-only-the/README.md) | Next: [#1690 feat(city): replace trashcan.glb with Quaternius CC0 model](../../2026-W53/pr-1690-feat-city-replace-trashcan-glb-with-quat/README.md)
 
 ## What this PR did
 

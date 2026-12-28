@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1690 feat(city): replace trashcan.glb with Quaternius CC0 model](https://github.com/dpologdvinity/daydaze/pull/1690)
+
+Merged 2026-12-28 20:18 UTC. [1 screenshot](pr-1690-feat-city-replace-trashcan-glb-with-quat/README.md)
+
+<a href="pr-1690-feat-city-replace-trashcan-glb-with-quat/"><img src="pr-1690-feat-city-replace-trashcan-glb-with-quat/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1680 feat(catwalk): offline fashion show in the Runway Walk](https://github.com/dpologdvinity/daydaze/pull/1680)
 
 Merged 2026-12-28 18:09 UTC. [1 screenshot](pr-1680-feat-catwalk-offline-fashion-show-in-the/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 18:07 UTC. [1 screenshot](pr-1670-feat-avatar-any-skin-color-n
 
 Merged 2026-12-28 18:07 UTC. [2 screenshots](pr-1673-feat-avatar-heterochromia-a-right-eye-wi/README.md)
 
-<a href="pr-1673-feat-avatar-heterochromia-a-right-eye-wi/"><img src="pr-1673-feat-avatar-heterochromia-a-right-eye-wi/shot-eyetile-eye2-3f7a4a-hair-bald.jpg" alt="shot-eyetile-eye2-3f7a4a-hair-bald.jpg"></a>
+<a href="pr-1673-feat-avatar-heterochromia-a-right-eye-wi/"><img src="pr-1673-feat-avatar-heterochromia-a-right-eye-wi/shot-eyetile-eye2-3f7a4a-hair-bald.jpg" width="320" alt="shot-eyetile-eye2-3f7a4a-hair-bald.jpg"></a>
 
 ## [#1671 fix(avatar): paint brows as hair, not scribbles](https://github.com/dpologdvinity/daydaze/pull/1671)
 
