@@ -6,7 +6,7 @@ Merged 2026-12-28 14:35 UTC as `67f8559`. [All weeks](../../../README.md)
 
 Issues: [#762](https://github.com/dpologdvinity/daydaze/issues/762)
 
-Previous: [#1676 feat(avatar): 1024 px hair texture twins for the low model detail](../../2026-W53/pr-1676-feat-avatar-1024-px-hair-texture-twins-f/README.md)
+Previous: [#1676 feat(avatar): 1024 px hair texture twins for the low model detail](../../2026-W53/pr-1676-feat-avatar-1024-px-hair-texture-twins-f/README.md) | Next: [#1665 feat(avatar): under-eye circles and bags, dimples and smile lines](../../2026-W53/pr-1665-feat-avatar-under-eye-circles-and-bags-d/README.md)
 
 ## What this PR did
 

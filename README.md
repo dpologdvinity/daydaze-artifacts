@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 14 |
+| [2026-W53](shots/2026-W53/) | 15 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1665 feat(avatar): under-eye circles and bags, dimples and smile lines](https://github.com/dpologdvinity/daydaze/pull/1665)
+
+Merged 2026-12-28 14:49 UTC
+
+<a href="shots/2026-W53/pr-1665-feat-avatar-under-eye-circles-and-bags-d/"><img src="shots/2026-W53/pr-1665-feat-avatar-under-eye-circles-and-bags-d/shot-eyetile-skin-3-makeup-01000400000000000000000000300-hair-bald.jpg" width="320" alt="shot-eyetile-skin-3-makeup-01000400000000000000000000300-hair-bald.jpg"></a>
 
 ### [#1652 fix(avatar): blush as broad washes on every skin tone, more placements and shades, softer highlighter](https://github.com/dpologdvinity/daydaze/pull/1652)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 08:38 UTC
 Merged 2026-12-28 08:12 UTC
 
 <a href="shots/2026-W53/pr-1647-feat-ui-refine-photo-booth-session-edge/"><img src="shots/2026-W53/pr-1647-feat-ui-refine-photo-booth-session-edge/photo-booth-exterior.jpg" width="320" alt="photo-booth-exterior.jpg"></a>
-
-### [#1654 feat(farm): add farmhand NPC with handwritten lines at Sunny Acres](https://github.com/dpologdvinity/daydaze/pull/1654)
-
-Merged 2026-12-28 08:12 UTC
-
-<a href="shots/2026-W53/pr-1654-feat-farm-add-farmhand-npc-with-handwrit/"><img src="shots/2026-W53/pr-1654-feat-farm-add-farmhand-npc-with-handwrit/room-farm.jpg" width="320" alt="room-farm.jpg"></a>

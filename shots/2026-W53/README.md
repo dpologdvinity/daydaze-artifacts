@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1665 feat(avatar): under-eye circles and bags, dimples and smile lines](https://github.com/dpologdvinity/daydaze/pull/1665)
+
+Merged 2026-12-28 14:49 UTC. [7 screenshots](pr-1665-feat-avatar-under-eye-circles-and-bags-d/README.md)
+
+<a href="pr-1665-feat-avatar-under-eye-circles-and-bags-d/"><img src="pr-1665-feat-avatar-under-eye-circles-and-bags-d/shot-eyetile-skin-3-makeup-01000400000000000000000000300-hair-bald.jpg" alt="shot-eyetile-skin-3-makeup-01000400000000000000000000300-hair-bald.jpg"></a>
+
 ## [#1652 fix(avatar): blush as broad washes on every skin tone, more placements and shades, softer highlighter](https://github.com/dpologdvinity/daydaze/pull/1652)
 
 Merged 2026-12-28 14:35 UTC. [8 screenshots](pr-1652-fix-avatar-blush-as-broad-washes-on-ever/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 14:34 UTC. [2 screenshots](pr-1676-feat-avatar-1024-px-hair-te
 
 Merged 2026-12-28 14:34 UTC. [7 screenshots](pr-1668-feat-avatar-skin-texture-blemishes-and-s/README.md)
 
-<a href="pr-1668-feat-avatar-skin-texture-blemishes-and-s/"><img src="pr-1668-feat-avatar-skin-texture-blemishes-and-s/shot-eyetile-skin-3-makeup-01000400000000000000000000000001-hair-bald.jpg" alt="shot-eyetile-skin-3-makeup-01000400000000000000000000000001-hair-bald.jpg"></a>
+<a href="pr-1668-feat-avatar-skin-texture-blemishes-and-s/"><img src="pr-1668-feat-avatar-skin-texture-blemishes-and-s/shot-eyetile-skin-3-makeup-01000400000000000000000000000001-hair-bald.jpg" width="320" alt="shot-eyetile-skin-3-makeup-01000400000000000000000000000001-hair-bald.jpg"></a>
 
 ## [#1648 feat(art): add Meshy decor to Pride parade float](https://github.com/dpologdvinity/daydaze/pull/1648)
 
