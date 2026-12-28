@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1644 fix(avatar): keep natural lashes as before, release them, make bold, puppy and dark edge distinct](https://github.com/dpologdvinity/daydaze/pull/1644)
+
+Merged 2026-12-28 08:38 UTC. [4 screenshots](pr-1644-fix-avatar-keep-natural-lashes-as-before/README.md)
+
+<a href="pr-1644-fix-avatar-keep-natural-lashes-as-before/"><img src="pr-1644-fix-avatar-keep-natural-lashes-as-before/shot-eyetile-makeup-01000400000000000000001000-hair-bald.jpg" alt="shot-eyetile-makeup-01000400000000000000001000-hair-bald.jpg"></a>
+
 ## [#1647 feat(ui): refine photo booth session edge cases and visual details](https://github.com/dpologdvinity/daydaze/pull/1647)
 
 Merged 2026-12-28 08:12 UTC. [2 screenshots](pr-1647-feat-ui-refine-photo-booth-session-edge/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 08:12 UTC. [1 screenshot](pr-1654-feat-farm-add-farmhand-npc-w
 
 Merged 2026-12-28 05:18 UTC. [3 screenshots](pr-1625-fix-avatar-rebuild-slick-pony-with-full/README.md)
 
-<a href="pr-1625-fix-avatar-rebuild-slick-pony-with-full/"><img src="pr-1625-fix-avatar-rebuild-slick-pony-with-full/hair-close-women-back.jpg" alt="hair-close-women-back.jpg"></a>
+<a href="pr-1625-fix-avatar-rebuild-slick-pony-with-full/"><img src="pr-1625-fix-avatar-rebuild-slick-pony-with-full/hair-close-women-back.jpg" width="320" alt="hair-close-women-back.jpg"></a>
 
 ## [#1631 perf(city): merge WalkInShells proxy meshes and drop unused cityDream.set](https://github.com/dpologdvinity/daydaze/pull/1631)
 

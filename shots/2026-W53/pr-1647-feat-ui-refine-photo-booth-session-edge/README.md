@@ -6,7 +6,7 @@ Merged 2026-12-28 08:12 UTC as `ec2e555`. [All weeks](../../../README.md)
 
 Issues: [#1421](https://github.com/dpologdvinity/daydaze/issues/1421)
 
-Previous: [#1654 feat(farm): add farmhand NPC with handwritten lines at Sunny Acres](../../2026-W53/pr-1654-feat-farm-add-farmhand-npc-with-handwrit/README.md)
+Previous: [#1654 feat(farm): add farmhand NPC with handwritten lines at Sunny Acres](../../2026-W53/pr-1654-feat-farm-add-farmhand-npc-with-handwrit/README.md) | Next: [#1644 fix(avatar): keep natural lashes as before, release them, make bold, puppy and dark edge distinct](../../2026-W53/pr-1644-fix-avatar-keep-natural-lashes-as-before/README.md)
 
 ## What this PR did
 
