@@ -6,7 +6,7 @@ Merged 2026-12-28 14:34 UTC as `05b4d38`. [All weeks](../../../README.md)
 
 Issues: [#1193](https://github.com/dpologdvinity/daydaze/issues/1193), [#1666](https://github.com/dpologdvinity/daydaze/issues/1666)
 
-Previous: [#1648 feat(art): add Meshy decor to Pride parade float](../../2026-W53/pr-1648-feat-art-add-meshy-decor-to-pride-parade/README.md)
+Previous: [#1648 feat(art): add Meshy decor to Pride parade float](../../2026-W53/pr-1648-feat-art-add-meshy-decor-to-pride-parade/README.md) | Next: [#1676 feat(avatar): 1024 px hair texture twins for the low model detail](../../2026-W53/pr-1676-feat-avatar-1024-px-hair-texture-twins-f/README.md)
 
 ## What this PR did
 

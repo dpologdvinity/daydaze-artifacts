@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 12 |
+| [2026-W53](shots/2026-W53/) | 13 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1676 feat(avatar): 1024 px hair texture twins for the low model detail](https://github.com/dpologdvinity/daydaze/pull/1676)
+
+Merged 2026-12-28 14:34 UTC
+
+<a href="shots/2026-W53/pr-1676-feat-avatar-1024-px-hair-texture-twins-f/"><img src="shots/2026-W53/pr-1676-feat-avatar-1024-px-hair-texture-twins-f/shot-hairs-styles-bob-slick-pony-puffs-quality-high.jpg" width="320" alt="shot-hairs-styles-bob-slick-pony-puffs-quality-high.jpg"></a>
 
 ### [#1668 feat(avatar): skin texture, blemishes and scars](https://github.com/dpologdvinity/daydaze/pull/1668)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 08:12 UTC
 Merged 2026-12-28 05:18 UTC
 
 <a href="shots/2026-W53/pr-1625-fix-avatar-rebuild-slick-pony-with-full/"><img src="shots/2026-W53/pr-1625-fix-avatar-rebuild-slick-pony-with-full/hair-close-women-back.jpg" width="320" alt="hair-close-women-back.jpg"></a>
-
-### [#1631 perf(city): merge WalkInShells proxy meshes and drop unused cityDream.set](https://github.com/dpologdvinity/daydaze/pull/1631)
-
-Merged 2026-12-28 05:17 UTC
-
-<a href="shots/2026-W53/pr-1631-perf-city-merge-walkinshells-proxy-meshe/"><img src="shots/2026-W53/pr-1631-perf-city-merge-walkinshells-proxy-meshe/city-day.jpg" width="320" alt="city-day.jpg"></a>

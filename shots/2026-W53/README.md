@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1676 feat(avatar): 1024 px hair texture twins for the low model detail](https://github.com/dpologdvinity/daydaze/pull/1676)
+
+Merged 2026-12-28 14:34 UTC. [2 screenshots](pr-1676-feat-avatar-1024-px-hair-texture-twins-f/README.md)
+
+<a href="pr-1676-feat-avatar-1024-px-hair-texture-twins-f/"><img src="pr-1676-feat-avatar-1024-px-hair-texture-twins-f/shot-hairs-styles-bob-slick-pony-puffs-quality-high.jpg" alt="shot-hairs-styles-bob-slick-pony-puffs-quality-high.jpg"></a>
+
 ## [#1668 feat(avatar): skin texture, blemishes and scars](https://github.com/dpologdvinity/daydaze/pull/1668)
 
 Merged 2026-12-28 14:34 UTC. [7 screenshots](pr-1668-feat-avatar-skin-texture-blemishes-and-s/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 11:20 UTC. [2 screenshots](pr-1648-feat-art-add-meshy-decor-to
 
 Merged 2026-12-28 10:27 UTC. [3 screenshots](pr-1660-feat-art-add-meshy-decor-to-sugar-rush/README.md)
 
-<a href="pr-1660-feat-art-add-meshy-decor-to-sugar-rush/"><img src="pr-1660-feat-art-add-meshy-decor-to-sugar-rush/sugar-rush-moon.jpg" alt="sugar-rush-moon.jpg"></a>
+<a href="pr-1660-feat-art-add-meshy-decor-to-sugar-rush/"><img src="pr-1660-feat-art-add-meshy-decor-to-sugar-rush/sugar-rush-moon.jpg" width="320" alt="sugar-rush-moon.jpg"></a>
 
 ## [#1662 feat(wardrobe): a tidier dressing room: grouped, collapsible controls and compact chips](https://github.com/dpologdvinity/daydaze/pull/1662)
 
