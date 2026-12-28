@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1631 perf(city): merge WalkInShells proxy meshes and drop unused cityDream.set](https://github.com/dpologdvinity/daydaze/pull/1631)
+
+Merged 2026-12-28 05:17 UTC. [3 screenshots](pr-1631-perf-city-merge-walkinshells-proxy-meshe/README.md)
+
+<a href="pr-1631-perf-city-merge-walkinshells-proxy-meshe/"><img src="pr-1631-perf-city-merge-walkinshells-proxy-meshe/city-day.jpg" alt="city-day.jpg"></a>
+
 ## [#1606 perf(city): cull occluded city detail inside walk-ins on low tier](https://github.com/dpologdvinity/daydaze/pull/1606)
 
 Merged 2026-12-28 03:28 UTC. [6 screenshots](pr-1606-perf-city-cull-occluded-city-detail-insi/README.md)

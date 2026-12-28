@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 2 |
+| [2026-W53](shots/2026-W53/) | 3 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1631 perf(city): merge WalkInShells proxy meshes and drop unused cityDream.set](https://github.com/dpologdvinity/daydaze/pull/1631)
+
+Merged 2026-12-28 05:17 UTC
+
+<a href="shots/2026-W53/pr-1631-perf-city-merge-walkinshells-proxy-meshe/"><img src="shots/2026-W53/pr-1631-perf-city-merge-walkinshells-proxy-meshe/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ### [#1606 perf(city): cull occluded city detail inside walk-ins on low tier](https://github.com/dpologdvinity/daydaze/pull/1606)
 
@@ -68,9 +74,3 @@ Merged 2026-12-27 21:30 UTC
 Merged 2026-12-27 21:30 UTC
 
 <a href="shots/2026-W52/pr-1603-feat-rooms-show-event-night-decor-inside/"><img src="shots/2026-W52/pr-1603-feat-rooms-show-event-night-decor-inside/room-city-quality-low-time-23-30-night-jpop-night-at-333-5-50-3-cam-331-1-8-50-3-336-1-2-50-3.jpg" width="320" alt="room-city-quality-low-time-23-30-night-jpop-night-at-333-5-50-3-cam-331-1-8-50-3-336-1-2-50-3.jpg"></a>
-
-### [#1544 fix(wanted): re-dispatch a foot officer stalled on an obstacle](https://github.com/dpologdvinity/daydaze/pull/1544)
-
-Merged 2026-12-26 18:04 UTC
-
-<a href="shots/2026-W52/pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/"><img src="shots/2026-W52/pr-1544-fix-wanted-re-dispatch-a-foot-officer-st/city-day.jpg" width="320" alt="city-day.jpg"></a>

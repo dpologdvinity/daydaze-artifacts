@@ -6,7 +6,7 @@ Merged 2026-12-28 03:28 UTC as `e3d986f`. [All weeks](../../../README.md)
 
 Issues: [#1091](https://github.com/dpologdvinity/daydaze/issues/1091)
 
-Previous: [#1616 fix(avatar): improve tall boot clearance under existing garments](../../2026-W53/pr-1616-fix-avatar-improve-tall-boot-clearance-u/README.md)
+Previous: [#1616 fix(avatar): improve tall boot clearance under existing garments](../../2026-W53/pr-1616-fix-avatar-improve-tall-boot-clearance-u/README.md) | Next: [#1631 perf(city): merge WalkInShells proxy meshes and drop unused cityDream.set](../../2026-W53/pr-1631-perf-city-merge-walkinshells-proxy-meshe/README.md)
 
 ## What this PR did
 
