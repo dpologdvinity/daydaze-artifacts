@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 11 |
+| [2026-W53](shots/2026-W53/) | 12 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1668 feat(avatar): skin texture, blemishes and scars](https://github.com/dpologdvinity/daydaze/pull/1668)
+
+Merged 2026-12-28 14:34 UTC
+
+<a href="shots/2026-W53/pr-1668-feat-avatar-skin-texture-blemishes-and-s/"><img src="shots/2026-W53/pr-1668-feat-avatar-skin-texture-blemishes-and-s/shot-eyetile-skin-3-makeup-01000400000000000000000000000001-hair-bald.jpg" width="320" alt="shot-eyetile-skin-3-makeup-01000400000000000000000000000001-hair-bald.jpg"></a>
 
 ### [#1648 feat(art): add Meshy decor to Pride parade float](https://github.com/dpologdvinity/daydaze/pull/1648)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 05:18 UTC
 Merged 2026-12-28 05:17 UTC
 
 <a href="shots/2026-W53/pr-1631-perf-city-merge-walkinshells-proxy-meshe/"><img src="shots/2026-W53/pr-1631-perf-city-merge-walkinshells-proxy-meshe/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1606 perf(city): cull occluded city detail inside walk-ins on low tier](https://github.com/dpologdvinity/daydaze/pull/1606)
-
-Merged 2026-12-28 03:28 UTC
-
-<a href="shots/2026-W53/pr-1606-perf-city-cull-occluded-city-detail-insi/"><img src="shots/2026-W53/pr-1606-perf-city-cull-occluded-city-detail-insi/city-day.jpg" width="320" alt="city-day.jpg"></a>

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1668 feat(avatar): skin texture, blemishes and scars](https://github.com/dpologdvinity/daydaze/pull/1668)
+
+Merged 2026-12-28 14:34 UTC. [7 screenshots](pr-1668-feat-avatar-skin-texture-blemishes-and-s/README.md)
+
+<a href="pr-1668-feat-avatar-skin-texture-blemishes-and-s/"><img src="pr-1668-feat-avatar-skin-texture-blemishes-and-s/shot-eyetile-skin-3-makeup-01000400000000000000000000000001-hair-bald.jpg" alt="shot-eyetile-skin-3-makeup-01000400000000000000000000000001-hair-bald.jpg"></a>
+
 ## [#1648 feat(art): add Meshy decor to Pride parade float](https://github.com/dpologdvinity/daydaze/pull/1648)
 
 Merged 2026-12-28 11:20 UTC. [2 screenshots](pr-1648-feat-art-add-meshy-decor-to-pride-parade/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 10:27 UTC. [3 screenshots](pr-1660-feat-art-add-meshy-decor-to
 
 Merged 2026-12-28 09:32 UTC. [2 screenshots](pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/README.md)
 
-<a href="pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/"><img src="pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/closet-makeup-find.jpg" alt="closet-makeup-find.jpg"></a>
+<a href="pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/"><img src="pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/closet-makeup-find.jpg" width="320" alt="closet-makeup-find.jpg"></a>
 
 ## [#1661 feat(art): add Meshy decor to Haunted House](https://github.com/dpologdvinity/daydaze/pull/1661)
 

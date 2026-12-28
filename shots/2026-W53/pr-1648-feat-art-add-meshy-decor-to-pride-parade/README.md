@@ -6,7 +6,7 @@ Merged 2026-12-28 11:20 UTC as `215bfaa`. [All weeks](../../../README.md)
 
 Issues: [#873](https://github.com/dpologdvinity/daydaze/issues/873), [#897](https://github.com/dpologdvinity/daydaze/issues/897)
 
-Previous: [#1660 feat(art): add Meshy decor to Sugar Rush](../../2026-W53/pr-1660-feat-art-add-meshy-decor-to-sugar-rush/README.md)
+Previous: [#1660 feat(art): add Meshy decor to Sugar Rush](../../2026-W53/pr-1660-feat-art-add-meshy-decor-to-sugar-rush/README.md) | Next: [#1668 feat(avatar): skin texture, blemishes and scars](../../2026-W53/pr-1668-feat-avatar-skin-texture-blemishes-and-s/README.md)
 
 ## What this PR did
 
