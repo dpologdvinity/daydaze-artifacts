@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1691 feat(dialogue): Sloane's runway-theme lines and a {theme} token](https://github.com/dpologdvinity/daydaze/pull/1691)
+
+Merged 2026-12-28 20:25 UTC. [1 screenshot](pr-1691-feat-dialogue-sloane-s-runway-theme-line/README.md)
+
+<a href="pr-1691-feat-dialogue-sloane-s-runway-theme-line/"><img src="pr-1691-feat-dialogue-sloane-s-runway-theme-line/catwalk-sloane.jpg" alt="catwalk-sloane.jpg"></a>
+
 ## [#1690 feat(city): replace trashcan.glb with Quaternius CC0 model](https://github.com/dpologdvinity/daydaze/pull/1690)
 
 Merged 2026-12-28 20:18 UTC. [1 screenshot](pr-1690-feat-city-replace-trashcan-glb-with-quat/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 18:09 UTC. [1 screenshot](pr-1680-feat-catwalk-offline-fashion
 
 Merged 2026-12-28 18:07 UTC. [1 screenshot](pr-1670-feat-avatar-any-skin-color-not-only-the/README.md)
 
-<a href="pr-1670-feat-avatar-any-skin-color-not-only-the/"><img src="pr-1670-feat-avatar-any-skin-color-not-only-the/closet-mirror.jpg" alt="closet-mirror.jpg"></a>
+<a href="pr-1670-feat-avatar-any-skin-color-not-only-the/"><img src="pr-1670-feat-avatar-any-skin-color-not-only-the/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>
 
 ## [#1673 feat(avatar): heterochromia, a right eye with its own color](https://github.com/dpologdvinity/daydaze/pull/1673)
 

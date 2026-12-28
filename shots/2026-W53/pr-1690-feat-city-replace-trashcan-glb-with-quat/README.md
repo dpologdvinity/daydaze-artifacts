@@ -6,7 +6,7 @@ Merged 2026-12-28 20:18 UTC as `7afd570`. [All weeks](../../../README.md)
 
 Issues: [#766](https://github.com/dpologdvinity/daydaze/issues/766)
 
-Previous: [#1680 feat(catwalk): offline fashion show in the Runway Walk](../../2026-W53/pr-1680-feat-catwalk-offline-fashion-show-in-the/README.md)
+Previous: [#1680 feat(catwalk): offline fashion show in the Runway Walk](../../2026-W53/pr-1680-feat-catwalk-offline-fashion-show-in-the/README.md) | Next: [#1691 feat(dialogue): Sloane's runway-theme lines and a {theme} token](../../2026-W53/pr-1691-feat-dialogue-sloane-s-runway-theme-line/README.md)
 
 ## What this PR did
 
