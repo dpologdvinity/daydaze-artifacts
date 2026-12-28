@@ -6,7 +6,7 @@ Merged 2026-12-28 14:34 UTC as `e8579a8`. [All weeks](../../../README.md)
 
 Issues: [#1176](https://github.com/dpologdvinity/daydaze/issues/1176)
 
-Previous: [#1668 feat(avatar): skin texture, blemishes and scars](../../2026-W53/pr-1668-feat-avatar-skin-texture-blemishes-and-s/README.md)
+Previous: [#1668 feat(avatar): skin texture, blemishes and scars](../../2026-W53/pr-1668-feat-avatar-skin-texture-blemishes-and-s/README.md) | Next: [#1652 fix(avatar): blush as broad washes on every skin tone, more placements and shades, softer highlighter](../../2026-W53/pr-1652-fix-avatar-blush-as-broad-washes-on-ever/README.md)
 
 ## What this PR did
 

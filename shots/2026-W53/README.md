@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1652 fix(avatar): blush as broad washes on every skin tone, more placements and shades, softer highlighter](https://github.com/dpologdvinity/daydaze/pull/1652)
+
+Merged 2026-12-28 14:35 UTC. [8 screenshots](pr-1652-fix-avatar-blush-as-broad-washes-on-ever/README.md)
+
+<a href="pr-1652-fix-avatar-blush-as-broad-washes-on-ever/"><img src="pr-1652-fix-avatar-blush-as-broad-washes-on-ever/shot-face-skin-10-makeup-01120400000000000000000000-hair-bald.jpg" alt="shot-face-skin-10-makeup-01120400000000000000000000-hair-bald.jpg"></a>
+
 ## [#1676 feat(avatar): 1024 px hair texture twins for the low model detail](https://github.com/dpologdvinity/daydaze/pull/1676)
 
 Merged 2026-12-28 14:34 UTC. [2 screenshots](pr-1676-feat-avatar-1024-px-hair-texture-twins-f/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 14:34 UTC. [7 screenshots](pr-1668-feat-avatar-skin-texture-bl
 
 Merged 2026-12-28 11:20 UTC. [2 screenshots](pr-1648-feat-art-add-meshy-decor-to-pride-parade/README.md)
 
-<a href="pr-1648-feat-art-add-meshy-decor-to-pride-parade/"><img src="pr-1648-feat-art-add-meshy-decor-to-pride-parade/city-parade-float.jpg" alt="city-parade-float.jpg"></a>
+<a href="pr-1648-feat-art-add-meshy-decor-to-pride-parade/"><img src="pr-1648-feat-art-add-meshy-decor-to-pride-parade/city-parade-float.jpg" width="320" alt="city-parade-float.jpg"></a>
 
 ## [#1660 feat(art): add Meshy decor to Sugar Rush](https://github.com/dpologdvinity/daydaze/pull/1660)
 
