@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 9 |
+| [2026-W53](shots/2026-W53/) | 10 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1660 feat(art): add Meshy decor to Sugar Rush](https://github.com/dpologdvinity/daydaze/pull/1660)
+
+Merged 2026-12-28 10:27 UTC
+
+<a href="shots/2026-W53/pr-1660-feat-art-add-meshy-decor-to-sugar-rush/"><img src="shots/2026-W53/pr-1660-feat-art-add-meshy-decor-to-sugar-rush/sugar-rush-moon.jpg" width="320" alt="sugar-rush-moon.jpg"></a>
 
 ### [#1662 feat(wardrobe): a tidier dressing room: grouped, collapsible controls and compact chips](https://github.com/dpologdvinity/daydaze/pull/1662)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 03:28 UTC
 Merged 2026-12-28 01:23 UTC
 
 <a href="shots/2026-W53/pr-1616-fix-avatar-improve-tall-boot-clearance-u/"><img src="shots/2026-W53/pr-1616-fix-avatar-improve-tall-boot-clearance-u/doll-bottoms-men.jpg" width="320" alt="doll-bottoms-men.jpg"></a>
-
-### [#1617 feat(city): register Little Manila plaza spec, luminaire, and bandstand](https://github.com/dpologdvinity/daydaze/pull/1617)
-
-Merged 2026-12-27 22:32 UTC
-
-<a href="shots/2026-W52/pr-1617-feat-city-register-little-manila-plaza-s/"><img src="shots/2026-W52/pr-1617-feat-city-register-little-manila-plaza-s/room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg" width="320" alt="room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg"></a>

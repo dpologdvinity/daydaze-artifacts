@@ -4,7 +4,7 @@ https://github.com/dpologdvinity/daydaze/pull/1662
 
 Merged 2026-12-28 09:32 UTC as `817b389`. [All weeks](../../../README.md)
 
-Previous: [#1661 feat(art): add Meshy decor to Haunted House](../../2026-W53/pr-1661-feat-art-add-meshy-decor-to-haunted-hous/README.md)
+Previous: [#1661 feat(art): add Meshy decor to Haunted House](../../2026-W53/pr-1661-feat-art-add-meshy-decor-to-haunted-hous/README.md) | Next: [#1660 feat(art): add Meshy decor to Sugar Rush](../../2026-W53/pr-1660-feat-art-add-meshy-decor-to-sugar-rush/README.md)
 
 ## What this PR did
 

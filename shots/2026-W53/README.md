@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1660 feat(art): add Meshy decor to Sugar Rush](https://github.com/dpologdvinity/daydaze/pull/1660)
+
+Merged 2026-12-28 10:27 UTC. [3 screenshots](pr-1660-feat-art-add-meshy-decor-to-sugar-rush/README.md)
+
+<a href="pr-1660-feat-art-add-meshy-decor-to-sugar-rush/"><img src="pr-1660-feat-art-add-meshy-decor-to-sugar-rush/sugar-rush-moon.jpg" alt="sugar-rush-moon.jpg"></a>
+
 ## [#1662 feat(wardrobe): a tidier dressing room: grouped, collapsible controls and compact chips](https://github.com/dpologdvinity/daydaze/pull/1662)
 
 Merged 2026-12-28 09:32 UTC. [2 screenshots](pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 09:25 UTC. [3 screenshots](pr-1661-feat-art-add-meshy-decor-to
 
 Merged 2026-12-28 08:38 UTC. [4 screenshots](pr-1644-fix-avatar-keep-natural-lashes-as-before/README.md)
 
-<a href="pr-1644-fix-avatar-keep-natural-lashes-as-before/"><img src="pr-1644-fix-avatar-keep-natural-lashes-as-before/shot-eyetile-makeup-01000400000000000000001000-hair-bald.jpg" alt="shot-eyetile-makeup-01000400000000000000001000-hair-bald.jpg"></a>
+<a href="pr-1644-fix-avatar-keep-natural-lashes-as-before/"><img src="pr-1644-fix-avatar-keep-natural-lashes-as-before/shot-eyetile-makeup-01000400000000000000001000-hair-bald.jpg" width="320" alt="shot-eyetile-makeup-01000400000000000000001000-hair-bald.jpg"></a>
 
 ## [#1647 feat(ui): refine photo booth session edge cases and visual details](https://github.com/dpologdvinity/daydaze/pull/1647)
 
