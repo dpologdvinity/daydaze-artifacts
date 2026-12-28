@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1686 feat(avatar): skin redness, hyperpigmentation and tan lines](https://github.com/dpologdvinity/daydaze/pull/1686)
+
+Merged 2026-12-28 21:52 UTC. [8 screenshots](pr-1686-feat-avatar-skin-redness-hyperpigmentati/README.md)
+
+<a href="pr-1686-feat-avatar-skin-redness-hyperpigmentati/"><img src="pr-1686-feat-avatar-skin-redness-hyperpigmentati/shot-face-skin-20-makeup-01000400000000000000000000000000001-hair-bald.jpg" alt="shot-face-skin-20-makeup-01000400000000000000000000000000001-hair-bald.jpg"></a>
+
 ## [#1684 feat(art): dress up the Catwalk with downloaded props and lighting](https://github.com/dpologdvinity/daydaze/pull/1684)
 
 Merged 2026-12-28 20:28 UTC. [3 screenshots](pr-1684-feat-art-dress-up-the-catwalk-with-downl/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 20:25 UTC. [1 screenshot](pr-1691-feat-dialogue-sloane-s-runwa
 
 Merged 2026-12-28 20:18 UTC. [1 screenshot](pr-1690-feat-city-replace-trashcan-glb-with-quat/README.md)
 
-<a href="pr-1690-feat-city-replace-trashcan-glb-with-quat/"><img src="pr-1690-feat-city-replace-trashcan-glb-with-quat/city-day.jpg" alt="city-day.jpg"></a>
+<a href="pr-1690-feat-city-replace-trashcan-glb-with-quat/"><img src="pr-1690-feat-city-replace-trashcan-glb-with-quat/city-day.jpg" width="320" alt="city-day.jpg"></a>
 
 ## [#1680 feat(catwalk): offline fashion show in the Runway Walk](https://github.com/dpologdvinity/daydaze/pull/1680)
 

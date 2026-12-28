@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 22 |
+| [2026-W53](shots/2026-W53/) | 23 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1686 feat(avatar): skin redness, hyperpigmentation and tan lines](https://github.com/dpologdvinity/daydaze/pull/1686)
+
+Merged 2026-12-28 21:52 UTC
+
+<a href="shots/2026-W53/pr-1686-feat-avatar-skin-redness-hyperpigmentati/"><img src="shots/2026-W53/pr-1686-feat-avatar-skin-redness-hyperpigmentati/shot-face-skin-20-makeup-01000400000000000000000000000000001-hair-bald.jpg" width="320" alt="shot-face-skin-20-makeup-01000400000000000000000000000000001-hair-bald.jpg"></a>
 
 ### [#1684 feat(art): dress up the Catwalk with downloaded props and lighting](https://github.com/dpologdvinity/daydaze/pull/1684)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 14:49 UTC
 Merged 2026-12-28 14:35 UTC
 
 <a href="shots/2026-W53/pr-1652-fix-avatar-blush-as-broad-washes-on-ever/"><img src="shots/2026-W53/pr-1652-fix-avatar-blush-as-broad-washes-on-ever/shot-face-skin-10-makeup-01120400000000000000000000-hair-bald.jpg" width="320" alt="shot-face-skin-10-makeup-01120400000000000000000000-hair-bald.jpg"></a>
-
-### [#1676 feat(avatar): 1024 px hair texture twins for the low model detail](https://github.com/dpologdvinity/daydaze/pull/1676)
-
-Merged 2026-12-28 14:34 UTC
-
-<a href="shots/2026-W53/pr-1676-feat-avatar-1024-px-hair-texture-twins-f/"><img src="shots/2026-W53/pr-1676-feat-avatar-1024-px-hair-texture-twins-f/shot-hairs-styles-bob-slick-pony-puffs-quality-high.jpg" width="320" alt="shot-hairs-styles-bob-slick-pony-puffs-quality-high.jpg"></a>

@@ -6,7 +6,7 @@ Merged 2026-12-28 20:28 UTC as `60563dc`. [All weeks](../../../README.md)
 
 Issues: [#1681](https://github.com/dpologdvinity/daydaze/issues/1681)
 
-Previous: [#1691 feat(dialogue): Sloane's runway-theme lines and a {theme} token](../../2026-W53/pr-1691-feat-dialogue-sloane-s-runway-theme-line/README.md)
+Previous: [#1691 feat(dialogue): Sloane's runway-theme lines and a {theme} token](../../2026-W53/pr-1691-feat-dialogue-sloane-s-runway-theme-line/README.md) | Next: [#1686 feat(avatar): skin redness, hyperpigmentation and tan lines](../../2026-W53/pr-1686-feat-avatar-skin-redness-hyperpigmentati/README.md)
 
 ## What this PR did
 
