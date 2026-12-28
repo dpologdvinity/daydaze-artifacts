@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1662 feat(wardrobe): a tidier dressing room: grouped, collapsible controls and compact chips](https://github.com/dpologdvinity/daydaze/pull/1662)
+
+Merged 2026-12-28 09:32 UTC. [2 screenshots](pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/README.md)
+
+<a href="pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/"><img src="pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/closet-makeup-find.jpg" alt="closet-makeup-find.jpg"></a>
+
 ## [#1661 feat(art): add Meshy decor to Haunted House](https://github.com/dpologdvinity/daydaze/pull/1661)
 
 Merged 2026-12-28 09:25 UTC. [3 screenshots](pr-1661-feat-art-add-meshy-decor-to-haunted-hous/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 08:38 UTC. [4 screenshots](pr-1644-fix-avatar-keep-natural-las
 
 Merged 2026-12-28 08:12 UTC. [2 screenshots](pr-1647-feat-ui-refine-photo-booth-session-edge/README.md)
 
-<a href="pr-1647-feat-ui-refine-photo-booth-session-edge/"><img src="pr-1647-feat-ui-refine-photo-booth-session-edge/photo-booth-exterior.jpg" alt="photo-booth-exterior.jpg"></a>
+<a href="pr-1647-feat-ui-refine-photo-booth-session-edge/"><img src="pr-1647-feat-ui-refine-photo-booth-session-edge/photo-booth-exterior.jpg" width="320" alt="photo-booth-exterior.jpg"></a>
 
 ## [#1654 feat(farm): add farmhand NPC with handwritten lines at Sunny Acres](https://github.com/dpologdvinity/daydaze/pull/1654)
 

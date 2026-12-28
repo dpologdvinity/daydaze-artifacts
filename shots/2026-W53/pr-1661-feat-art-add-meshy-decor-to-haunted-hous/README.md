@@ -6,7 +6,7 @@ Merged 2026-12-28 09:25 UTC as `f450301`. [All weeks](../../../README.md)
 
 Issues: [#873](https://github.com/dpologdvinity/daydaze/issues/873), [#899](https://github.com/dpologdvinity/daydaze/issues/899)
 
-Previous: [#1644 fix(avatar): keep natural lashes as before, release them, make bold, puppy and dark edge distinct](../../2026-W53/pr-1644-fix-avatar-keep-natural-lashes-as-before/README.md)
+Previous: [#1644 fix(avatar): keep natural lashes as before, release them, make bold, puppy and dark edge distinct](../../2026-W53/pr-1644-fix-avatar-keep-natural-lashes-as-before/README.md) | Next: [#1662 feat(wardrobe): a tidier dressing room: grouped, collapsible controls and compact chips](../../2026-W53/pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/README.md)
 
 ## What this PR did
 
