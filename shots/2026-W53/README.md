@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1703 fix(graphics): honor model detail across props and wardrobe](https://github.com/dpologdvinity/daydaze/pull/1703)
+
+Merged 2026-12-28 22:17 UTC. [3 screenshots](pr-1703-fix-graphics-honor-model-detail-across-p/README.md)
+
+<a href="pr-1703-fix-graphics-honor-model-detail-across-p/"><img src="pr-1703-fix-graphics-honor-model-detail-across-p/apartment-grow-high.jpg" alt="apartment-grow-high.jpg"></a>
+
 ## [#1686 feat(avatar): skin redness, hyperpigmentation and tan lines](https://github.com/dpologdvinity/daydaze/pull/1686)
 
 Merged 2026-12-28 21:52 UTC. [8 screenshots](pr-1686-feat-avatar-skin-redness-hyperpigmentati/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 20:28 UTC. [3 screenshots](pr-1684-feat-art-dress-up-the-catwa
 
 Merged 2026-12-28 20:25 UTC. [1 screenshot](pr-1691-feat-dialogue-sloane-s-runway-theme-line/README.md)
 
-<a href="pr-1691-feat-dialogue-sloane-s-runway-theme-line/"><img src="pr-1691-feat-dialogue-sloane-s-runway-theme-line/catwalk-sloane.jpg" alt="catwalk-sloane.jpg"></a>
+<a href="pr-1691-feat-dialogue-sloane-s-runway-theme-line/"><img src="pr-1691-feat-dialogue-sloane-s-runway-theme-line/catwalk-sloane.jpg" width="320" alt="catwalk-sloane.jpg"></a>
 
 ## [#1690 feat(city): replace trashcan.glb with Quaternius CC0 model](https://github.com/dpologdvinity/daydaze/pull/1690)
 

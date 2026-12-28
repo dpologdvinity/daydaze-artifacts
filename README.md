@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 23 |
+| [2026-W53](shots/2026-W53/) | 24 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1703 fix(graphics): honor model detail across props and wardrobe](https://github.com/dpologdvinity/daydaze/pull/1703)
+
+Merged 2026-12-28 22:17 UTC
+
+<a href="shots/2026-W53/pr-1703-fix-graphics-honor-model-detail-across-p/"><img src="shots/2026-W53/pr-1703-fix-graphics-honor-model-detail-across-p/apartment-grow-high.jpg" width="320" alt="apartment-grow-high.jpg"></a>
 
 ### [#1686 feat(avatar): skin redness, hyperpigmentation and tan lines](https://github.com/dpologdvinity/daydaze/pull/1686)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 15:00 UTC
 Merged 2026-12-28 14:49 UTC
 
 <a href="shots/2026-W53/pr-1665-feat-avatar-under-eye-circles-and-bags-d/"><img src="shots/2026-W53/pr-1665-feat-avatar-under-eye-circles-and-bags-d/shot-eyetile-skin-3-makeup-01000400000000000000000000300-hair-bald.jpg" width="320" alt="shot-eyetile-skin-3-makeup-01000400000000000000000000300-hair-bald.jpg"></a>
-
-### [#1652 fix(avatar): blush as broad washes on every skin tone, more placements and shades, softer highlighter](https://github.com/dpologdvinity/daydaze/pull/1652)
-
-Merged 2026-12-28 14:35 UTC
-
-<a href="shots/2026-W53/pr-1652-fix-avatar-blush-as-broad-washes-on-ever/"><img src="shots/2026-W53/pr-1652-fix-avatar-blush-as-broad-washes-on-ever/shot-face-skin-10-makeup-01120400000000000000000000-hair-bald.jpg" width="320" alt="shot-face-skin-10-makeup-01120400000000000000000000-hair-bald.jpg"></a>

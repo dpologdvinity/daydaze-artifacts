@@ -6,7 +6,7 @@ Merged 2026-12-28 21:52 UTC as `bba99c5`. [All weeks](../../../README.md)
 
 Issues: [#1682](https://github.com/dpologdvinity/daydaze/issues/1682)
 
-Previous: [#1684 feat(art): dress up the Catwalk with downloaded props and lighting](../../2026-W53/pr-1684-feat-art-dress-up-the-catwalk-with-downl/README.md)
+Previous: [#1684 feat(art): dress up the Catwalk with downloaded props and lighting](../../2026-W53/pr-1684-feat-art-dress-up-the-catwalk-with-downl/README.md) | Next: [#1703 fix(graphics): honor model detail across props and wardrobe](../../2026-W53/pr-1703-fix-graphics-honor-model-detail-across-p/README.md)
 
 ## What this PR did
 
