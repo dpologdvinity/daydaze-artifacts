@@ -6,7 +6,7 @@ Merged 2026-12-28 22:40 UTC as `45daf43`. [All weeks](../../../README.md)
 
 Issues: [#238](https://github.com/dpologdvinity/daydaze/issues/238)
 
-Previous: [#1703 fix(graphics): honor model detail across props and wardrobe](../../2026-W53/pr-1703-fix-graphics-honor-model-detail-across-p/README.md)
+Previous: [#1703 fix(graphics): honor model detail across props and wardrobe](../../2026-W53/pr-1703-fix-graphics-honor-model-detail-across-p/README.md) | Next: [#1715 feat(city): add pizza and croissant displays from the food collection](../../2026-W53/pr-1715-feat-city-add-pizza-and-croissant-displa/README.md)
 
 ## What this PR did
 

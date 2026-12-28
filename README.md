@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 25 |
+| [2026-W53](shots/2026-W53/) | 26 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1715 feat(city): add pizza and croissant displays from the food collection](https://github.com/dpologdvinity/daydaze/pull/1715)
+
+Merged 2026-12-28 22:43 UTC
+
+<a href="shots/2026-W53/pr-1715-feat-city-add-pizza-and-croissant-displa/"><img src="shots/2026-W53/pr-1715-feat-city-add-pizza-and-croissant-displa/street-food-tasting-table-high.jpg" width="320" alt="street-food-tasting-table-high.jpg"></a>
 
 ### [#1658 feat(avatar): mesh eyelash styles from the MakeHuman packs](https://github.com/dpologdvinity/daydaze/pull/1658)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 18:07 UTC
 Merged 2026-12-28 18:07 UTC
 
 <a href="shots/2026-W53/pr-1673-feat-avatar-heterochromia-a-right-eye-wi/"><img src="shots/2026-W53/pr-1673-feat-avatar-heterochromia-a-right-eye-wi/shot-eyetile-eye2-3f7a4a-hair-bald.jpg" width="320" alt="shot-eyetile-eye2-3f7a4a-hair-bald.jpg"></a>
-
-### [#1671 fix(avatar): paint brows as hair, not scribbles](https://github.com/dpologdvinity/daydaze/pull/1671)
-
-Merged 2026-12-28 15:00 UTC
-
-<a href="shots/2026-W53/pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/"><img src="shots/2026-W53/pr-1671-fix-avatar-paint-brows-as-hair-not-scrib/shot-eyetile-hair-bald-skin-3.jpg" width="320" alt="shot-eyetile-hair-bald-skin-3.jpg"></a>

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1715 feat(city): add pizza and croissant displays from the food collection](https://github.com/dpologdvinity/daydaze/pull/1715)
+
+Merged 2026-12-28 22:43 UTC. [2 screenshots](pr-1715-feat-city-add-pizza-and-croissant-displa/README.md)
+
+<a href="pr-1715-feat-city-add-pizza-and-croissant-displa/"><img src="pr-1715-feat-city-add-pizza-and-croissant-displa/street-food-tasting-table-high.jpg" alt="street-food-tasting-table-high.jpg"></a>
+
 ## [#1658 feat(avatar): mesh eyelash styles from the MakeHuman packs](https://github.com/dpologdvinity/daydaze/pull/1658)
 
 Merged 2026-12-28 22:40 UTC. [8 screenshots](pr-1658-feat-avatar-mesh-eyelash-styles-from-the/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 22:17 UTC. [3 screenshots](pr-1703-fix-graphics-honor-model-de
 
 Merged 2026-12-28 21:52 UTC. [8 screenshots](pr-1686-feat-avatar-skin-redness-hyperpigmentati/README.md)
 
-<a href="pr-1686-feat-avatar-skin-redness-hyperpigmentati/"><img src="pr-1686-feat-avatar-skin-redness-hyperpigmentati/shot-face-skin-20-makeup-01000400000000000000000000000000001-hair-bald.jpg" alt="shot-face-skin-20-makeup-01000400000000000000000000000000001-hair-bald.jpg"></a>
+<a href="pr-1686-feat-avatar-skin-redness-hyperpigmentati/"><img src="pr-1686-feat-avatar-skin-redness-hyperpigmentati/shot-face-skin-20-makeup-01000400000000000000000000000000001-hair-bald.jpg" width="320" alt="shot-face-skin-20-makeup-01000400000000000000000000000000001-hair-bald.jpg"></a>
 
 ## [#1684 feat(art): dress up the Catwalk with downloaded props and lighting](https://github.com/dpologdvinity/daydaze/pull/1684)
 
