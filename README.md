@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 10 |
+| [2026-W53](shots/2026-W53/) | 11 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1648 feat(art): add Meshy decor to Pride parade float](https://github.com/dpologdvinity/daydaze/pull/1648)
+
+Merged 2026-12-28 11:20 UTC
+
+<a href="shots/2026-W53/pr-1648-feat-art-add-meshy-decor-to-pride-parade/"><img src="shots/2026-W53/pr-1648-feat-art-add-meshy-decor-to-pride-parade/city-parade-float.jpg" width="320" alt="city-parade-float.jpg"></a>
 
 ### [#1660 feat(art): add Meshy decor to Sugar Rush](https://github.com/dpologdvinity/daydaze/pull/1660)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 05:17 UTC
 Merged 2026-12-28 03:28 UTC
 
 <a href="shots/2026-W53/pr-1606-perf-city-cull-occluded-city-detail-insi/"><img src="shots/2026-W53/pr-1606-perf-city-cull-occluded-city-detail-insi/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1616 fix(avatar): improve tall boot clearance under existing garments](https://github.com/dpologdvinity/daydaze/pull/1616)
-
-Merged 2026-12-28 01:23 UTC
-
-<a href="shots/2026-W53/pr-1616-fix-avatar-improve-tall-boot-clearance-u/"><img src="shots/2026-W53/pr-1616-fix-avatar-improve-tall-boot-clearance-u/doll-bottoms-men.jpg" width="320" alt="doll-bottoms-men.jpg"></a>

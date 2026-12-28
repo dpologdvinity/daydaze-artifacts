@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1648 feat(art): add Meshy decor to Pride parade float](https://github.com/dpologdvinity/daydaze/pull/1648)
+
+Merged 2026-12-28 11:20 UTC. [2 screenshots](pr-1648-feat-art-add-meshy-decor-to-pride-parade/README.md)
+
+<a href="pr-1648-feat-art-add-meshy-decor-to-pride-parade/"><img src="pr-1648-feat-art-add-meshy-decor-to-pride-parade/city-parade-float.jpg" alt="city-parade-float.jpg"></a>
+
 ## [#1660 feat(art): add Meshy decor to Sugar Rush](https://github.com/dpologdvinity/daydaze/pull/1660)
 
 Merged 2026-12-28 10:27 UTC. [3 screenshots](pr-1660-feat-art-add-meshy-decor-to-sugar-rush/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 09:32 UTC. [2 screenshots](pr-1662-feat-wardrobe-a-tidier-dres
 
 Merged 2026-12-28 09:25 UTC. [3 screenshots](pr-1661-feat-art-add-meshy-decor-to-haunted-hous/README.md)
 
-<a href="pr-1661-feat-art-add-meshy-decor-to-haunted-hous/"><img src="pr-1661-feat-art-add-meshy-decor-to-haunted-hous/haunted-clock.jpg" alt="haunted-clock.jpg"></a>
+<a href="pr-1661-feat-art-add-meshy-decor-to-haunted-hous/"><img src="pr-1661-feat-art-add-meshy-decor-to-haunted-hous/haunted-clock.jpg" width="320" alt="haunted-clock.jpg"></a>
 
 ## [#1644 fix(avatar): keep natural lashes as before, release them, make bold, puppy and dark edge distinct](https://github.com/dpologdvinity/daydaze/pull/1644)
 

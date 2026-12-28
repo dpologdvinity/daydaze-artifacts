@@ -6,7 +6,7 @@ Merged 2026-12-28 10:27 UTC as `6a5a321`. [All weeks](../../../README.md)
 
 Issues: [#873](https://github.com/dpologdvinity/daydaze/issues/873), [#898](https://github.com/dpologdvinity/daydaze/issues/898)
 
-Previous: [#1662 feat(wardrobe): a tidier dressing room: grouped, collapsible controls and compact chips](../../2026-W53/pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/README.md)
+Previous: [#1662 feat(wardrobe): a tidier dressing room: grouped, collapsible controls and compact chips](../../2026-W53/pr-1662-feat-wardrobe-a-tidier-dressing-room-gro/README.md) | Next: [#1648 feat(art): add Meshy decor to Pride parade float](../../2026-W53/pr-1648-feat-art-add-meshy-decor-to-pride-parade/README.md)
 
 ## What this PR did
 

@@ -1,0 +1,3 @@
+Adds the archived Meshy Sunrise Pride Float (`fairground-pride-celestial-float`) to the Pride parade as a celestial trailer towed behind the lead float's pickup truck, on a drawbar, along the existing straight boardwalk lane (`TOWED_FLOAT` in `src/game/city/events/parade.ts`). Zero new Meshy credits; vendored under `public/models/meshy/pride-parade-float/` with checksum in `art/pride-parade-float/README.md`; `docs/assets.md` and `credits.ts` updated together. Loaded through `AssetSlot` so a failed load leaves the rest of the parade rolling.
+
+Closes [#897](https://github.com/dpologdvinity/daydaze/issues/897) (part of [#873](https://github.com/dpologdvinity/daydaze/issues/873)).
