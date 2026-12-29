@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1700 feat(avatar): MakeHuman iris textures as eye pattern options](https://github.com/dpologdvinity/daydaze/pull/1700)
+
+Merged 2026-12-29 00:14 UTC. [8 screenshots](pr-1700-feat-avatar-makehuman-iris-textures-as-e/README.md)
+
+<a href="pr-1700-feat-avatar-makehuman-iris-textures-as-e/"><img src="pr-1700-feat-avatar-makehuman-iris-textures-as-e/shot-eyetile-hair-bald-iris-bluegreen-skin-29.jpg" alt="shot-eyetile-hair-bald-iris-bluegreen-skin-29.jpg"></a>
+
 ## [#1715 feat(city): add pizza and croissant displays from the food collection](https://github.com/dpologdvinity/daydaze/pull/1715)
 
 Merged 2026-12-28 22:43 UTC. [2 screenshots](pr-1715-feat-city-add-pizza-and-croissant-displa/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 22:40 UTC. [8 screenshots](pr-1658-feat-avatar-mesh-eyelash-st
 
 Merged 2026-12-28 22:17 UTC. [3 screenshots](pr-1703-fix-graphics-honor-model-detail-across-p/README.md)
 
-<a href="pr-1703-fix-graphics-honor-model-detail-across-p/"><img src="pr-1703-fix-graphics-honor-model-detail-across-p/apartment-grow-high.jpg" alt="apartment-grow-high.jpg"></a>
+<a href="pr-1703-fix-graphics-honor-model-detail-across-p/"><img src="pr-1703-fix-graphics-honor-model-detail-across-p/apartment-grow-high.jpg" width="320" alt="apartment-grow-high.jpg"></a>
 
 ## [#1686 feat(avatar): skin redness, hyperpigmentation and tan lines](https://github.com/dpologdvinity/daydaze/pull/1686)
 

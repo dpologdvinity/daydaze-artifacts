@@ -6,7 +6,7 @@ Merged 2026-12-28 22:43 UTC as `669a210`. [All weeks](../../../README.md)
 
 Issues: [#1413](https://github.com/dpologdvinity/daydaze/issues/1413)
 
-Previous: [#1658 feat(avatar): mesh eyelash styles from the MakeHuman packs](../../2026-W53/pr-1658-feat-avatar-mesh-eyelash-styles-from-the/README.md)
+Previous: [#1658 feat(avatar): mesh eyelash styles from the MakeHuman packs](../../2026-W53/pr-1658-feat-avatar-mesh-eyelash-styles-from-the/README.md) | Next: [#1700 feat(avatar): MakeHuman iris textures as eye pattern options](../../2026-W53/pr-1700-feat-avatar-makehuman-iris-textures-as-e/README.md)
 
 ## What this PR did
 

@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 26 |
+| [2026-W53](shots/2026-W53/) | 27 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1700 feat(avatar): MakeHuman iris textures as eye pattern options](https://github.com/dpologdvinity/daydaze/pull/1700)
+
+Merged 2026-12-29 00:14 UTC
+
+<a href="shots/2026-W53/pr-1700-feat-avatar-makehuman-iris-textures-as-e/"><img src="shots/2026-W53/pr-1700-feat-avatar-makehuman-iris-textures-as-e/shot-eyetile-hair-bald-iris-bluegreen-skin-29.jpg" width="320" alt="shot-eyetile-hair-bald-iris-bluegreen-skin-29.jpg"></a>
 
 ### [#1715 feat(city): add pizza and croissant displays from the food collection](https://github.com/dpologdvinity/daydaze/pull/1715)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 18:09 UTC
 Merged 2026-12-28 18:07 UTC
 
 <a href="shots/2026-W53/pr-1670-feat-avatar-any-skin-color-not-only-the/"><img src="shots/2026-W53/pr-1670-feat-avatar-any-skin-color-not-only-the/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>
-
-### [#1673 feat(avatar): heterochromia, a right eye with its own color](https://github.com/dpologdvinity/daydaze/pull/1673)
-
-Merged 2026-12-28 18:07 UTC
-
-<a href="shots/2026-W53/pr-1673-feat-avatar-heterochromia-a-right-eye-wi/"><img src="shots/2026-W53/pr-1673-feat-avatar-heterochromia-a-right-eye-wi/shot-eyetile-eye2-3f7a4a-hair-bald.jpg" width="320" alt="shot-eyetile-eye2-3f7a4a-hair-bald.jpg"></a>
