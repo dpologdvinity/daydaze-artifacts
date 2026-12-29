@@ -6,7 +6,7 @@ Merged 2026-12-29 00:17 UTC as `d741d33`. [All weeks](../../../README.md)
 
 Issues: [#1487](https://github.com/dpologdvinity/daydaze/issues/1487)
 
-Previous: [#1700 feat(avatar): MakeHuman iris textures as eye pattern options](../../2026-W53/pr-1700-feat-avatar-makehuman-iris-textures-as-e/README.md)
+Previous: [#1683 fix(avatar): mask the skin every garment covers instead of sinking it](../../2026-W53/pr-1683-fix-avatar-mask-the-skin-every-garment-c/README.md)
 
 ## What this PR did
 

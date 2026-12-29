@@ -8,6 +8,12 @@ Merged 2026-12-29 00:17 UTC. [2 screenshots](pr-1722-feat-crafting-restore-a-vin
 
 <a href="pr-1722-feat-crafting-restore-a-vintage-cabinet/"><img src="pr-1722-feat-crafting-restore-a-vintage-cabinet/apartment-restored-cabinets.jpg" alt="apartment-restored-cabinets.jpg"></a>
 
+## [#1683 fix(avatar): mask the skin every garment covers instead of sinking it](https://github.com/dpologdvinity/daydaze/pull/1683)
+
+Merged 2026-12-29 00:16 UTC. [8 screenshots](pr-1683-fix-avatar-mask-the-skin-every-garment-c/README.md)
+
+<a href="pr-1683-fix-avatar-mask-the-skin-every-garment-c/"><img src="pr-1683-fix-avatar-mask-the-skin-every-garment-c/body-swim-bikini.jpg" alt="body-swim-bikini.jpg"></a>
+
 ## [#1700 feat(avatar): MakeHuman iris textures as eye pattern options](https://github.com/dpologdvinity/daydaze/pull/1700)
 
 Merged 2026-12-29 00:14 UTC. [8 screenshots](pr-1700-feat-avatar-makehuman-iris-textures-as-e/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-29 00:14 UTC. [8 screenshots](pr-1700-feat-avatar-makehuman-iris-
 
 Merged 2026-12-28 22:43 UTC. [2 screenshots](pr-1715-feat-city-add-pizza-and-croissant-displa/README.md)
 
-<a href="pr-1715-feat-city-add-pizza-and-croissant-displa/"><img src="pr-1715-feat-city-add-pizza-and-croissant-displa/street-food-tasting-table-high.jpg" alt="street-food-tasting-table-high.jpg"></a>
+<a href="pr-1715-feat-city-add-pizza-and-croissant-displa/"><img src="pr-1715-feat-city-add-pizza-and-croissant-displa/street-food-tasting-table-high.jpg" width="320" alt="street-food-tasting-table-high.jpg"></a>
 
 ## [#1658 feat(avatar): mesh eyelash styles from the MakeHuman packs](https://github.com/dpologdvinity/daydaze/pull/1658)
 

@@ -6,7 +6,7 @@ Merged 2026-12-29 00:14 UTC as `123be6c`. [All weeks](../../../README.md)
 
 Issues: [#1699](https://github.com/dpologdvinity/daydaze/issues/1699)
 
-Previous: [#1715 feat(city): add pizza and croissant displays from the food collection](../../2026-W53/pr-1715-feat-city-add-pizza-and-croissant-displa/README.md) | Next: [#1722 feat(crafting): restore a vintage cabinet at the apartment workbench](../../2026-W53/pr-1722-feat-crafting-restore-a-vintage-cabinet/README.md)
+Previous: [#1715 feat(city): add pizza and croissant displays from the food collection](../../2026-W53/pr-1715-feat-city-add-pizza-and-croissant-displa/README.md) | Next: [#1683 fix(avatar): mask the skin every garment covers instead of sinking it](../../2026-W53/pr-1683-fix-avatar-mask-the-skin-every-garment-c/README.md)
 
 ## What this PR did
 

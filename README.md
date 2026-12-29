@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 28 |
+| [2026-W53](shots/2026-W53/) | 29 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
@@ -20,6 +20,12 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 Merged 2026-12-29 00:17 UTC
 
 <a href="shots/2026-W53/pr-1722-feat-crafting-restore-a-vintage-cabinet/"><img src="shots/2026-W53/pr-1722-feat-crafting-restore-a-vintage-cabinet/apartment-restored-cabinets.jpg" width="320" alt="apartment-restored-cabinets.jpg"></a>
+
+### [#1683 fix(avatar): mask the skin every garment covers instead of sinking it](https://github.com/dpologdvinity/daydaze/pull/1683)
+
+Merged 2026-12-29 00:16 UTC
+
+<a href="shots/2026-W53/pr-1683-fix-avatar-mask-the-skin-every-garment-c/"><img src="shots/2026-W53/pr-1683-fix-avatar-mask-the-skin-every-garment-c/body-swim-bikini.jpg" width="320" alt="body-swim-bikini.jpg"></a>
 
 ### [#1700 feat(avatar): MakeHuman iris textures as eye pattern options](https://github.com/dpologdvinity/daydaze/pull/1700)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 20:25 UTC
 Merged 2026-12-28 20:18 UTC
 
 <a href="shots/2026-W53/pr-1690-feat-city-replace-trashcan-glb-with-quat/"><img src="shots/2026-W53/pr-1690-feat-city-replace-trashcan-glb-with-quat/city-day.jpg" width="320" alt="city-day.jpg"></a>
-
-### [#1680 feat(catwalk): offline fashion show in the Runway Walk](https://github.com/dpologdvinity/daydaze/pull/1680)
-
-Merged 2026-12-28 18:09 UTC
-
-<a href="shots/2026-W53/pr-1680-feat-catwalk-offline-fashion-show-in-the/"><img src="shots/2026-W53/pr-1680-feat-catwalk-offline-fashion-show-in-the/catwalk-theme.jpg" width="320" alt="catwalk-theme.jpg"></a>
