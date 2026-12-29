@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 41 |
+| [2026-W53](shots/2026-W53/) | 42 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
@@ -63,14 +63,14 @@ Merged 2026-12-29 20:38 UTC
 
 <a href="shots/2026-W53/pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/"><img src="shots/2026-W53/pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/aquarium.jpg" width="320" alt="aquarium.jpg"></a>
 
+### [#2160 fix(open-water): flip seabed triangle winding](https://github.com/dpologdvinity/daydaze/pull/2160)
+
+Merged 2026-12-29 20:38 UTC
+
+<a href="shots/2026-W53/pr-2160-fix-open-water-flip-seabed-triangle-wind/"><img src="shots/2026-W53/pr-2160-fix-open-water-flip-seabed-triangle-wind/open-water.jpg" width="320" alt="open-water.jpg"></a>
+
 ### [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC
 
 <a href="shots/2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/"><img src="shots/2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/shot-eyetile-hair-bald-makeup-01000400000000006000000000000000000-men-1.jpg" width="320" alt="shot-eyetile-hair-bald-makeup-01000400000000006000000000000000000-men-1.jpg"></a>
-
-### [#1713 feat(garden): reward first bouquets and share displays with visitors](https://github.com/dpologdvinity/daydaze/pull/1713)
-
-Merged 2026-12-29 01:51 UTC
-
-<a href="shots/2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/"><img src="shots/2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>

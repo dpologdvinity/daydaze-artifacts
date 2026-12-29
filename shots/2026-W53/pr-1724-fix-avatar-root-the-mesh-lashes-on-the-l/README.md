@@ -6,7 +6,7 @@ Merged 2026-12-29 02:56 UTC as `130eb66`. [All weeks](../../../README.md)
 
 Issues: [#1678](https://github.com/dpologdvinity/daydaze/issues/1678)
 
-Previous: [#1713 feat(garden): reward first bouquets and share displays with visitors](../../2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/README.md) | Next: [#2161 fix(aquarium): arch shark-tunnel glass half-pipe over aisle](../../2026-W53/pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/README.md)
+Previous: [#1713 feat(garden): reward first bouquets and share displays with visitors](../../2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/README.md) | Next: [#2160 fix(open-water): flip seabed triangle winding](../../2026-W53/pr-2160-fix-open-water-flip-seabed-triangle-wind/README.md)
 
 ## What this PR did
 

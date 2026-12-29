@@ -6,7 +6,7 @@ Merged 2026-12-29 20:38 UTC as `a535fd1`. [All weeks](../../../README.md)
 
 Issues: [#2067](https://github.com/dpologdvinity/daydaze/issues/2067)
 
-Previous: [#1724 fix(avatar): root the mesh lashes on the lid margin](../../2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md) | Next: [#2162 fix(amusement-park): tilt Super Slide chain-lift rail toward tower](../../2026-W53/pr-2162-fix-amusement-park-tilt-super-slide-chai/README.md)
+Previous: [#2160 fix(open-water): flip seabed triangle winding](../../2026-W53/pr-2160-fix-open-water-flip-seabed-triangle-wind/README.md) | Next: [#2162 fix(amusement-park): tilt Super Slide chain-lift rail toward tower](../../2026-W53/pr-2162-fix-amusement-park-tilt-super-slide-chai/README.md)
 
 ## What this PR did
 

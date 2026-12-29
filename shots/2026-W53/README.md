@@ -50,6 +50,12 @@ Merged 2026-12-29 20:38 UTC. [1 screenshot](pr-2161-fix-aquarium-arch-shark-tunn
 
 <a href="pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/"><img src="pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/aquarium.jpg" width="320" alt="aquarium.jpg"></a>
 
+## [#2160 fix(open-water): flip seabed triangle winding](https://github.com/dpologdvinity/daydaze/pull/2160)
+
+Merged 2026-12-29 20:38 UTC. [1 screenshot](pr-2160-fix-open-water-flip-seabed-triangle-wind/README.md)
+
+<a href="pr-2160-fix-open-water-flip-seabed-triangle-wind/"><img src="pr-2160-fix-open-water-flip-seabed-triangle-wind/open-water.jpg" width="320" alt="open-water.jpg"></a>
+
 ## [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC. [6 screenshots](pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md)
