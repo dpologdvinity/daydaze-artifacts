@@ -6,7 +6,7 @@ Merged 2026-12-29 20:39 UTC as `aa4b2cc`. [All weeks](../../../README.md)
 
 Issues: [#2052](https://github.com/dpologdvinity/daydaze/issues/2052)
 
-Previous: [#1724 fix(avatar): root the mesh lashes on the lid margin](../../2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md)
+Previous: [#2168 fix(galleria): alternate truss diagonals by loop index](../../2026-W53/pr-2168-fix-galleria-alternate-truss-diagonals-b/README.md)
 
 ## What this PR did
 

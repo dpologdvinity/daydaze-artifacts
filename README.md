@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 34 |
+| [2026-W53](shots/2026-W53/) | 35 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
@@ -20,6 +20,12 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 Merged 2026-12-29 20:39 UTC
 
 <a href="shots/2026-W53/pr-2169-fix-courtside-set-repeatwrapping-on-chai/"><img src="shots/2026-W53/pr-2169-fix-courtside-set-repeatwrapping-on-chai/courtside.jpg" width="320" alt="courtside.jpg"></a>
+
+### [#2168 fix(galleria): alternate truss diagonals by loop index](https://github.com/dpologdvinity/daydaze/pull/2168)
+
+Merged 2026-12-29 20:39 UTC
+
+<a href="shots/2026-W53/pr-2168-fix-galleria-alternate-truss-diagonals-b/"><img src="shots/2026-W53/pr-2168-fix-galleria-alternate-truss-diagonals-b/galleria-arch.jpg" width="320" alt="galleria-arch.jpg"></a>
 
 ### [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
@@ -68,9 +74,3 @@ Merged 2026-12-29 00:14 UTC
 Merged 2026-12-28 22:43 UTC
 
 <a href="shots/2026-W53/pr-1715-feat-city-add-pizza-and-croissant-displa/"><img src="shots/2026-W53/pr-1715-feat-city-add-pizza-and-croissant-displa/street-food-tasting-table-high.jpg" width="320" alt="street-food-tasting-table-high.jpg"></a>
-
-### [#1658 feat(avatar): mesh eyelash styles from the MakeHuman packs](https://github.com/dpologdvinity/daydaze/pull/1658)
-
-Merged 2026-12-28 22:40 UTC
-
-<a href="shots/2026-W53/pr-1658-feat-avatar-mesh-eyelash-styles-from-the/"><img src="shots/2026-W53/pr-1658-feat-avatar-mesh-eyelash-styles-from-the/lashes-mh-default.jpg" width="320" alt="lashes-mh-default.jpg"></a>

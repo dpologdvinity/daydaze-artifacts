@@ -8,6 +8,12 @@ Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2169-fix-courtside-set-repeatwrap
 
 <a href="pr-2169-fix-courtside-set-repeatwrapping-on-chai/"><img src="pr-2169-fix-courtside-set-repeatwrapping-on-chai/courtside.jpg" alt="courtside.jpg"></a>
 
+## [#2168 fix(galleria): alternate truss diagonals by loop index](https://github.com/dpologdvinity/daydaze/pull/2168)
+
+Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2168-fix-galleria-alternate-truss-diagonals-b/README.md)
+
+<a href="pr-2168-fix-galleria-alternate-truss-diagonals-b/"><img src="pr-2168-fix-galleria-alternate-truss-diagonals-b/galleria-arch.jpg" alt="galleria-arch.jpg"></a>
+
 ## [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC. [6 screenshots](pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-29 02:56 UTC. [6 screenshots](pr-1724-fix-avatar-root-the-mesh-la
 
 Merged 2026-12-29 01:51 UTC. [6 screenshots](pr-1713-feat-garden-reward-first-bouquets-and-sh/README.md)
 
-<a href="pr-1713-feat-garden-reward-first-bouquets-and-sh/"><img src="pr-1713-feat-garden-reward-first-bouquets-and-sh/apartment-photos.jpg" alt="apartment-photos.jpg"></a>
+<a href="pr-1713-feat-garden-reward-first-bouquets-and-sh/"><img src="pr-1713-feat-garden-reward-first-bouquets-and-sh/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>
 
 ## [#1698 feat(avatar): iris size and limbal ring sliders](https://github.com/dpologdvinity/daydaze/pull/1698)
 
