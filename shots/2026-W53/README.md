@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2169 fix(courtside): set RepeatWrapping on chain-link WIRE map](https://github.com/dpologdvinity/daydaze/pull/2169)
+
+Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2169-fix-courtside-set-repeatwrapping-on-chai/README.md)
+
+<a href="pr-2169-fix-courtside-set-repeatwrapping-on-chai/"><img src="pr-2169-fix-courtside-set-repeatwrapping-on-chai/courtside.jpg" alt="courtside.jpg"></a>
+
 ## [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC. [6 screenshots](pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-29 01:51 UTC. [6 screenshots](pr-1713-feat-garden-reward-first-bo
 
 Merged 2026-12-29 01:05 UTC. [5 screenshots](pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/README.md)
 
-<a href="pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/"><img src="pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/doll-eyes-iris-size-minus.jpg" alt="doll-eyes-iris-size-minus.jpg"></a>
+<a href="pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/"><img src="pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/doll-eyes-iris-size-minus.jpg" width="320" alt="doll-eyes-iris-size-minus.jpg"></a>
 
 ## [#1718 feat(city): build Little Manila plaza paving, seating, lights and stage props](https://github.com/dpologdvinity/daydaze/pull/1718)
 

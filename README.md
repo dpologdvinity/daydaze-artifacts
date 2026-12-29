@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 33 |
+| [2026-W53](shots/2026-W53/) | 34 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2169 fix(courtside): set RepeatWrapping on chain-link WIRE map](https://github.com/dpologdvinity/daydaze/pull/2169)
+
+Merged 2026-12-29 20:39 UTC
+
+<a href="shots/2026-W53/pr-2169-fix-courtside-set-repeatwrapping-on-chai/"><img src="shots/2026-W53/pr-2169-fix-courtside-set-repeatwrapping-on-chai/courtside.jpg" width="320" alt="courtside.jpg"></a>
 
 ### [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 22:43 UTC
 Merged 2026-12-28 22:40 UTC
 
 <a href="shots/2026-W53/pr-1658-feat-avatar-mesh-eyelash-styles-from-the/"><img src="shots/2026-W53/pr-1658-feat-avatar-mesh-eyelash-styles-from-the/lashes-mh-default.jpg" width="320" alt="lashes-mh-default.jpg"></a>
-
-### [#1703 fix(graphics): honor model detail across props and wardrobe](https://github.com/dpologdvinity/daydaze/pull/1703)
-
-Merged 2026-12-28 22:17 UTC
-
-<a href="shots/2026-W53/pr-1703-fix-graphics-honor-model-detail-across-p/"><img src="shots/2026-W53/pr-1703-fix-graphics-honor-model-detail-across-p/apartment-grow-high.jpg" width="320" alt="apartment-grow-high.jpg"></a>
