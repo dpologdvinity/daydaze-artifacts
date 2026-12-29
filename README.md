@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 32 |
+| [2026-W53](shots/2026-W53/) | 33 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
+
+Merged 2026-12-29 02:56 UTC
+
+<a href="shots/2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/"><img src="shots/2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/shot-eyetile-hair-bald-makeup-01000400000000006000000000000000000-men-1.jpg" width="320" alt="shot-eyetile-hair-bald-makeup-01000400000000006000000000000000000-men-1.jpg"></a>
 
 ### [#1713 feat(garden): reward first bouquets and share displays with visitors](https://github.com/dpologdvinity/daydaze/pull/1713)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 22:40 UTC
 Merged 2026-12-28 22:17 UTC
 
 <a href="shots/2026-W53/pr-1703-fix-graphics-honor-model-detail-across-p/"><img src="shots/2026-W53/pr-1703-fix-graphics-honor-model-detail-across-p/apartment-grow-high.jpg" width="320" alt="apartment-grow-high.jpg"></a>
-
-### [#1686 feat(avatar): skin redness, hyperpigmentation and tan lines](https://github.com/dpologdvinity/daydaze/pull/1686)
-
-Merged 2026-12-28 21:52 UTC
-
-<a href="shots/2026-W53/pr-1686-feat-avatar-skin-redness-hyperpigmentati/"><img src="shots/2026-W53/pr-1686-feat-avatar-skin-redness-hyperpigmentati/shot-face-skin-20-makeup-01000400000000000000000000000000001-hair-bald.jpg" width="320" alt="shot-face-skin-20-makeup-01000400000000000000000000000000001-hair-bald.jpg"></a>

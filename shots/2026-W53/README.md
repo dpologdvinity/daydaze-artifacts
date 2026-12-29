@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
+
+Merged 2026-12-29 02:56 UTC. [6 screenshots](pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md)
+
+<a href="pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/"><img src="pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/shot-eyetile-hair-bald-makeup-01000400000000006000000000000000000-men-1.jpg" alt="shot-eyetile-hair-bald-makeup-01000400000000006000000000000000000-men-1.jpg"></a>
+
 ## [#1713 feat(garden): reward first bouquets and share displays with visitors](https://github.com/dpologdvinity/daydaze/pull/1713)
 
 Merged 2026-12-29 01:51 UTC. [6 screenshots](pr-1713-feat-garden-reward-first-bouquets-and-sh/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-29 01:05 UTC. [5 screenshots](pr-1698-feat-avatar-iris-size-and-l
 
 Merged 2026-12-29 00:27 UTC. [3 screenshots](pr-1718-feat-city-build-little-manila-plaza-pavi/README.md)
 
-<a href="pr-1718-feat-city-build-little-manila-plaza-pavi/"><img src="pr-1718-feat-city-build-little-manila-plaza-pavi/room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg" alt="room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg"></a>
+<a href="pr-1718-feat-city-build-little-manila-plaza-pavi/"><img src="pr-1718-feat-city-build-little-manila-plaza-pavi/room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg" width="320" alt="room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg"></a>
 
 ## [#1722 feat(crafting): restore a vintage cabinet at the apartment workbench](https://github.com/dpologdvinity/daydaze/pull/1722)
 

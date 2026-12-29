@@ -6,7 +6,7 @@ Merged 2026-12-29 01:51 UTC as `c6d5977`. [All weeks](../../../README.md)
 
 Issues: [#1489](https://github.com/dpologdvinity/daydaze/issues/1489)
 
-Previous: [#1698 feat(avatar): iris size and limbal ring sliders](../../2026-W53/pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/README.md)
+Previous: [#1698 feat(avatar): iris size and limbal ring sliders](../../2026-W53/pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/README.md) | Next: [#1724 fix(avatar): root the mesh lashes on the lid margin](../../2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md)
 
 ## What this PR did
 
