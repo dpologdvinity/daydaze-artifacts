@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2131 fix(rooms): address activity room audit findings](https://github.com/dpologdvinity/daydaze/pull/2131)
+
+Merged 2026-12-29 23:34 UTC. [4 screenshots](pr-2131-fix-rooms-address-activity-room-audit-fi/README.md)
+
+<a href="pr-2131-fix-rooms-address-activity-room-audit-fi/"><img src="pr-2131-fix-rooms-address-activity-room-audit-fi/driving-range-bays.jpg" alt="driving-range-bays.jpg"></a>
+
 ## [#2169 fix(courtside): set RepeatWrapping on chain-link WIRE map](https://github.com/dpologdvinity/daydaze/pull/2169)
 
 Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2169-fix-courtside-set-repeatwrapping-on-chai/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2168-fix-galleria-alternate-truss
 
 Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2167-fix-galleria-un-invert-spot-light-beam-c/README.md)
 
-<a href="pr-2167-fix-galleria-un-invert-spot-light-beam-c/"><img src="pr-2167-fix-galleria-un-invert-spot-light-beam-c/galleria-arch.jpg" alt="galleria-arch.jpg"></a>
+<a href="pr-2167-fix-galleria-un-invert-spot-light-beam-c/"><img src="pr-2167-fix-galleria-un-invert-spot-light-beam-c/galleria-arch.jpg" width="320" alt="galleria-arch.jpg"></a>
 
 ## [#2166 fix(studio): point piano mic stand booms toward piano](https://github.com/dpologdvinity/daydaze/pull/2166)
 

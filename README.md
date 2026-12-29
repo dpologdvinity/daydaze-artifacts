@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 42 |
+| [2026-W53](shots/2026-W53/) | 43 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2131 fix(rooms): address activity room audit findings](https://github.com/dpologdvinity/daydaze/pull/2131)
+
+Merged 2026-12-29 23:34 UTC
+
+<a href="shots/2026-W53/pr-2131-fix-rooms-address-activity-room-audit-fi/"><img src="shots/2026-W53/pr-2131-fix-rooms-address-activity-room-audit-fi/driving-range-bays.jpg" width="320" alt="driving-range-bays.jpg"></a>
 
 ### [#2169 fix(courtside): set RepeatWrapping on chain-link WIRE map](https://github.com/dpologdvinity/daydaze/pull/2169)
 
@@ -68,9 +74,3 @@ Merged 2026-12-29 20:38 UTC
 Merged 2026-12-29 20:38 UTC
 
 <a href="shots/2026-W53/pr-2160-fix-open-water-flip-seabed-triangle-wind/"><img src="shots/2026-W53/pr-2160-fix-open-water-flip-seabed-triangle-wind/open-water.jpg" width="320" alt="open-water.jpg"></a>
-
-### [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
-
-Merged 2026-12-29 02:56 UTC
-
-<a href="shots/2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/"><img src="shots/2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/shot-eyetile-hair-bald-makeup-01000400000000006000000000000000000-men-1.jpg" width="320" alt="shot-eyetile-hair-bald-makeup-01000400000000006000000000000000000-men-1.jpg"></a>
