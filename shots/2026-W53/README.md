@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1718 feat(city): build Little Manila plaza paving, seating, lights and stage props](https://github.com/dpologdvinity/daydaze/pull/1718)
+
+Merged 2026-12-29 00:27 UTC. [3 screenshots](pr-1718-feat-city-build-little-manila-plaza-pavi/README.md)
+
+<a href="pr-1718-feat-city-build-little-manila-plaza-pavi/"><img src="pr-1718-feat-city-build-little-manila-plaza-pavi/room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg" alt="room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg"></a>
+
 ## [#1722 feat(crafting): restore a vintage cabinet at the apartment workbench](https://github.com/dpologdvinity/daydaze/pull/1722)
 
 Merged 2026-12-29 00:17 UTC. [2 screenshots](pr-1722-feat-crafting-restore-a-vintage-cabinet/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-29 00:16 UTC. [8 screenshots](pr-1683-fix-avatar-mask-the-skin-ev
 
 Merged 2026-12-29 00:14 UTC. [8 screenshots](pr-1700-feat-avatar-makehuman-iris-textures-as-e/README.md)
 
-<a href="pr-1700-feat-avatar-makehuman-iris-textures-as-e/"><img src="pr-1700-feat-avatar-makehuman-iris-textures-as-e/shot-eyetile-hair-bald-iris-bluegreen-skin-29.jpg" alt="shot-eyetile-hair-bald-iris-bluegreen-skin-29.jpg"></a>
+<a href="pr-1700-feat-avatar-makehuman-iris-textures-as-e/"><img src="pr-1700-feat-avatar-makehuman-iris-textures-as-e/shot-eyetile-hair-bald-iris-bluegreen-skin-29.jpg" width="320" alt="shot-eyetile-hair-bald-iris-bluegreen-skin-29.jpg"></a>
 
 ## [#1715 feat(city): add pizza and croissant displays from the food collection](https://github.com/dpologdvinity/daydaze/pull/1715)
 

@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 29 |
+| [2026-W53](shots/2026-W53/) | 30 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1718 feat(city): build Little Manila plaza paving, seating, lights and stage props](https://github.com/dpologdvinity/daydaze/pull/1718)
+
+Merged 2026-12-29 00:27 UTC
+
+<a href="shots/2026-W53/pr-1718-feat-city-build-little-manila-plaza-pavi/"><img src="shots/2026-W53/pr-1718-feat-city-build-little-manila-plaza-pavi/room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg" width="320" alt="room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg"></a>
 
 ### [#1722 feat(crafting): restore a vintage cabinet at the apartment workbench](https://github.com/dpologdvinity/daydaze/pull/1722)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 20:28 UTC
 Merged 2026-12-28 20:25 UTC
 
 <a href="shots/2026-W53/pr-1691-feat-dialogue-sloane-s-runway-theme-line/"><img src="shots/2026-W53/pr-1691-feat-dialogue-sloane-s-runway-theme-line/catwalk-sloane.jpg" width="320" alt="catwalk-sloane.jpg"></a>
-
-### [#1690 feat(city): replace trashcan.glb with Quaternius CC0 model](https://github.com/dpologdvinity/daydaze/pull/1690)
-
-Merged 2026-12-28 20:18 UTC
-
-<a href="shots/2026-W53/pr-1690-feat-city-replace-trashcan-glb-with-quat/"><img src="shots/2026-W53/pr-1690-feat-city-replace-trashcan-glb-with-quat/city-day.jpg" width="320" alt="city-day.jpg"></a>

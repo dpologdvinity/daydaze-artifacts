@@ -6,7 +6,7 @@ Merged 2026-12-29 00:17 UTC as `d741d33`. [All weeks](../../../README.md)
 
 Issues: [#1487](https://github.com/dpologdvinity/daydaze/issues/1487)
 
-Previous: [#1683 fix(avatar): mask the skin every garment covers instead of sinking it](../../2026-W53/pr-1683-fix-avatar-mask-the-skin-every-garment-c/README.md)
+Previous: [#1683 fix(avatar): mask the skin every garment covers instead of sinking it](../../2026-W53/pr-1683-fix-avatar-mask-the-skin-every-garment-c/README.md) | Next: [#1718 feat(city): build Little Manila plaza paving, seating, lights and stage props](../../2026-W53/pr-1718-feat-city-build-little-manila-plaza-pavi/README.md)
 
 ## What this PR did
 
