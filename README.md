@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 36 |
+| [2026-W53](shots/2026-W53/) | 37 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
@@ -32,6 +32,12 @@ Merged 2026-12-29 20:39 UTC
 Merged 2026-12-29 20:39 UTC
 
 <a href="shots/2026-W53/pr-2167-fix-galleria-un-invert-spot-light-beam-c/"><img src="shots/2026-W53/pr-2167-fix-galleria-un-invert-spot-light-beam-c/galleria-arch.jpg" width="320" alt="galleria-arch.jpg"></a>
+
+### [#2166 fix(studio): point piano mic stand booms toward piano](https://github.com/dpologdvinity/daydaze/pull/2166)
+
+Merged 2026-12-29 20:39 UTC
+
+<a href="shots/2026-W53/pr-2166-fix-studio-point-piano-mic-stand-booms-t/"><img src="shots/2026-W53/pr-2166-fix-studio-point-piano-mic-stand-booms-t/music-studio.jpg" width="320" alt="music-studio.jpg"></a>
 
 ### [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
@@ -68,9 +74,3 @@ Merged 2026-12-29 00:17 UTC
 Merged 2026-12-29 00:16 UTC
 
 <a href="shots/2026-W53/pr-1683-fix-avatar-mask-the-skin-every-garment-c/"><img src="shots/2026-W53/pr-1683-fix-avatar-mask-the-skin-every-garment-c/body-swim-bikini.jpg" width="320" alt="body-swim-bikini.jpg"></a>
-
-### [#1700 feat(avatar): MakeHuman iris textures as eye pattern options](https://github.com/dpologdvinity/daydaze/pull/1700)
-
-Merged 2026-12-29 00:14 UTC
-
-<a href="shots/2026-W53/pr-1700-feat-avatar-makehuman-iris-textures-as-e/"><img src="shots/2026-W53/pr-1700-feat-avatar-makehuman-iris-textures-as-e/shot-eyetile-hair-bald-iris-bluegreen-skin-29.jpg" width="320" alt="shot-eyetile-hair-bald-iris-bluegreen-skin-29.jpg"></a>

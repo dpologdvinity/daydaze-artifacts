@@ -20,6 +20,12 @@ Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2167-fix-galleria-un-invert-spot-
 
 <a href="pr-2167-fix-galleria-un-invert-spot-light-beam-c/"><img src="pr-2167-fix-galleria-un-invert-spot-light-beam-c/galleria-arch.jpg" alt="galleria-arch.jpg"></a>
 
+## [#2166 fix(studio): point piano mic stand booms toward piano](https://github.com/dpologdvinity/daydaze/pull/2166)
+
+Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2166-fix-studio-point-piano-mic-stand-booms-t/README.md)
+
+<a href="pr-2166-fix-studio-point-piano-mic-stand-booms-t/"><img src="pr-2166-fix-studio-point-piano-mic-stand-booms-t/music-studio.jpg" width="320" alt="music-studio.jpg"></a>
+
 ## [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC. [6 screenshots](pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md)
