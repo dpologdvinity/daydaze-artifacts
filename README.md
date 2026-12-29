@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 27 |
+| [2026-W53](shots/2026-W53/) | 28 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1722 feat(crafting): restore a vintage cabinet at the apartment workbench](https://github.com/dpologdvinity/daydaze/pull/1722)
+
+Merged 2026-12-29 00:17 UTC
+
+<a href="shots/2026-W53/pr-1722-feat-crafting-restore-a-vintage-cabinet/"><img src="shots/2026-W53/pr-1722-feat-crafting-restore-a-vintage-cabinet/apartment-restored-cabinets.jpg" width="320" alt="apartment-restored-cabinets.jpg"></a>
 
 ### [#1700 feat(avatar): MakeHuman iris textures as eye pattern options](https://github.com/dpologdvinity/daydaze/pull/1700)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 20:18 UTC
 Merged 2026-12-28 18:09 UTC
 
 <a href="shots/2026-W53/pr-1680-feat-catwalk-offline-fashion-show-in-the/"><img src="shots/2026-W53/pr-1680-feat-catwalk-offline-fashion-show-in-the/catwalk-theme.jpg" width="320" alt="catwalk-theme.jpg"></a>
-
-### [#1670 feat(avatar): any skin color, not only the catalog tones](https://github.com/dpologdvinity/daydaze/pull/1670)
-
-Merged 2026-12-28 18:07 UTC
-
-<a href="shots/2026-W53/pr-1670-feat-avatar-any-skin-color-not-only-the/"><img src="shots/2026-W53/pr-1670-feat-avatar-any-skin-color-not-only-the/closet-mirror.jpg" width="320" alt="closet-mirror.jpg"></a>

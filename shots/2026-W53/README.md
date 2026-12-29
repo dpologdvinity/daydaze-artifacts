@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1722 feat(crafting): restore a vintage cabinet at the apartment workbench](https://github.com/dpologdvinity/daydaze/pull/1722)
+
+Merged 2026-12-29 00:17 UTC. [2 screenshots](pr-1722-feat-crafting-restore-a-vintage-cabinet/README.md)
+
+<a href="pr-1722-feat-crafting-restore-a-vintage-cabinet/"><img src="pr-1722-feat-crafting-restore-a-vintage-cabinet/apartment-restored-cabinets.jpg" alt="apartment-restored-cabinets.jpg"></a>
+
 ## [#1700 feat(avatar): MakeHuman iris textures as eye pattern options](https://github.com/dpologdvinity/daydaze/pull/1700)
 
 Merged 2026-12-29 00:14 UTC. [8 screenshots](pr-1700-feat-avatar-makehuman-iris-textures-as-e/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-28 22:43 UTC. [2 screenshots](pr-1715-feat-city-add-pizza-and-cro
 
 Merged 2026-12-28 22:40 UTC. [8 screenshots](pr-1658-feat-avatar-mesh-eyelash-styles-from-the/README.md)
 
-<a href="pr-1658-feat-avatar-mesh-eyelash-styles-from-the/"><img src="pr-1658-feat-avatar-mesh-eyelash-styles-from-the/lashes-mh-default.jpg" alt="lashes-mh-default.jpg"></a>
+<a href="pr-1658-feat-avatar-mesh-eyelash-styles-from-the/"><img src="pr-1658-feat-avatar-mesh-eyelash-styles-from-the/lashes-mh-default.jpg" width="320" alt="lashes-mh-default.jpg"></a>
 
 ## [#1703 fix(graphics): honor model detail across props and wardrobe](https://github.com/dpologdvinity/daydaze/pull/1703)
 
