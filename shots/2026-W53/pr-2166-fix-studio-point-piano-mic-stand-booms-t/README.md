@@ -6,7 +6,7 @@ Merged 2026-12-29 20:39 UTC as `15c8f46`. [All weeks](../../../README.md)
 
 Issues: [#2059](https://github.com/dpologdvinity/daydaze/issues/2059)
 
-Previous: [#1724 fix(avatar): root the mesh lashes on the lid margin](../../2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md) | Next: [#2167 fix(galleria): un-invert spot-light beam cones](../../2026-W53/pr-2167-fix-galleria-un-invert-spot-light-beam-c/README.md)
+Previous: [#2165 fix(roller-rink): skate counterclockwise to match rules board](../../2026-W53/pr-2165-fix-roller-rink-skate-counterclockwise-t/README.md) | Next: [#2167 fix(galleria): un-invert spot-light beam cones](../../2026-W53/pr-2167-fix-galleria-un-invert-spot-light-beam-c/README.md)
 
 ## What this PR did
 

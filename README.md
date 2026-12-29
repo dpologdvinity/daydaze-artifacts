@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 37 |
+| [2026-W53](shots/2026-W53/) | 38 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
@@ -39,6 +39,12 @@ Merged 2026-12-29 20:39 UTC
 
 <a href="shots/2026-W53/pr-2166-fix-studio-point-piano-mic-stand-booms-t/"><img src="shots/2026-W53/pr-2166-fix-studio-point-piano-mic-stand-booms-t/music-studio.jpg" width="320" alt="music-studio.jpg"></a>
 
+### [#2165 fix(roller-rink): skate counterclockwise to match rules board](https://github.com/dpologdvinity/daydaze/pull/2165)
+
+Merged 2026-12-29 20:39 UTC
+
+<a href="shots/2026-W53/pr-2165-fix-roller-rink-skate-counterclockwise-t/"><img src="shots/2026-W53/pr-2165-fix-roller-rink-skate-counterclockwise-t/roller-rink.jpg" width="320" alt="roller-rink.jpg"></a>
+
 ### [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC
@@ -68,9 +74,3 @@ Merged 2026-12-29 00:27 UTC
 Merged 2026-12-29 00:17 UTC
 
 <a href="shots/2026-W53/pr-1722-feat-crafting-restore-a-vintage-cabinet/"><img src="shots/2026-W53/pr-1722-feat-crafting-restore-a-vintage-cabinet/apartment-restored-cabinets.jpg" width="320" alt="apartment-restored-cabinets.jpg"></a>
-
-### [#1683 fix(avatar): mask the skin every garment covers instead of sinking it](https://github.com/dpologdvinity/daydaze/pull/1683)
-
-Merged 2026-12-29 00:16 UTC
-
-<a href="shots/2026-W53/pr-1683-fix-avatar-mask-the-skin-every-garment-c/"><img src="shots/2026-W53/pr-1683-fix-avatar-mask-the-skin-every-garment-c/body-swim-bikini.jpg" width="320" alt="body-swim-bikini.jpg"></a>
