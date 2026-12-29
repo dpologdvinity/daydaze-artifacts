@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 38 |
+| [2026-W53](shots/2026-W53/) | 39 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
@@ -45,6 +45,12 @@ Merged 2026-12-29 20:39 UTC
 
 <a href="shots/2026-W53/pr-2165-fix-roller-rink-skate-counterclockwise-t/"><img src="shots/2026-W53/pr-2165-fix-roller-rink-skate-counterclockwise-t/roller-rink.jpg" width="320" alt="roller-rink.jpg"></a>
 
+### [#2163 fix(haunted): share one material between both portrait eyes](https://github.com/dpologdvinity/daydaze/pull/2163)
+
+Merged 2026-12-29 20:38 UTC
+
+<a href="shots/2026-W53/pr-2163-fix-haunted-share-one-material-between-b/"><img src="shots/2026-W53/pr-2163-fix-haunted-share-one-material-between-b/haunted-house.jpg" width="320" alt="haunted-house.jpg"></a>
+
 ### [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC
@@ -68,9 +74,3 @@ Merged 2026-12-29 01:05 UTC
 Merged 2026-12-29 00:27 UTC
 
 <a href="shots/2026-W53/pr-1718-feat-city-build-little-manila-plaza-pavi/"><img src="shots/2026-W53/pr-1718-feat-city-build-little-manila-plaza-pavi/room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg" width="320" alt="room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg"></a>
-
-### [#1722 feat(crafting): restore a vintage cabinet at the apartment workbench](https://github.com/dpologdvinity/daydaze/pull/1722)
-
-Merged 2026-12-29 00:17 UTC
-
-<a href="shots/2026-W53/pr-1722-feat-crafting-restore-a-vintage-cabinet/"><img src="shots/2026-W53/pr-1722-feat-crafting-restore-a-vintage-cabinet/apartment-restored-cabinets.jpg" width="320" alt="apartment-restored-cabinets.jpg"></a>

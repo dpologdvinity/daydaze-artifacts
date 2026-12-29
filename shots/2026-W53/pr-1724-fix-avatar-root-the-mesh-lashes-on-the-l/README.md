@@ -6,7 +6,7 @@ Merged 2026-12-29 02:56 UTC as `130eb66`. [All weeks](../../../README.md)
 
 Issues: [#1678](https://github.com/dpologdvinity/daydaze/issues/1678)
 
-Previous: [#1713 feat(garden): reward first bouquets and share displays with visitors](../../2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/README.md) | Next: [#2165 fix(roller-rink): skate counterclockwise to match rules board](../../2026-W53/pr-2165-fix-roller-rink-skate-counterclockwise-t/README.md)
+Previous: [#1713 feat(garden): reward first bouquets and share displays with visitors](../../2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/README.md) | Next: [#2163 fix(haunted): share one material between both portrait eyes](../../2026-W53/pr-2163-fix-haunted-share-one-material-between-b/README.md)
 
 ## What this PR did
 

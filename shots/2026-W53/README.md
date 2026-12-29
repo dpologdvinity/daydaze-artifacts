@@ -32,6 +32,12 @@ Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2165-fix-roller-rink-skate-counte
 
 <a href="pr-2165-fix-roller-rink-skate-counterclockwise-t/"><img src="pr-2165-fix-roller-rink-skate-counterclockwise-t/roller-rink.jpg" width="320" alt="roller-rink.jpg"></a>
 
+## [#2163 fix(haunted): share one material between both portrait eyes](https://github.com/dpologdvinity/daydaze/pull/2163)
+
+Merged 2026-12-29 20:38 UTC. [1 screenshot](pr-2163-fix-haunted-share-one-material-between-b/README.md)
+
+<a href="pr-2163-fix-haunted-share-one-material-between-b/"><img src="pr-2163-fix-haunted-share-one-material-between-b/haunted-house.jpg" width="320" alt="haunted-house.jpg"></a>
+
 ## [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC. [6 screenshots](pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md)
