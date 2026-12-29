@@ -38,6 +38,12 @@ Merged 2026-12-29 20:38 UTC. [1 screenshot](pr-2163-fix-haunted-share-one-materi
 
 <a href="pr-2163-fix-haunted-share-one-material-between-b/"><img src="pr-2163-fix-haunted-share-one-material-between-b/haunted-house.jpg" width="320" alt="haunted-house.jpg"></a>
 
+## [#2162 fix(amusement-park): tilt Super Slide chain-lift rail toward tower](https://github.com/dpologdvinity/daydaze/pull/2162)
+
+Merged 2026-12-29 20:38 UTC. [1 screenshot](pr-2162-fix-amusement-park-tilt-super-slide-chai/README.md)
+
+<a href="pr-2162-fix-amusement-park-tilt-super-slide-chai/"><img src="pr-2162-fix-amusement-park-tilt-super-slide-chai/amusement-park-wide.jpg" width="320" alt="amusement-park-wide.jpg"></a>
+
 ## [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC. [6 screenshots](pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md)

@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 39 |
+| [2026-W53](shots/2026-W53/) | 40 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
@@ -51,6 +51,12 @@ Merged 2026-12-29 20:38 UTC
 
 <a href="shots/2026-W53/pr-2163-fix-haunted-share-one-material-between-b/"><img src="shots/2026-W53/pr-2163-fix-haunted-share-one-material-between-b/haunted-house.jpg" width="320" alt="haunted-house.jpg"></a>
 
+### [#2162 fix(amusement-park): tilt Super Slide chain-lift rail toward tower](https://github.com/dpologdvinity/daydaze/pull/2162)
+
+Merged 2026-12-29 20:38 UTC
+
+<a href="shots/2026-W53/pr-2162-fix-amusement-park-tilt-super-slide-chai/"><img src="shots/2026-W53/pr-2162-fix-amusement-park-tilt-super-slide-chai/amusement-park-wide.jpg" width="320" alt="amusement-park-wide.jpg"></a>
+
 ### [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC
@@ -68,9 +74,3 @@ Merged 2026-12-29 01:51 UTC
 Merged 2026-12-29 01:05 UTC
 
 <a href="shots/2026-W53/pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/"><img src="shots/2026-W53/pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/doll-eyes-iris-size-minus.jpg" width="320" alt="doll-eyes-iris-size-minus.jpg"></a>
-
-### [#1718 feat(city): build Little Manila plaza paving, seating, lights and stage props](https://github.com/dpologdvinity/daydaze/pull/1718)
-
-Merged 2026-12-29 00:27 UTC
-
-<a href="shots/2026-W53/pr-1718-feat-city-build-little-manila-plaza-pavi/"><img src="shots/2026-W53/pr-1718-feat-city-build-little-manila-plaza-pavi/room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg" width="320" alt="room-city-quality-low-time-14-00-at-204-13-cam-204-2-6-10-204-1-6-29.jpg"></a>

@@ -6,7 +6,7 @@ Merged 2026-12-29 20:38 UTC as `a840c85`. [All weeks](../../../README.md)
 
 Issues: [#2062](https://github.com/dpologdvinity/daydaze/issues/2062)
 
-Previous: [#1724 fix(avatar): root the mesh lashes on the lid margin](../../2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md) | Next: [#2165 fix(roller-rink): skate counterclockwise to match rules board](../../2026-W53/pr-2165-fix-roller-rink-skate-counterclockwise-t/README.md)
+Previous: [#2162 fix(amusement-park): tilt Super Slide chain-lift rail toward tower](../../2026-W53/pr-2162-fix-amusement-park-tilt-super-slide-chai/README.md) | Next: [#2165 fix(roller-rink): skate counterclockwise to match rules board](../../2026-W53/pr-2165-fix-roller-rink-skate-counterclockwise-t/README.md)
 
 ## What this PR did
 
