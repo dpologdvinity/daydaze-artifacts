@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 31 |
+| [2026-W53](shots/2026-W53/) | 32 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1713 feat(garden): reward first bouquets and share displays with visitors](https://github.com/dpologdvinity/daydaze/pull/1713)
+
+Merged 2026-12-29 01:51 UTC
+
+<a href="shots/2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/"><img src="shots/2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>
 
 ### [#1698 feat(avatar): iris size and limbal ring sliders](https://github.com/dpologdvinity/daydaze/pull/1698)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 22:17 UTC
 Merged 2026-12-28 21:52 UTC
 
 <a href="shots/2026-W53/pr-1686-feat-avatar-skin-redness-hyperpigmentati/"><img src="shots/2026-W53/pr-1686-feat-avatar-skin-redness-hyperpigmentati/shot-face-skin-20-makeup-01000400000000000000000000000000001-hair-bald.jpg" width="320" alt="shot-face-skin-20-makeup-01000400000000000000000000000000001-hair-bald.jpg"></a>
-
-### [#1684 feat(art): dress up the Catwalk with downloaded props and lighting](https://github.com/dpologdvinity/daydaze/pull/1684)
-
-Merged 2026-12-28 20:28 UTC
-
-<a href="shots/2026-W53/pr-1684-feat-art-dress-up-the-catwalk-with-downl/"><img src="shots/2026-W53/pr-1684-feat-art-dress-up-the-catwalk-with-downl/catwalk-backstage.jpg" width="320" alt="catwalk-backstage.jpg"></a>

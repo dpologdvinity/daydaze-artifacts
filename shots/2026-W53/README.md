@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1713 feat(garden): reward first bouquets and share displays with visitors](https://github.com/dpologdvinity/daydaze/pull/1713)
+
+Merged 2026-12-29 01:51 UTC. [6 screenshots](pr-1713-feat-garden-reward-first-bouquets-and-sh/README.md)
+
+<a href="pr-1713-feat-garden-reward-first-bouquets-and-sh/"><img src="pr-1713-feat-garden-reward-first-bouquets-and-sh/apartment-photos.jpg" alt="apartment-photos.jpg"></a>
+
 ## [#1698 feat(avatar): iris size and limbal ring sliders](https://github.com/dpologdvinity/daydaze/pull/1698)
 
 Merged 2026-12-29 01:05 UTC. [5 screenshots](pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-29 00:27 UTC. [3 screenshots](pr-1718-feat-city-build-little-mani
 
 Merged 2026-12-29 00:17 UTC. [2 screenshots](pr-1722-feat-crafting-restore-a-vintage-cabinet/README.md)
 
-<a href="pr-1722-feat-crafting-restore-a-vintage-cabinet/"><img src="pr-1722-feat-crafting-restore-a-vintage-cabinet/apartment-restored-cabinets.jpg" alt="apartment-restored-cabinets.jpg"></a>
+<a href="pr-1722-feat-crafting-restore-a-vintage-cabinet/"><img src="pr-1722-feat-crafting-restore-a-vintage-cabinet/apartment-restored-cabinets.jpg" width="320" alt="apartment-restored-cabinets.jpg"></a>
 
 ## [#1683 fix(avatar): mask the skin every garment covers instead of sinking it](https://github.com/dpologdvinity/daydaze/pull/1683)
 

@@ -6,7 +6,7 @@ Merged 2026-12-29 01:05 UTC as `fe6d3f5`. [All weeks](../../../README.md)
 
 Issues: [#1689](https://github.com/dpologdvinity/daydaze/issues/1689)
 
-Previous: [#1718 feat(city): build Little Manila plaza paving, seating, lights and stage props](../../2026-W53/pr-1718-feat-city-build-little-manila-plaza-pavi/README.md)
+Previous: [#1718 feat(city): build Little Manila plaza paving, seating, lights and stage props](../../2026-W53/pr-1718-feat-city-build-little-manila-plaza-pavi/README.md) | Next: [#1713 feat(garden): reward first bouquets and share displays with visitors](../../2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/README.md)
 
 ## What this PR did
 
