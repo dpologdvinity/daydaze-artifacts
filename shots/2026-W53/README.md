@@ -14,11 +14,17 @@ Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2168-fix-galleria-alternate-truss
 
 <a href="pr-2168-fix-galleria-alternate-truss-diagonals-b/"><img src="pr-2168-fix-galleria-alternate-truss-diagonals-b/galleria-arch.jpg" alt="galleria-arch.jpg"></a>
 
+## [#2167 fix(galleria): un-invert spot-light beam cones](https://github.com/dpologdvinity/daydaze/pull/2167)
+
+Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2167-fix-galleria-un-invert-spot-light-beam-c/README.md)
+
+<a href="pr-2167-fix-galleria-un-invert-spot-light-beam-c/"><img src="pr-2167-fix-galleria-un-invert-spot-light-beam-c/galleria-arch.jpg" alt="galleria-arch.jpg"></a>
+
 ## [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC. [6 screenshots](pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md)
 
-<a href="pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/"><img src="pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/shot-eyetile-hair-bald-makeup-01000400000000006000000000000000000-men-1.jpg" alt="shot-eyetile-hair-bald-makeup-01000400000000006000000000000000000-men-1.jpg"></a>
+<a href="pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/"><img src="pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/shot-eyetile-hair-bald-makeup-01000400000000006000000000000000000-men-1.jpg" width="320" alt="shot-eyetile-hair-bald-makeup-01000400000000006000000000000000000-men-1.jpg"></a>
 
 ## [#1713 feat(garden): reward first bouquets and share displays with visitors](https://github.com/dpologdvinity/daydaze/pull/1713)
 

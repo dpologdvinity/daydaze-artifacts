@@ -6,7 +6,7 @@ Merged 2026-12-29 20:39 UTC as `1a7e28d`. [All weeks](../../../README.md)
 
 Issues: [#2056](https://github.com/dpologdvinity/daydaze/issues/2056)
 
-Previous: [#1724 fix(avatar): root the mesh lashes on the lid margin](../../2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md) | Next: [#2169 fix(courtside): set RepeatWrapping on chain-link WIRE map](../../2026-W53/pr-2169-fix-courtside-set-repeatwrapping-on-chai/README.md)
+Previous: [#2167 fix(galleria): un-invert spot-light beam cones](../../2026-W53/pr-2167-fix-galleria-un-invert-spot-light-beam-c/README.md) | Next: [#2169 fix(courtside): set RepeatWrapping on chain-link WIRE map](../../2026-W53/pr-2169-fix-courtside-set-repeatwrapping-on-chai/README.md)
 
 ## What this PR did
 

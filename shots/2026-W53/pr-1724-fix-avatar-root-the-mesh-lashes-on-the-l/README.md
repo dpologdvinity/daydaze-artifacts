@@ -6,7 +6,7 @@ Merged 2026-12-29 02:56 UTC as `130eb66`. [All weeks](../../../README.md)
 
 Issues: [#1678](https://github.com/dpologdvinity/daydaze/issues/1678)
 
-Previous: [#1713 feat(garden): reward first bouquets and share displays with visitors](../../2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/README.md) | Next: [#2168 fix(galleria): alternate truss diagonals by loop index](../../2026-W53/pr-2168-fix-galleria-alternate-truss-diagonals-b/README.md)
+Previous: [#1713 feat(garden): reward first bouquets and share displays with visitors](../../2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/README.md) | Next: [#2167 fix(galleria): un-invert spot-light beam cones](../../2026-W53/pr-2167-fix-galleria-un-invert-spot-light-beam-c/README.md)
 
 ## What this PR did
 
