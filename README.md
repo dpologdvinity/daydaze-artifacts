@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 30 |
+| [2026-W53](shots/2026-W53/) | 31 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#1698 feat(avatar): iris size and limbal ring sliders](https://github.com/dpologdvinity/daydaze/pull/1698)
+
+Merged 2026-12-29 01:05 UTC
+
+<a href="shots/2026-W53/pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/"><img src="shots/2026-W53/pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/doll-eyes-iris-size-minus.jpg" width="320" alt="doll-eyes-iris-size-minus.jpg"></a>
 
 ### [#1718 feat(city): build Little Manila plaza paving, seating, lights and stage props](https://github.com/dpologdvinity/daydaze/pull/1718)
 
@@ -68,9 +74,3 @@ Merged 2026-12-28 21:52 UTC
 Merged 2026-12-28 20:28 UTC
 
 <a href="shots/2026-W53/pr-1684-feat-art-dress-up-the-catwalk-with-downl/"><img src="shots/2026-W53/pr-1684-feat-art-dress-up-the-catwalk-with-downl/catwalk-backstage.jpg" width="320" alt="catwalk-backstage.jpg"></a>
-
-### [#1691 feat(dialogue): Sloane's runway-theme lines and a {theme} token](https://github.com/dpologdvinity/daydaze/pull/1691)
-
-Merged 2026-12-28 20:25 UTC
-
-<a href="shots/2026-W53/pr-1691-feat-dialogue-sloane-s-runway-theme-line/"><img src="shots/2026-W53/pr-1691-feat-dialogue-sloane-s-runway-theme-line/catwalk-sloane.jpg" width="320" alt="catwalk-sloane.jpg"></a>

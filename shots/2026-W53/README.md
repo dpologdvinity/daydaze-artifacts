@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#1698 feat(avatar): iris size and limbal ring sliders](https://github.com/dpologdvinity/daydaze/pull/1698)
+
+Merged 2026-12-29 01:05 UTC. [5 screenshots](pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/README.md)
+
+<a href="pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/"><img src="pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/doll-eyes-iris-size-minus.jpg" alt="doll-eyes-iris-size-minus.jpg"></a>
+
 ## [#1718 feat(city): build Little Manila plaza paving, seating, lights and stage props](https://github.com/dpologdvinity/daydaze/pull/1718)
 
 Merged 2026-12-29 00:27 UTC. [3 screenshots](pr-1718-feat-city-build-little-manila-plaza-pavi/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-29 00:17 UTC. [2 screenshots](pr-1722-feat-crafting-restore-a-vin
 
 Merged 2026-12-29 00:16 UTC. [8 screenshots](pr-1683-fix-avatar-mask-the-skin-every-garment-c/README.md)
 
-<a href="pr-1683-fix-avatar-mask-the-skin-every-garment-c/"><img src="pr-1683-fix-avatar-mask-the-skin-every-garment-c/body-swim-bikini.jpg" alt="body-swim-bikini.jpg"></a>
+<a href="pr-1683-fix-avatar-mask-the-skin-every-garment-c/"><img src="pr-1683-fix-avatar-mask-the-skin-every-garment-c/body-swim-bikini.jpg" width="320" alt="body-swim-bikini.jpg"></a>
 
 ## [#1700 feat(avatar): MakeHuman iris textures as eye pattern options](https://github.com/dpologdvinity/daydaze/pull/1700)
 

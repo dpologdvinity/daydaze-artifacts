@@ -6,7 +6,7 @@ Merged 2026-12-29 00:27 UTC as `b2346d8`. [All weeks](../../../README.md)
 
 Issues: [#1024](https://github.com/dpologdvinity/daydaze/issues/1024)
 
-Previous: [#1722 feat(crafting): restore a vintage cabinet at the apartment workbench](../../2026-W53/pr-1722-feat-crafting-restore-a-vintage-cabinet/README.md)
+Previous: [#1722 feat(crafting): restore a vintage cabinet at the apartment workbench](../../2026-W53/pr-1722-feat-crafting-restore-a-vintage-cabinet/README.md) | Next: [#1698 feat(avatar): iris size and limbal ring sliders](../../2026-W53/pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/README.md)
 
 ## What this PR did
 
