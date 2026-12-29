@@ -6,7 +6,7 @@ Merged 2026-12-29 20:38 UTC as `4c1ae14`. [All weeks](../../../README.md)
 
 Issues: [#2070](https://github.com/dpologdvinity/daydaze/issues/2070)
 
-Previous: [#1724 fix(avatar): root the mesh lashes on the lid margin](../../2026-W53/pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md) | Next: [#2163 fix(haunted): share one material between both portrait eyes](../../2026-W53/pr-2163-fix-haunted-share-one-material-between-b/README.md)
+Previous: [#2161 fix(aquarium): arch shark-tunnel glass half-pipe over aisle](../../2026-W53/pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/README.md) | Next: [#2163 fix(haunted): share one material between both portrait eyes](../../2026-W53/pr-2163-fix-haunted-share-one-material-between-b/README.md)
 
 ## What this PR did
 

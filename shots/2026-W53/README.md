@@ -44,6 +44,12 @@ Merged 2026-12-29 20:38 UTC. [1 screenshot](pr-2162-fix-amusement-park-tilt-supe
 
 <a href="pr-2162-fix-amusement-park-tilt-super-slide-chai/"><img src="pr-2162-fix-amusement-park-tilt-super-slide-chai/amusement-park-wide.jpg" width="320" alt="amusement-park-wide.jpg"></a>
 
+## [#2161 fix(aquarium): arch shark-tunnel glass half-pipe over aisle](https://github.com/dpologdvinity/daydaze/pull/2161)
+
+Merged 2026-12-29 20:38 UTC. [1 screenshot](pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/README.md)
+
+<a href="pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/"><img src="pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/aquarium.jpg" width="320" alt="aquarium.jpg"></a>
+
 ## [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC. [6 screenshots](pr-1724-fix-avatar-root-the-mesh-lashes-on-the-l/README.md)

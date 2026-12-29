@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 40 |
+| [2026-W53](shots/2026-W53/) | 41 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
@@ -57,6 +57,12 @@ Merged 2026-12-29 20:38 UTC
 
 <a href="shots/2026-W53/pr-2162-fix-amusement-park-tilt-super-slide-chai/"><img src="shots/2026-W53/pr-2162-fix-amusement-park-tilt-super-slide-chai/amusement-park-wide.jpg" width="320" alt="amusement-park-wide.jpg"></a>
 
+### [#2161 fix(aquarium): arch shark-tunnel glass half-pipe over aisle](https://github.com/dpologdvinity/daydaze/pull/2161)
+
+Merged 2026-12-29 20:38 UTC
+
+<a href="shots/2026-W53/pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/"><img src="shots/2026-W53/pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/aquarium.jpg" width="320" alt="aquarium.jpg"></a>
+
 ### [#1724 fix(avatar): root the mesh lashes on the lid margin](https://github.com/dpologdvinity/daydaze/pull/1724)
 
 Merged 2026-12-29 02:56 UTC
@@ -68,9 +74,3 @@ Merged 2026-12-29 02:56 UTC
 Merged 2026-12-29 01:51 UTC
 
 <a href="shots/2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/"><img src="shots/2026-W53/pr-1713-feat-garden-reward-first-bouquets-and-sh/apartment-photos.jpg" width="320" alt="apartment-photos.jpg"></a>
-
-### [#1698 feat(avatar): iris size and limbal ring sliders](https://github.com/dpologdvinity/daydaze/pull/1698)
-
-Merged 2026-12-29 01:05 UTC
-
-<a href="shots/2026-W53/pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/"><img src="shots/2026-W53/pr-1698-feat-avatar-iris-size-and-limbal-ring-sl/doll-eyes-iris-size-minus.jpg" width="320" alt="doll-eyes-iris-size-minus.jpg"></a>
