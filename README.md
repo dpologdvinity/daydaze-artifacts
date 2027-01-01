@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 45 |
+| [2026-W53](shots/2026-W53/) | 46 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2311 fix(street): furniture stands on the surface and its contact pad hugs the same base](https://github.com/dpologdvinity/daydaze/pull/2311)
+
+Merged 2027-01-01 01:26 UTC
+
+<a href="shots/2026-W53/pr-2311-fix-street-furniture-stands-on-the-surfa/"><img src="shots/2026-W53/pr-2311-fix-street-furniture-stands-on-the-surfa/room-city-at-28-5-10-5-yaw-2-36-quality-low-time-12-00.jpg" width="320" alt="room-city-at-28-5-10-5-yaw-2-36-quality-low-time-12-00.jpg"></a>
 
 ### [#2310 chore(deps): upgrade three and @types/three to 0.188 and postprocessing to 6.39.7](https://github.com/dpologdvinity/daydaze/pull/2310)
 
@@ -68,9 +74,3 @@ Merged 2026-12-29 20:39 UTC
 Merged 2026-12-29 20:38 UTC
 
 <a href="shots/2026-W53/pr-2163-fix-haunted-share-one-material-between-b/"><img src="shots/2026-W53/pr-2163-fix-haunted-share-one-material-between-b/haunted-house.jpg" width="320" alt="haunted-house.jpg"></a>
-
-### [#2162 fix(amusement-park): tilt Super Slide chain-lift rail toward tower](https://github.com/dpologdvinity/daydaze/pull/2162)
-
-Merged 2026-12-29 20:38 UTC
-
-<a href="shots/2026-W53/pr-2162-fix-amusement-park-tilt-super-slide-chai/"><img src="shots/2026-W53/pr-2162-fix-amusement-park-tilt-super-slide-chai/amusement-park-wide.jpg" width="320" alt="amusement-park-wide.jpg"></a>

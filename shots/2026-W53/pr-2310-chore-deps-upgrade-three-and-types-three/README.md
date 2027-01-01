@@ -6,7 +6,7 @@ Merged 2027-01-01 01:18 UTC as `5ea25d4`. [All weeks](../../../README.md)
 
 Issues: [#1577](https://github.com/dpologdvinity/daydaze/issues/1577)
 
-Previous: [#2304 feat(avatar): add source-faithful braided pigtails](../../2026-W53/pr-2304-feat-avatar-add-source-faithful-braided/README.md)
+Previous: [#2304 feat(avatar): add source-faithful braided pigtails](../../2026-W53/pr-2304-feat-avatar-add-source-faithful-braided/README.md) | Next: [#2311 fix(street): furniture stands on the surface and its contact pad hugs the same base](../../2026-W53/pr-2311-fix-street-furniture-stands-on-the-surfa/README.md)
 
 ## What this PR did
 
