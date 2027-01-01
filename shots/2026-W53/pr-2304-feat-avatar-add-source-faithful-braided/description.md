@@ -1,0 +1,5 @@
+Closes [#316](https://github.com/dpologdvinity/daydaze/issues/316). Refs [#1129](https://github.com/dpologdvinity/daydaze/issues/1129).
+
+Fit Joanne Chew's Braided pigtails to both dolls. Each near fit keeps all 21,222 source hair triangles, the exact 2048 px painted diffuse and alpha, and the authored material settings. The source mannequin is excluded. The fitted hairline uses the source cards without a generated cap. Add original color and dye support, accessory anchors, a closet tile, and 1024 px low-detail texture twins with unchanged near geometry. Each distant twin uses 2,802 triangles, including a 680-triangle scalp layer behind the simplified source cards. The distant-only layer fills gaps exposed by the crowd simplification.
+
+The unmodified CC-BY originals, license, and checksums are archived on `original-assets` under `hair/sketchfab/hair-joan8ied-pigtails/`.

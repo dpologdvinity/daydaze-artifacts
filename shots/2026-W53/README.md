@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2304 feat(avatar): add source-faithful braided pigtails](https://github.com/dpologdvinity/daydaze/pull/2304)
+
+Merged 2027-01-01 00:53 UTC. [4 screenshots](pr-2304-feat-avatar-add-source-faithful-braided/README.md)
+
+<a href="pr-2304-feat-avatar-add-source-faithful-braided/"><img src="pr-2304-feat-avatar-add-source-faithful-braided/pt-angle.jpg" alt="pt-angle.jpg"></a>
+
 ## [#2131 fix(rooms): address activity room audit findings](https://github.com/dpologdvinity/daydaze/pull/2131)
 
 Merged 2026-12-29 23:34 UTC. [4 screenshots](pr-2131-fix-rooms-address-activity-room-audit-fi/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2169-fix-courtside-set-repeatwrap
 
 Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2168-fix-galleria-alternate-truss-diagonals-b/README.md)
 
-<a href="pr-2168-fix-galleria-alternate-truss-diagonals-b/"><img src="pr-2168-fix-galleria-alternate-truss-diagonals-b/galleria-arch.jpg" alt="galleria-arch.jpg"></a>
+<a href="pr-2168-fix-galleria-alternate-truss-diagonals-b/"><img src="pr-2168-fix-galleria-alternate-truss-diagonals-b/galleria-arch.jpg" width="320" alt="galleria-arch.jpg"></a>
 
 ## [#2167 fix(galleria): un-invert spot-light beam cones](https://github.com/dpologdvinity/daydaze/pull/2167)
 

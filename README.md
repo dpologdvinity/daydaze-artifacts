@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 43 |
+| [2026-W53](shots/2026-W53/) | 44 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2304 feat(avatar): add source-faithful braided pigtails](https://github.com/dpologdvinity/daydaze/pull/2304)
+
+Merged 2027-01-01 00:53 UTC
+
+<a href="shots/2026-W53/pr-2304-feat-avatar-add-source-faithful-braided/"><img src="shots/2026-W53/pr-2304-feat-avatar-add-source-faithful-braided/pt-angle.jpg" width="320" alt="pt-angle.jpg"></a>
 
 ### [#2131 fix(rooms): address activity room audit findings](https://github.com/dpologdvinity/daydaze/pull/2131)
 
@@ -68,9 +74,3 @@ Merged 2026-12-29 20:38 UTC
 Merged 2026-12-29 20:38 UTC
 
 <a href="shots/2026-W53/pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/"><img src="shots/2026-W53/pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/aquarium.jpg" width="320" alt="aquarium.jpg"></a>
-
-### [#2160 fix(open-water): flip seabed triangle winding](https://github.com/dpologdvinity/daydaze/pull/2160)
-
-Merged 2026-12-29 20:38 UTC
-
-<a href="shots/2026-W53/pr-2160-fix-open-water-flip-seabed-triangle-wind/"><img src="shots/2026-W53/pr-2160-fix-open-water-flip-seabed-triangle-wind/open-water.jpg" width="320" alt="open-water.jpg"></a>

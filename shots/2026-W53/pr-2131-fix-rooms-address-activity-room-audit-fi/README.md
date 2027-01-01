@@ -6,7 +6,7 @@ Merged 2026-12-29 23:34 UTC as `f90175e`. [All weeks](../../../README.md)
 
 Issues: [#1989](https://github.com/dpologdvinity/daydaze/issues/1989), [#1996](https://github.com/dpologdvinity/daydaze/issues/1996), [#1998](https://github.com/dpologdvinity/daydaze/issues/1998), [#1999](https://github.com/dpologdvinity/daydaze/issues/1999), [#2001](https://github.com/dpologdvinity/daydaze/issues/2001), [#2002](https://github.com/dpologdvinity/daydaze/issues/2002), [#2004](https://github.com/dpologdvinity/daydaze/issues/2004), [#2005](https://github.com/dpologdvinity/daydaze/issues/2005), [#2007](https://github.com/dpologdvinity/daydaze/issues/2007), [#2010](https://github.com/dpologdvinity/daydaze/issues/2010), [#2011](https://github.com/dpologdvinity/daydaze/issues/2011)
 
-Previous: [#2169 fix(courtside): set RepeatWrapping on chain-link WIRE map](../../2026-W53/pr-2169-fix-courtside-set-repeatwrapping-on-chai/README.md)
+Previous: [#2169 fix(courtside): set RepeatWrapping on chain-link WIRE map](../../2026-W53/pr-2169-fix-courtside-set-repeatwrapping-on-chai/README.md) | Next: [#2304 feat(avatar): add source-faithful braided pigtails](../../2026-W53/pr-2304-feat-avatar-add-source-faithful-braided/README.md)
 
 ## What this PR did
 
