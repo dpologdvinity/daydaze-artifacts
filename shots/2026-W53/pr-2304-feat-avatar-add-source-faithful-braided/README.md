@@ -6,7 +6,7 @@ Merged 2027-01-01 00:53 UTC as `fd54a86`. [All weeks](../../../README.md)
 
 Issues: [#316](https://github.com/dpologdvinity/daydaze/issues/316), [#1129](https://github.com/dpologdvinity/daydaze/issues/1129)
 
-Previous: [#2131 fix(rooms): address activity room audit findings](../../2026-W53/pr-2131-fix-rooms-address-activity-room-audit-fi/README.md)
+Previous: [#2131 fix(rooms): address activity room audit findings](../../2026-W53/pr-2131-fix-rooms-address-activity-room-audit-fi/README.md) | Next: [#2310 chore(deps): upgrade three and @types/three to 0.188 and postprocessing to 6.39.7](../../2026-W53/pr-2310-chore-deps-upgrade-three-and-types-three/README.md)
 
 ## What this PR did
 

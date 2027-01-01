@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 44 |
+| [2026-W53](shots/2026-W53/) | 45 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2310 chore(deps): upgrade three and @types/three to 0.188 and postprocessing to 6.39.7](https://github.com/dpologdvinity/daydaze/pull/2310)
+
+Merged 2027-01-01 01:18 UTC
+
+<a href="shots/2026-W53/pr-2310-chore-deps-upgrade-three-and-types-three/"><img src="shots/2026-W53/pr-2310-chore-deps-upgrade-three-and-types-three/room-city-at-10-5-time-22-00.jpg" width="320" alt="room-city-at-10-5-time-22-00.jpg"></a>
 
 ### [#2304 feat(avatar): add source-faithful braided pigtails](https://github.com/dpologdvinity/daydaze/pull/2304)
 
@@ -68,9 +74,3 @@ Merged 2026-12-29 20:38 UTC
 Merged 2026-12-29 20:38 UTC
 
 <a href="shots/2026-W53/pr-2162-fix-amusement-park-tilt-super-slide-chai/"><img src="shots/2026-W53/pr-2162-fix-amusement-park-tilt-super-slide-chai/amusement-park-wide.jpg" width="320" alt="amusement-park-wide.jpg"></a>
-
-### [#2161 fix(aquarium): arch shark-tunnel glass half-pipe over aisle](https://github.com/dpologdvinity/daydaze/pull/2161)
-
-Merged 2026-12-29 20:38 UTC
-
-<a href="shots/2026-W53/pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/"><img src="shots/2026-W53/pr-2161-fix-aquarium-arch-shark-tunnel-glass-hal/aquarium.jpg" width="320" alt="aquarium.jpg"></a>

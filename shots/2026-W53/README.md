@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2310 chore(deps): upgrade three and @types/three to 0.188 and postprocessing to 6.39.7](https://github.com/dpologdvinity/daydaze/pull/2310)
+
+Merged 2027-01-01 01:18 UTC. [2 screenshots](pr-2310-chore-deps-upgrade-three-and-types-three/README.md)
+
+<a href="pr-2310-chore-deps-upgrade-three-and-types-three/"><img src="pr-2310-chore-deps-upgrade-three-and-types-three/room-city-at-10-5-time-22-00.jpg" alt="room-city-at-10-5-time-22-00.jpg"></a>
+
 ## [#2304 feat(avatar): add source-faithful braided pigtails](https://github.com/dpologdvinity/daydaze/pull/2304)
 
 Merged 2027-01-01 00:53 UTC. [4 screenshots](pr-2304-feat-avatar-add-source-faithful-braided/README.md)
@@ -18,7 +24,7 @@ Merged 2026-12-29 23:34 UTC. [4 screenshots](pr-2131-fix-rooms-address-activity-
 
 Merged 2026-12-29 20:39 UTC. [1 screenshot](pr-2169-fix-courtside-set-repeatwrapping-on-chai/README.md)
 
-<a href="pr-2169-fix-courtside-set-repeatwrapping-on-chai/"><img src="pr-2169-fix-courtside-set-repeatwrapping-on-chai/courtside.jpg" alt="courtside.jpg"></a>
+<a href="pr-2169-fix-courtside-set-repeatwrapping-on-chai/"><img src="pr-2169-fix-courtside-set-repeatwrapping-on-chai/courtside.jpg" width="320" alt="courtside.jpg"></a>
 
 ## [#2168 fix(galleria): alternate truss diagonals by loop index](https://github.com/dpologdvinity/daydaze/pull/2168)
 
