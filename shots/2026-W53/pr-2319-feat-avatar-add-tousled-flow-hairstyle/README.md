@@ -6,7 +6,7 @@ Merged 2027-01-01 08:43 UTC as `bd5da7b`. [All weeks](../../../README.md)
 
 Issues: [#1132](https://github.com/dpologdvinity/daydaze/issues/1132)
 
-Previous: [#2311 fix(street): furniture stands on the surface and its contact pad hugs the same base](../../2026-W53/pr-2311-fix-street-furniture-stands-on-the-surfa/README.md)
+Previous: [#2311 fix(street): furniture stands on the surface and its contact pad hugs the same base](../../2026-W53/pr-2311-fix-street-furniture-stands-on-the-surfa/README.md) | Next: [#2320 fix(avatar): restore the final VP21 source hair fits](../../2026-W53/pr-2320-fix-avatar-restore-the-final-vp21-source/README.md)
 
 ## What this PR did
 

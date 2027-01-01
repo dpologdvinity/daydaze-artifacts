@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 47 |
+| [2026-W53](shots/2026-W53/) | 48 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2320 fix(avatar): restore the final VP21 source hair fits](https://github.com/dpologdvinity/daydaze/pull/2320)
+
+Merged 2027-01-01 08:52 UTC
+
+<a href="shots/2026-W53/pr-2320-fix-avatar-restore-the-final-vp21-source/"><img src="shots/2026-W53/pr-2320-fix-avatar-restore-the-final-vp21-source/bun-f-3q.jpg" width="320" alt="bun-f-3q.jpg"></a>
 
 ### [#2319 feat(avatar): add Tousled Flow hairstyle](https://github.com/dpologdvinity/daydaze/pull/2319)
 
@@ -68,9 +74,3 @@ Merged 2026-12-29 20:39 UTC
 Merged 2026-12-29 20:39 UTC
 
 <a href="shots/2026-W53/pr-2166-fix-studio-point-piano-mic-stand-booms-t/"><img src="shots/2026-W53/pr-2166-fix-studio-point-piano-mic-stand-booms-t/music-studio.jpg" width="320" alt="music-studio.jpg"></a>
-
-### [#2165 fix(roller-rink): skate counterclockwise to match rules board](https://github.com/dpologdvinity/daydaze/pull/2165)
-
-Merged 2026-12-29 20:39 UTC
-
-<a href="shots/2026-W53/pr-2165-fix-roller-rink-skate-counterclockwise-t/"><img src="shots/2026-W53/pr-2165-fix-roller-rink-skate-counterclockwise-t/roller-rink.jpg" width="320" alt="roller-rink.jpg"></a>

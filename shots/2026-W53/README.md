@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2320 fix(avatar): restore the final VP21 source hair fits](https://github.com/dpologdvinity/daydaze/pull/2320)
+
+Merged 2027-01-01 08:52 UTC. [8 screenshots](pr-2320-fix-avatar-restore-the-final-vp21-source/README.md)
+
+<a href="pr-2320-fix-avatar-restore-the-final-vp21-source/"><img src="pr-2320-fix-avatar-restore-the-final-vp21-source/bun-f-3q.jpg" alt="bun-f-3q.jpg"></a>
+
 ## [#2319 feat(avatar): add Tousled Flow hairstyle](https://github.com/dpologdvinity/daydaze/pull/2319)
 
 Merged 2027-01-01 08:43 UTC. [2 screenshots](pr-2319-feat-avatar-add-tousled-flow-hairstyle/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-01 01:26 UTC. [1 screenshot](pr-2311-fix-street-furniture-stands-
 
 Merged 2027-01-01 01:18 UTC. [2 screenshots](pr-2310-chore-deps-upgrade-three-and-types-three/README.md)
 
-<a href="pr-2310-chore-deps-upgrade-three-and-types-three/"><img src="pr-2310-chore-deps-upgrade-three-and-types-three/room-city-at-10-5-time-22-00.jpg" alt="room-city-at-10-5-time-22-00.jpg"></a>
+<a href="pr-2310-chore-deps-upgrade-three-and-types-three/"><img src="pr-2310-chore-deps-upgrade-three-and-types-three/room-city-at-10-5-time-22-00.jpg" width="320" alt="room-city-at-10-5-time-22-00.jpg"></a>
 
 ## [#2304 feat(avatar): add source-faithful braided pigtails](https://github.com/dpologdvinity/daydaze/pull/2304)
 
