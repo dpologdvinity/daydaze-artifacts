@@ -1,0 +1,3 @@
+Add Tousled Flow for both dolls, with fitted near and distant models, accessory anchors and a closet tile. The near models retain all 5,878 source triangles plus a 680-triangle generated scalp cap; distant models contain 1,175 source-derived triangles and a 136-triangle cap. The untextured source's neutral material is preserved in the runtime model, with recoloring available. The tile uses the default warm brown for legibility.
+
+Refs [#1132](https://github.com/dpologdvinity/daydaze/issues/1132)

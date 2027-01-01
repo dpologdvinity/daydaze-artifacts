@@ -6,7 +6,7 @@ Merged 2027-01-01 01:26 UTC as `6bc70ec`. [All weeks](../../../README.md)
 
 Issues: [#1869](https://github.com/dpologdvinity/daydaze/issues/1869)
 
-Previous: [#2310 chore(deps): upgrade three and @types/three to 0.188 and postprocessing to 6.39.7](../../2026-W53/pr-2310-chore-deps-upgrade-three-and-types-three/README.md)
+Previous: [#2310 chore(deps): upgrade three and @types/three to 0.188 and postprocessing to 6.39.7](../../2026-W53/pr-2310-chore-deps-upgrade-three-and-types-three/README.md) | Next: [#2319 feat(avatar): add Tousled Flow hairstyle](../../2026-W53/pr-2319-feat-avatar-add-tousled-flow-hairstyle/README.md)
 
 ## What this PR did
 

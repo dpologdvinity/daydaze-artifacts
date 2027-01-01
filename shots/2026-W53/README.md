@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2319 feat(avatar): add Tousled Flow hairstyle](https://github.com/dpologdvinity/daydaze/pull/2319)
+
+Merged 2027-01-01 08:43 UTC. [2 screenshots](pr-2319-feat-avatar-add-tousled-flow-hairstyle/README.md)
+
+<a href="pr-2319-feat-avatar-add-tousled-flow-hairstyle/"><img src="pr-2319-feat-avatar-add-tousled-flow-hairstyle/tf-far.jpg" alt="tf-far.jpg"></a>
+
 ## [#2311 fix(street): furniture stands on the surface and its contact pad hugs the same base](https://github.com/dpologdvinity/daydaze/pull/2311)
 
 Merged 2027-01-01 01:26 UTC. [1 screenshot](pr-2311-fix-street-furniture-stands-on-the-surfa/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-01 01:18 UTC. [2 screenshots](pr-2310-chore-deps-upgrade-three-an
 
 Merged 2027-01-01 00:53 UTC. [4 screenshots](pr-2304-feat-avatar-add-source-faithful-braided/README.md)
 
-<a href="pr-2304-feat-avatar-add-source-faithful-braided/"><img src="pr-2304-feat-avatar-add-source-faithful-braided/pt-angle.jpg" alt="pt-angle.jpg"></a>
+<a href="pr-2304-feat-avatar-add-source-faithful-braided/"><img src="pr-2304-feat-avatar-add-source-faithful-braided/pt-angle.jpg" width="320" alt="pt-angle.jpg"></a>
 
 ## [#2131 fix(rooms): address activity room audit findings](https://github.com/dpologdvinity/daydaze/pull/2131)
 

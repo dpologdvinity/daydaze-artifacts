@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 46 |
+| [2026-W53](shots/2026-W53/) | 47 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2319 feat(avatar): add Tousled Flow hairstyle](https://github.com/dpologdvinity/daydaze/pull/2319)
+
+Merged 2027-01-01 08:43 UTC
+
+<a href="shots/2026-W53/pr-2319-feat-avatar-add-tousled-flow-hairstyle/"><img src="shots/2026-W53/pr-2319-feat-avatar-add-tousled-flow-hairstyle/tf-far.jpg" width="320" alt="tf-far.jpg"></a>
 
 ### [#2311 fix(street): furniture stands on the surface and its contact pad hugs the same base](https://github.com/dpologdvinity/daydaze/pull/2311)
 
@@ -68,9 +74,3 @@ Merged 2026-12-29 20:39 UTC
 Merged 2026-12-29 20:39 UTC
 
 <a href="shots/2026-W53/pr-2165-fix-roller-rink-skate-counterclockwise-t/"><img src="shots/2026-W53/pr-2165-fix-roller-rink-skate-counterclockwise-t/roller-rink.jpg" width="320" alt="roller-rink.jpg"></a>
-
-### [#2163 fix(haunted): share one material between both portrait eyes](https://github.com/dpologdvinity/daydaze/pull/2163)
-
-Merged 2026-12-29 20:38 UTC
-
-<a href="shots/2026-W53/pr-2163-fix-haunted-share-one-material-between-b/"><img src="shots/2026-W53/pr-2163-fix-haunted-share-one-material-between-b/haunted-house.jpg" width="320" alt="haunted-house.jpg"></a>
