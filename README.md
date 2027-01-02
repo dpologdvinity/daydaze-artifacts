@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 56 |
+| [2026-W53](shots/2026-W53/) | 57 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2359 feat(rooms): venue backroom infiltration and safe-cracking heists (#253)](https://github.com/dpologdvinity/daydaze/pull/2359)
+
+Merged 2027-01-02 07:39 UTC
+
+<a href="shots/2026-W53/pr-2359-feat-rooms-venue-backroom-infiltration-a/"><img src="shots/2026-W53/pr-2359-feat-rooms-venue-backroom-infiltration-a/room-arcade-bar.jpg" width="320" alt="room-arcade-bar.jpg"></a>
 
 ### [#2348 feat(art): shiver clip from Cosindra idle-cold (#77)](https://github.com/dpologdvinity/daydaze/pull/2348)
 
@@ -68,9 +74,3 @@ Merged 2027-01-02 00:27 UTC
 Merged 2027-01-01 08:52 UTC
 
 <a href="shots/2026-W53/pr-2320-fix-avatar-restore-the-final-vp21-source/"><img src="shots/2026-W53/pr-2320-fix-avatar-restore-the-final-vp21-source/bun-f-3q.jpg" width="320" alt="bun-f-3q.jpg"></a>
-
-### [#2319 feat(avatar): add Tousled Flow hairstyle](https://github.com/dpologdvinity/daydaze/pull/2319)
-
-Merged 2027-01-01 08:43 UTC
-
-<a href="shots/2026-W53/pr-2319-feat-avatar-add-tousled-flow-hairstyle/"><img src="shots/2026-W53/pr-2319-feat-avatar-add-tousled-flow-hairstyle/tf-far.jpg" width="320" alt="tf-far.jpg"></a>

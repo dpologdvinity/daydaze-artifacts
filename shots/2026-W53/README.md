@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2359 feat(rooms): venue backroom infiltration and safe-cracking heists (#253)](https://github.com/dpologdvinity/daydaze/pull/2359)
+
+Merged 2027-01-02 07:39 UTC. [3 screenshots](pr-2359-feat-rooms-venue-backroom-infiltration-a/README.md)
+
+<a href="pr-2359-feat-rooms-venue-backroom-infiltration-a/"><img src="pr-2359-feat-rooms-venue-backroom-infiltration-a/room-arcade-bar.jpg" alt="room-arcade-bar.jpg"></a>
+
 ## [#2348 feat(art): shiver clip from Cosindra idle-cold (#77)](https://github.com/dpologdvinity/daydaze/pull/2348)
 
 Merged 2027-01-02 07:33 UTC. [2 screenshots](pr-2348-feat-art-shiver-clip-from-cosindra-idle/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 07:06 UTC. [2 screenshots](pr-2334-feat-avatar-bake-cosindra-s
 
 Merged 2027-01-02 06:58 UTC. [4 screenshots](pr-2335-feat-avatar-add-bow-braids-with-independ/README.md)
 
-<a href="pr-2335-feat-avatar-add-bow-braids-with-independ/"><img src="pr-2335-feat-avatar-add-bow-braids-with-independ/bb-f-angle.jpg" alt="bb-f-angle.jpg"></a>
+<a href="pr-2335-feat-avatar-add-bow-braids-with-independ/"><img src="pr-2335-feat-avatar-add-bow-braids-with-independ/bb-f-angle.jpg" width="320" alt="bb-f-angle.jpg"></a>
 
 ## [#2330 feat(avatar): add full-quality Spiral Curls](https://github.com/dpologdvinity/daydaze/pull/2330)
 

@@ -6,7 +6,7 @@ Merged 2027-01-02 07:33 UTC as `ce502fe`. [All weeks](../../../README.md)
 
 Issues: [#77](https://github.com/dpologdvinity/daydaze/issues/77)
 
-Previous: [#2334 feat(avatar): bake Cosindra standing surrender mocap for hands-up](../../2026-W53/pr-2334-feat-avatar-bake-cosindra-standing-surre/README.md)
+Previous: [#2334 feat(avatar): bake Cosindra standing surrender mocap for hands-up](../../2026-W53/pr-2334-feat-avatar-bake-cosindra-standing-surre/README.md) | Next: [#2359 feat(rooms): venue backroom infiltration and safe-cracking heists (#253)](../../2026-W53/pr-2359-feat-rooms-venue-backroom-infiltration-a/README.md)
 
 ## What this PR did
 
