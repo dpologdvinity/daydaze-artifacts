@@ -1,0 +1,7 @@
+Refs [#236](https://github.com/dpologdvinity/daydaze/issues/236). Completes the remaining wardrobe selection and addresses the posed-fit problems reported in the issue.
+
+- Expands saved swimwear from five to eleven tintable styles using the fitted community garments. The swim proxy fits now retain their waistbands outside the body, subdivide sparse surfaces and clear the corresponding body shapes.
+- Adds a separate pajama top and a bathrobe (with its bundled clogs removed), plus a matching-color Filipiniana terno outfit preset. The existing MakeHuman overalls contain the raised bib and straps, so the closet identifies them as bib overalls.
+- Subdivides and retargets the stretched skirt helper for the sundress, sequin gown and maxi skirt, blending local skin weights around the knee and shin. Adds fitted shorts under the sundress; the bathrobe retains its original opening and corrected coverage mask. Fits the subdivided cargo shell and keeps the waistband outside the skin, including when a jacket is worn. Refreshes its coverage masks.
+- Rebuilds both body fits and their far variants. The new garment coverage masks are transferred from the Blender build into the shipped body files, preserving the existing rest geometry and rig.
+- Original lounge sources are archived under [makehuman/community-236](https://github.com/dpologdvinity/daydaze/tree/original-assets/makehuman/community-236), with license and checksums.

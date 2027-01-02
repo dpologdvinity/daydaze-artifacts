@@ -6,7 +6,7 @@ Merged 2027-01-02 15:35 UTC as `c9d12df`. [All weeks](../../../README.md)
 
 Issues: [#1103](https://github.com/dpologdvinity/daydaze/issues/1103), [#1147](https://github.com/dpologdvinity/daydaze/issues/1147)
 
-Previous: [#2617 fix(avatar): fill distant eye sockets with lightweight skinned eyes](../../2026-W53/pr-2617-fix-avatar-fill-distant-eye-sockets-with/README.md)
+Previous: [#2617 fix(avatar): fill distant eye sockets with lightweight skinned eyes](../../2026-W53/pr-2617-fix-avatar-fill-distant-eye-sockets-with/README.md) | Next: [#2367 feat(avatar): expand swim and lounge wardrobe and improve posed fits](../../2026-W53/pr-2367-feat-avatar-expand-swim-and-lounge-wardr/README.md)
 
 ## What this PR did
 

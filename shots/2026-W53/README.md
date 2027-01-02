@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2367 feat(avatar): expand swim and lounge wardrobe and improve posed fits](https://github.com/dpologdvinity/daydaze/pull/2367)
+
+Merged 2027-01-02 15:36 UTC. [8 screenshots](pr-2367-feat-avatar-expand-swim-and-lounge-wardr/README.md)
+
+<a href="pr-2367-feat-avatar-expand-swim-and-lounge-wardr/"><img src="pr-2367-feat-avatar-expand-swim-and-lounge-wardr/f-robe-side.jpg" alt="f-robe-side.jpg"></a>
+
 ## [#2534 fix(avatar): replace generated Coils with full-quality source hair](https://github.com/dpologdvinity/daydaze/pull/2534)
 
 Merged 2027-01-02 15:35 UTC. [5 screenshots](pr-2534-fix-avatar-replace-generated-coils-with/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 15:34 UTC. [2 screenshots](pr-2617-fix-avatar-fill-distant-eye
 
 Merged 2027-01-02 12:57 UTC. [2 screenshots](pr-2613-feat-city-add-physical-secret-clue-chain/README.md)
 
-<a href="pr-2613-feat-city-add-physical-secret-clue-chain/"><img src="pr-2613-feat-city-add-physical-secret-clue-chain/room-city-at-264-4-16.jpg" alt="room-city-at-264-4-16.jpg"></a>
+<a href="pr-2613-feat-city-add-physical-secret-clue-chain/"><img src="pr-2613-feat-city-add-physical-secret-clue-chain/room-city-at-264-4-16.jpg" width="320" alt="room-city-at-264-4-16.jpg"></a>
 
 ## [#2580 feat(events): annual festival registry, clock, calendar and previews](https://github.com/dpologdvinity/daydaze/pull/2580)
 
