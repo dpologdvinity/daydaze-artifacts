@@ -6,7 +6,7 @@ Merged 2027-01-02 12:57 UTC as `ba35d67`. [All weeks](../../../README.md)
 
 Issues: [#2540](https://github.com/dpologdvinity/daydaze/issues/2540)
 
-Previous: [#2580 feat(events): annual festival registry, clock, calendar and previews](../../2026-W53/pr-2580-feat-events-annual-festival-registry-clo/README.md)
+Previous: [#2580 feat(events): annual festival registry, clock, calendar and previews](../../2026-W53/pr-2580-feat-events-annual-festival-registry-clo/README.md) | Next: [#2617 fix(avatar): fill distant eye sockets with lightweight skinned eyes](../../2026-W53/pr-2617-fix-avatar-fill-distant-eye-sockets-with/README.md)
 
 ## What this PR did
 

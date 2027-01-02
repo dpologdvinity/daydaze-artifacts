@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2617 fix(avatar): fill distant eye sockets with lightweight skinned eyes](https://github.com/dpologdvinity/daydaze/pull/2617)
+
+Merged 2027-01-02 15:34 UTC. [2 screenshots](pr-2617-fix-avatar-fill-distant-eye-sockets-with/README.md)
+
+<a href="pr-2617-fix-avatar-fill-distant-eye-sockets-with/"><img src="pr-2617-fix-avatar-fill-distant-eye-sockets-with/far-eyes.jpg" alt="far-eyes.jpg"></a>
+
 ## [#2613 feat(city): add physical secret clue chain and journal](https://github.com/dpologdvinity/daydaze/pull/2613)
 
 Merged 2027-01-02 12:57 UTC. [2 screenshots](pr-2613-feat-city-add-physical-secret-clue-chain/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 11:54 UTC. [2 screenshots](pr-2580-feat-events-annual-festival
 
 Merged 2027-01-02 11:44 UTC. [2 screenshots](pr-2590-feat-city-give-city-trust-a-circular-med/README.md)
 
-<a href="pr-2590-feat-city-give-city-trust-a-circular-med/"><img src="pr-2590-feat-city-give-city-trust-a-circular-med/city-trust-close.jpg" alt="city-trust-close.jpg"></a>
+<a href="pr-2590-feat-city-give-city-trust-a-circular-med/"><img src="pr-2590-feat-city-give-city-trust-a-circular-med/city-trust-close.jpg" width="320" alt="city-trust-close.jpg"></a>
 
 ## [#2581 fix(hair): preserve Miccall high bun and tail source sculpt](https://github.com/dpologdvinity/daydaze/pull/2581)
 
