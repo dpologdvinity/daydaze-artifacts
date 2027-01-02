@@ -1,0 +1,3 @@
+Add Vincent Page's Curly Taper on both bodies. The close-up variants retain all 21,472 source triangles, authored corner normals and the untextured original finish, which remains dyeable. The near GLBs match the verified source-fit trial byte for byte. Both crowd models have 2,576 triangles and keep the original nape clear of the head by checking their simplified triangles against the skin.
+
+Includes a chooser tile, accessory anchors and matching credits. The unmodified source files and CC-BY 4.0 license match the SHA-256 manifest on `original-assets`. Branched from [#2325](https://github.com/dpologdvinity/daydaze/issues/2325) so this review shows only Curly Taper.

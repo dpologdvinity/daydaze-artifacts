@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2326 feat(avatar): add the VP08 curly taper](https://github.com/dpologdvinity/daydaze/pull/2326)
+
+Merged 2027-01-02 00:57 UTC. [3 screenshots](pr-2326-feat-avatar-add-the-vp08-curly-taper/README.md)
+
+<a href="pr-2326-feat-avatar-add-the-vp08-curly-taper/"><img src="pr-2326-feat-avatar-add-the-vp08-curly-taper/ct-far.jpg" alt="ct-far.jpg"></a>
+
 ## [#2325 feat(avatar): add the VP08 braided mohawk](https://github.com/dpologdvinity/daydaze/pull/2325)
 
 Merged 2027-01-02 00:50 UTC. [3 screenshots](pr-2325-feat-avatar-add-the-vp08-braided-mohawk/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 00:36 UTC. [4 screenshots](pr-2324-feat-avatar-add-source-text
 
 Merged 2027-01-02 00:27 UTC. [3 screenshots](pr-2323-feat-avatar-add-source-textured-coily-cr/README.md)
 
-<a href="pr-2323-feat-avatar-add-source-textured-coily-cr/"><img src="pr-2323-feat-avatar-add-source-textured-coily-cr/cc-dye.jpg" alt="cc-dye.jpg"></a>
+<a href="pr-2323-feat-avatar-add-source-textured-coily-cr/"><img src="pr-2323-feat-avatar-add-source-textured-coily-cr/cc-dye.jpg" width="320" alt="cc-dye.jpg"></a>
 
 ## [#2320 fix(avatar): restore the final VP21 source hair fits](https://github.com/dpologdvinity/daydaze/pull/2320)
 

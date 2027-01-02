@@ -6,7 +6,7 @@ Merged 2027-01-02 00:50 UTC as `9d88cc6`. [All weeks](../../../README.md)
 
 Issues: [#1126](https://github.com/dpologdvinity/daydaze/issues/1126), [#1146](https://github.com/dpologdvinity/daydaze/issues/1146)
 
-Previous: [#2324 feat(avatar): add source-textured Choppy Layers](../../2026-W53/pr-2324-feat-avatar-add-source-textured-choppy-l/README.md)
+Previous: [#2324 feat(avatar): add source-textured Choppy Layers](../../2026-W53/pr-2324-feat-avatar-add-source-textured-choppy-l/README.md) | Next: [#2326 feat(avatar): add the VP08 curly taper](../../2026-W53/pr-2326-feat-avatar-add-the-vp08-curly-taper/README.md)
 
 ## What this PR did
 
