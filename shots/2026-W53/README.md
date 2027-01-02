@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2590 feat(city): give City Trust a circular medallion facade accent](https://github.com/dpologdvinity/daydaze/pull/2590)
+
+Merged 2027-01-02 11:44 UTC. [2 screenshots](pr-2590-feat-city-give-city-trust-a-circular-med/README.md)
+
+<a href="pr-2590-feat-city-give-city-trust-a-circular-med/"><img src="pr-2590-feat-city-give-city-trust-a-circular-med/city-trust-close.jpg" alt="city-trust-close.jpg"></a>
+
 ## [#2417 feat(avatar): restore full-quality Continuum curls and curly bob](https://github.com/dpologdvinity/daydaze/pull/2417)
 
 Merged 2027-01-02 10:03 UTC. [4 screenshots](pr-2417-feat-avatar-restore-full-quality-continu/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 09:49 UTC. [4 screenshots](pr-2418-feat-avatar-add-full-qualit
 
 Merged 2027-01-02 09:20 UTC. [1 screenshot](pr-2357-feat-pottery-support-a-shelf-of-up-to-8/README.md)
 
-<a href="pr-2357-feat-pottery-support-a-shelf-of-up-to-8/"><img src="pr-2357-feat-pottery-support-a-shelf-of-up-to-8/apartment.jpg" alt="apartment.jpg"></a>
+<a href="pr-2357-feat-pottery-support-a-shelf-of-up-to-8/"><img src="pr-2357-feat-pottery-support-a-shelf-of-up-to-8/apartment.jpg" width="320" alt="apartment.jpg"></a>
 
 ## [#2360 feat(avatar): add realistic fabric surfaces and secondary cloth motion](https://github.com/dpologdvinity/daydaze/pull/2360)
 

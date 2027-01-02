@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 61 |
+| [2026-W53](shots/2026-W53/) | 62 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2590 feat(city): give City Trust a circular medallion facade accent](https://github.com/dpologdvinity/daydaze/pull/2590)
+
+Merged 2027-01-02 11:44 UTC
+
+<a href="shots/2026-W53/pr-2590-feat-city-give-city-trust-a-circular-med/"><img src="shots/2026-W53/pr-2590-feat-city-give-city-trust-a-circular-med/city-trust-close.jpg" width="320" alt="city-trust-close.jpg"></a>
 
 ### [#2417 feat(avatar): restore full-quality Continuum curls and curly bob](https://github.com/dpologdvinity/daydaze/pull/2417)
 
@@ -68,9 +74,3 @@ Merged 2027-01-02 06:58 UTC
 Merged 2027-01-02 06:34 UTC
 
 <a href="shots/2026-W53/pr-2330-feat-avatar-add-full-quality-spiral-curl/"><img src="shots/2026-W53/pr-2330-feat-avatar-add-full-quality-spiral-curl/sc-dye.jpg" width="320" alt="sc-dye.jpg"></a>
-
-### [#2326 feat(avatar): add the VP08 curly taper](https://github.com/dpologdvinity/daydaze/pull/2326)
-
-Merged 2027-01-02 00:57 UTC
-
-<a href="shots/2026-W53/pr-2326-feat-avatar-add-the-vp08-curly-taper/"><img src="shots/2026-W53/pr-2326-feat-avatar-add-the-vp08-curly-taper/ct-far.jpg" width="320" alt="ct-far.jpg"></a>
