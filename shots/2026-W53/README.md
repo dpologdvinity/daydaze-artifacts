@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2618 feat(avatar): fit necklaces and bracelets over clothing](https://github.com/dpologdvinity/daydaze/pull/2618)
+
+Merged 2027-01-02 16:10 UTC. [8 screenshots](pr-2618-feat-avatar-fit-necklaces-and-bracelets/README.md)
+
+<a href="pr-2618-feat-avatar-fit-necklaces-and-bracelets/"><img src="pr-2618-feat-avatar-fit-necklaces-and-bracelets/jewelry-necks-men.jpg" alt="jewelry-necks-men.jpg"></a>
+
 ## [#2587 feat(avatar): add full-quality Polybit waves and low ponytail](https://github.com/dpologdvinity/daydaze/pull/2587)
 
 Merged 2027-01-02 15:37 UTC. [8 screenshots](pr-2587-feat-avatar-add-full-quality-polybit-wav/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 15:37 UTC. [4 screenshots](pr-2586-fix-hair-restore-wavy-fring
 
 Merged 2027-01-02 15:36 UTC. [8 screenshots](pr-2367-feat-avatar-expand-swim-and-lounge-wardr/README.md)
 
-<a href="pr-2367-feat-avatar-expand-swim-and-lounge-wardr/"><img src="pr-2367-feat-avatar-expand-swim-and-lounge-wardr/f-robe-side.jpg" alt="f-robe-side.jpg"></a>
+<a href="pr-2367-feat-avatar-expand-swim-and-lounge-wardr/"><img src="pr-2367-feat-avatar-expand-swim-and-lounge-wardr/f-robe-side.jpg" width="320" alt="f-robe-side.jpg"></a>
 
 ## [#2534 fix(avatar): replace generated Coils with full-quality source hair](https://github.com/dpologdvinity/daydaze/pull/2534)
 

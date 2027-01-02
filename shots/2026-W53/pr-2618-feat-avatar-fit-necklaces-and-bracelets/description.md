@@ -1,0 +1,5 @@
+Closes [#577](https://github.com/dpologdvinity/daydaze/issues/577). Refs [#1100](https://github.com/dpologdvinity/daydaze/issues/1100).
+
+Necklaces, chokers, watches and bracelets can now sit over their actual clothing layers. The fitted jewelry selection uses both bodies' measured neck opening depths, necklace drops and garment thickness at the chest and wrists. The outermost covering garment wins, and open necklines retain the skin fit. The fit is applied per piece before the existing four-bucket jewelry merge while body shape sliders remain active.
+
+Both-body builds add clothing-fit morph targets to 96 existing jewelry GLBs. Every shipped base triangle count, material role and embedded texture hash matches its prior model, including both source-density pearl necklace variants. Original licensed imported sources are in the existing original-assets archive. The neck fit preserves the original vertical pendant drop, and the measured clearance scales the shape for thick coats and cuffs. The generated data covers all 265 tops, dresses and outerwear items and 23 neck pieces per body.
