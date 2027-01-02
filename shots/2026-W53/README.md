@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2348 feat(art): shiver clip from Cosindra idle-cold (#77)](https://github.com/dpologdvinity/daydaze/pull/2348)
+
+Merged 2027-01-02 07:33 UTC. [2 screenshots](pr-2348-feat-art-shiver-clip-from-cosindra-idle/README.md)
+
+<a href="pr-2348-feat-art-shiver-clip-from-cosindra-idle/"><img src="pr-2348-feat-art-shiver-clip-from-cosindra-idle/doll-shiver-men.jpg" alt="doll-shiver-men.jpg"></a>
+
 ## [#2334 feat(avatar): bake Cosindra standing surrender mocap for hands-up](https://github.com/dpologdvinity/daydaze/pull/2334)
 
 Merged 2027-01-02 07:06 UTC. [2 screenshots](pr-2334-feat-avatar-bake-cosindra-standing-surre/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 06:58 UTC. [4 screenshots](pr-2335-feat-avatar-add-bow-braids-
 
 Merged 2027-01-02 06:34 UTC. [3 screenshots](pr-2330-feat-avatar-add-full-quality-spiral-curl/README.md)
 
-<a href="pr-2330-feat-avatar-add-full-quality-spiral-curl/"><img src="pr-2330-feat-avatar-add-full-quality-spiral-curl/sc-dye.jpg" alt="sc-dye.jpg"></a>
+<a href="pr-2330-feat-avatar-add-full-quality-spiral-curl/"><img src="pr-2330-feat-avatar-add-full-quality-spiral-curl/sc-dye.jpg" width="320" alt="sc-dye.jpg"></a>
 
 ## [#2326 feat(avatar): add the VP08 curly taper](https://github.com/dpologdvinity/daydaze/pull/2326)
 

@@ -1,0 +1,3 @@
+Bakes Cosindra MotionSmith's `Cosindra_idle_cold_take2.fbx` (51/55 bones matched on the doll rig, 5.97 s loop) as `shiver` in both `anims-social.glb` and `anims-social-m.glb`, and adds `shiver` to Molly's come-up tics alongside `rub-arm`.
+
+Refs [#77](https://github.com/dpologdvinity/daydaze/issues/77): 2 of 4 clips are now done (`rub-arm` in [#505](https://github.com/dpologdvinity/daydaze/issues/505), `shiver` here). `hug` and `fan-self` remain open.

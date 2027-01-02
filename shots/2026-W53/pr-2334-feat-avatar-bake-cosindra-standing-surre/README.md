@@ -6,7 +6,7 @@ Merged 2027-01-02 07:06 UTC as `fc9b5a6`. [All weeks](../../../README.md)
 
 Issues: [#38](https://github.com/dpologdvinity/daydaze/issues/38)
 
-Previous: [#2335 feat(avatar): add Bow Braids with independent bow color](../../2026-W53/pr-2335-feat-avatar-add-bow-braids-with-independ/README.md)
+Previous: [#2335 feat(avatar): add Bow Braids with independent bow color](../../2026-W53/pr-2335-feat-avatar-add-bow-braids-with-independ/README.md) | Next: [#2348 feat(art): shiver clip from Cosindra idle-cold (#77)](../../2026-W53/pr-2348-feat-art-shiver-clip-from-cosindra-idle/README.md)
 
 ## What this PR did
 

@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 55 |
+| [2026-W53](shots/2026-W53/) | 56 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2348 feat(art): shiver clip from Cosindra idle-cold (#77)](https://github.com/dpologdvinity/daydaze/pull/2348)
+
+Merged 2027-01-02 07:33 UTC
+
+<a href="shots/2026-W53/pr-2348-feat-art-shiver-clip-from-cosindra-idle/"><img src="shots/2026-W53/pr-2348-feat-art-shiver-clip-from-cosindra-idle/doll-shiver-men.jpg" width="320" alt="doll-shiver-men.jpg"></a>
 
 ### [#2334 feat(avatar): bake Cosindra standing surrender mocap for hands-up](https://github.com/dpologdvinity/daydaze/pull/2334)
 
@@ -68,9 +74,3 @@ Merged 2027-01-01 08:52 UTC
 Merged 2027-01-01 08:43 UTC
 
 <a href="shots/2026-W53/pr-2319-feat-avatar-add-tousled-flow-hairstyle/"><img src="shots/2026-W53/pr-2319-feat-avatar-add-tousled-flow-hairstyle/tf-far.jpg" width="320" alt="tf-far.jpg"></a>
-
-### [#2311 fix(street): furniture stands on the surface and its contact pad hugs the same base](https://github.com/dpologdvinity/daydaze/pull/2311)
-
-Merged 2027-01-01 01:26 UTC
-
-<a href="shots/2026-W53/pr-2311-fix-street-furniture-stands-on-the-surfa/"><img src="shots/2026-W53/pr-2311-fix-street-furniture-stands-on-the-surfa/room-city-at-28-5-10-5-yaw-2-36-quality-low-time-12-00.jpg" width="320" alt="room-city-at-28-5-10-5-yaw-2-36-quality-low-time-12-00.jpg"></a>
