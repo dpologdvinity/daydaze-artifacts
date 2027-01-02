@@ -6,7 +6,7 @@ Merged 2027-01-02 00:57 UTC as `4319ed4`. [All weeks](../../../README.md)
 
 Issues: [#1126](https://github.com/dpologdvinity/daydaze/issues/1126), [#1146](https://github.com/dpologdvinity/daydaze/issues/1146)
 
-Previous: [#2325 feat(avatar): add the VP08 braided mohawk](../../2026-W53/pr-2325-feat-avatar-add-the-vp08-braided-mohawk/README.md)
+Previous: [#2325 feat(avatar): add the VP08 braided mohawk](../../2026-W53/pr-2325-feat-avatar-add-the-vp08-braided-mohawk/README.md) | Next: [#2330 feat(avatar): add full-quality Spiral Curls](../../2026-W53/pr-2330-feat-avatar-add-full-quality-spiral-curl/README.md)
 
 ## What this PR did
 

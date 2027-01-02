@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 52 |
+| [2026-W53](shots/2026-W53/) | 53 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2330 feat(avatar): add full-quality Spiral Curls](https://github.com/dpologdvinity/daydaze/pull/2330)
+
+Merged 2027-01-02 06:34 UTC
+
+<a href="shots/2026-W53/pr-2330-feat-avatar-add-full-quality-spiral-curl/"><img src="shots/2026-W53/pr-2330-feat-avatar-add-full-quality-spiral-curl/sc-dye.jpg" width="320" alt="sc-dye.jpg"></a>
 
 ### [#2326 feat(avatar): add the VP08 curly taper](https://github.com/dpologdvinity/daydaze/pull/2326)
 
@@ -68,9 +74,3 @@ Merged 2027-01-01 01:18 UTC
 Merged 2027-01-01 00:53 UTC
 
 <a href="shots/2026-W53/pr-2304-feat-avatar-add-source-faithful-braided/"><img src="shots/2026-W53/pr-2304-feat-avatar-add-source-faithful-braided/pt-angle.jpg" width="320" alt="pt-angle.jpg"></a>
-
-### [#2131 fix(rooms): address activity room audit findings](https://github.com/dpologdvinity/daydaze/pull/2131)
-
-Merged 2026-12-29 23:34 UTC
-
-<a href="shots/2026-W53/pr-2131-fix-rooms-address-activity-room-audit-fi/"><img src="shots/2026-W53/pr-2131-fix-rooms-address-activity-room-audit-fi/driving-range-bays.jpg" width="320" alt="driving-range-bays.jpg"></a>

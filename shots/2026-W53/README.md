@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2330 feat(avatar): add full-quality Spiral Curls](https://github.com/dpologdvinity/daydaze/pull/2330)
+
+Merged 2027-01-02 06:34 UTC. [3 screenshots](pr-2330-feat-avatar-add-full-quality-spiral-curl/README.md)
+
+<a href="pr-2330-feat-avatar-add-full-quality-spiral-curl/"><img src="pr-2330-feat-avatar-add-full-quality-spiral-curl/sc-dye.jpg" alt="sc-dye.jpg"></a>
+
 ## [#2326 feat(avatar): add the VP08 curly taper](https://github.com/dpologdvinity/daydaze/pull/2326)
 
 Merged 2027-01-02 00:57 UTC. [3 screenshots](pr-2326-feat-avatar-add-the-vp08-curly-taper/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 00:50 UTC. [3 screenshots](pr-2325-feat-avatar-add-the-vp08-br
 
 Merged 2027-01-02 00:36 UTC. [4 screenshots](pr-2324-feat-avatar-add-source-textured-choppy-l/README.md)
 
-<a href="pr-2324-feat-avatar-add-source-textured-choppy-l/"><img src="pr-2324-feat-avatar-add-source-textured-choppy-l/cl-f-3q.jpg" alt="cl-f-3q.jpg"></a>
+<a href="pr-2324-feat-avatar-add-source-textured-choppy-l/"><img src="pr-2324-feat-avatar-add-source-textured-choppy-l/cl-f-3q.jpg" width="320" alt="cl-f-3q.jpg"></a>
 
 ## [#2323 feat(avatar): add source-textured coily crop](https://github.com/dpologdvinity/daydaze/pull/2323)
 

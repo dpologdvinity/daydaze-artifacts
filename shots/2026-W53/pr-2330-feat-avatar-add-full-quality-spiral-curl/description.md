@@ -1,0 +1,3 @@
+Add MotionStudioArts' Spiral Curls on both bodies. Each close-up fit retains all 77,242 authored triangles, corner normals and the original diffuse, alpha, normal and specular image bytes. The source scalp draws beneath the translucent curl cards. The distant meshes have 2,761 and 2,762 triangles. They keep the full 1,242-triangle scalp and simplify only the loose strands. Low model detail can use the 1024 px texture-only twins with the same close-up geometry.
+
+Includes original-color and dye options, a chooser tile, accessory anchors and CC-BY 4.0 credits. The original files match the checksums on `original-assets`.
