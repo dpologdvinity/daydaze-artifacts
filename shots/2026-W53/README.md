@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2580 feat(events): annual festival registry, clock, calendar and previews](https://github.com/dpologdvinity/daydaze/pull/2580)
+
+Merged 2027-01-02 11:54 UTC. [2 screenshots](pr-2580-feat-events-annual-festival-registry-clo/README.md)
+
+<a href="pr-2580-feat-events-annual-festival-registry-clo/"><img src="pr-2580-feat-events-annual-festival-registry-clo/annual-festival-calendar.jpg" alt="annual-festival-calendar.jpg"></a>
+
 ## [#2590 feat(city): give City Trust a circular medallion facade accent](https://github.com/dpologdvinity/daydaze/pull/2590)
 
 Merged 2027-01-02 11:44 UTC. [2 screenshots](pr-2590-feat-city-give-city-trust-a-circular-med/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 11:41 UTC. [4 screenshots](pr-2581-fix-hair-preserve-miccall-h
 
 Merged 2027-01-02 11:39 UTC. [4 screenshots](pr-2425-feat-avatar-add-source-textured-kinky-pu/README.md)
 
-<a href="pr-2425-feat-avatar-add-source-textured-kinky-pu/"><img src="pr-2425-feat-avatar-add-source-textured-kinky-pu/kp-f-angle.jpg" alt="kp-f-angle.jpg"></a>
+<a href="pr-2425-feat-avatar-add-source-textured-kinky-pu/"><img src="pr-2425-feat-avatar-add-source-textured-kinky-pu/kp-f-angle.jpg" width="320" alt="kp-f-angle.jpg"></a>
 
 ## [#2417 feat(avatar): restore full-quality Continuum curls and curly bob](https://github.com/dpologdvinity/daydaze/pull/2417)
 

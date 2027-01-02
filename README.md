@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 64 |
+| [2026-W53](shots/2026-W53/) | 65 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2580 feat(events): annual festival registry, clock, calendar and previews](https://github.com/dpologdvinity/daydaze/pull/2580)
+
+Merged 2027-01-02 11:54 UTC
+
+<a href="shots/2026-W53/pr-2580-feat-events-annual-festival-registry-clo/"><img src="shots/2026-W53/pr-2580-feat-events-annual-festival-registry-clo/annual-festival-calendar.jpg" width="320" alt="annual-festival-calendar.jpg"></a>
 
 ### [#2590 feat(city): give City Trust a circular medallion facade accent](https://github.com/dpologdvinity/daydaze/pull/2590)
 
@@ -68,9 +74,3 @@ Merged 2027-01-02 07:39 UTC
 Merged 2027-01-02 07:33 UTC
 
 <a href="shots/2026-W53/pr-2348-feat-art-shiver-clip-from-cosindra-idle/"><img src="shots/2026-W53/pr-2348-feat-art-shiver-clip-from-cosindra-idle/doll-shiver-men.jpg" width="320" alt="doll-shiver-men.jpg"></a>
-
-### [#2334 feat(avatar): bake Cosindra standing surrender mocap for hands-up](https://github.com/dpologdvinity/daydaze/pull/2334)
-
-Merged 2027-01-02 07:06 UTC
-
-<a href="shots/2026-W53/pr-2334-feat-avatar-bake-cosindra-standing-surre/"><img src="shots/2026-W53/pr-2334-feat-avatar-bake-cosindra-standing-surre/city-heist-bust.jpg" width="320" alt="city-heist-bust.jpg"></a>

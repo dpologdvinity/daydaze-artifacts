@@ -1,0 +1,7 @@
+Implement [#2370](https://github.com/dpologdvinity/daydaze/issues/2370) following the approved annual festival spec (#2420). The typed registry contains all 40 planned festival definitions, 49 annual occurrences including quarterly repeats, and their existing venue candidates and reserved sessions. None are enabled before their individual content slices ship.
+
+Civil dates use America/New_York, real midnight boundaries, deterministic DST gap/repeat handling and shared verified Chinese New Year anchors (2025–2035). Enabled live schedules and references filter tier, location, version and verified occurrence identity. Dev date/time previews are marked and use a separate schedule read path. The existing weekly, quick and derby clocks retain their behavior; a pure stage resolver provides the future hosted-session precedence contract.
+
+The City map retains its weekly list and shows annual rows when available, with full local dates, session times and accessible countdowns. The existing dev Season/date control also previews a festival time and resets both pins. Calendar-dependent weather and dressings read the same shared server-adjusted date.
+
+Closes [#2370](https://github.com/dpologdvinity/daydaze/issues/2370).
