@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 69 |
+| [2026-W53](shots/2026-W53/) | 70 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2587 feat(avatar): add full-quality Polybit waves and low ponytail](https://github.com/dpologdvinity/daydaze/pull/2587)
+
+Merged 2027-01-02 15:37 UTC
+
+<a href="shots/2026-W53/pr-2587-feat-avatar-add-full-quality-polybit-wav/"><img src="shots/2026-W53/pr-2587-feat-avatar-add-full-quality-polybit-wav/pp-fangle.jpg" width="320" alt="pp-fangle.jpg"></a>
 
 ### [#2367 feat(avatar): expand swim and lounge wardrobe and improve posed fits](https://github.com/dpologdvinity/daydaze/pull/2367)
 
@@ -68,9 +74,3 @@ Merged 2027-01-02 11:39 UTC
 Merged 2027-01-02 10:03 UTC
 
 <a href="shots/2026-W53/pr-2417-feat-avatar-restore-full-quality-continu/"><img src="shots/2026-W53/pr-2417-feat-avatar-restore-full-quality-continu/cb-far.jpg" width="320" alt="cb-far.jpg"></a>
-
-### [#2418 feat(avatar): add full-quality Victorian Afro hairstyle](https://github.com/dpologdvinity/daydaze/pull/2418)
-
-Merged 2027-01-02 09:49 UTC
-
-<a href="shots/2026-W53/pr-2418-feat-avatar-add-full-quality-victorian-a/"><img src="shots/2026-W53/pr-2418-feat-avatar-add-full-quality-victorian-a/va-f-angle.jpg" width="320" alt="va-f-angle.jpg"></a>

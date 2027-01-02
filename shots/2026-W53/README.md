@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2587 feat(avatar): add full-quality Polybit waves and low ponytail](https://github.com/dpologdvinity/daydaze/pull/2587)
+
+Merged 2027-01-02 15:37 UTC. [8 screenshots](pr-2587-feat-avatar-add-full-quality-polybit-wav/README.md)
+
+<a href="pr-2587-feat-avatar-add-full-quality-polybit-wav/"><img src="pr-2587-feat-avatar-add-full-quality-polybit-wav/pp-fangle.jpg" alt="pp-fangle.jpg"></a>
+
 ## [#2367 feat(avatar): expand swim and lounge wardrobe and improve posed fits](https://github.com/dpologdvinity/daydaze/pull/2367)
 
 Merged 2027-01-02 15:36 UTC. [8 screenshots](pr-2367-feat-avatar-expand-swim-and-lounge-wardr/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 15:35 UTC. [5 screenshots](pr-2534-fix-avatar-replace-generate
 
 Merged 2027-01-02 15:34 UTC. [2 screenshots](pr-2617-fix-avatar-fill-distant-eye-sockets-with/README.md)
 
-<a href="pr-2617-fix-avatar-fill-distant-eye-sockets-with/"><img src="pr-2617-fix-avatar-fill-distant-eye-sockets-with/far-eyes.jpg" alt="far-eyes.jpg"></a>
+<a href="pr-2617-fix-avatar-fill-distant-eye-sockets-with/"><img src="pr-2617-fix-avatar-fill-distant-eye-sockets-with/far-eyes.jpg" width="320" alt="far-eyes.jpg"></a>
 
 ## [#2613 feat(city): add physical secret clue chain and journal](https://github.com/dpologdvinity/daydaze/pull/2613)
 
