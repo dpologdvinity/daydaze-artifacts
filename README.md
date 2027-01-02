@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 67 |
+| [2026-W53](shots/2026-W53/) | 68 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2534 fix(avatar): replace generated Coils with full-quality source hair](https://github.com/dpologdvinity/daydaze/pull/2534)
+
+Merged 2027-01-02 15:35 UTC
+
+<a href="shots/2026-W53/pr-2534-fix-avatar-replace-generated-coils-with/"><img src="shots/2026-W53/pr-2534-fix-avatar-replace-generated-coils-with/coils-dye.jpg" width="320" alt="coils-dye.jpg"></a>
 
 ### [#2617 fix(avatar): fill distant eye sockets with lightweight skinned eyes](https://github.com/dpologdvinity/daydaze/pull/2617)
 
@@ -68,9 +74,3 @@ Merged 2027-01-02 09:49 UTC
 Merged 2027-01-02 09:20 UTC
 
 <a href="shots/2026-W53/pr-2357-feat-pottery-support-a-shelf-of-up-to-8/"><img src="shots/2026-W53/pr-2357-feat-pottery-support-a-shelf-of-up-to-8/apartment.jpg" width="320" alt="apartment.jpg"></a>
-
-### [#2360 feat(avatar): add realistic fabric surfaces and secondary cloth motion](https://github.com/dpologdvinity/daydaze/pull/2360)
-
-Merged 2027-01-02 09:20 UTC
-
-<a href="shots/2026-W53/pr-2360-feat-avatar-add-realistic-fabric-surface/"><img src="shots/2026-W53/pr-2360-feat-avatar-add-realistic-fabric-surface/doll-fabric-dance.jpg" width="320" alt="doll-fabric-dance.jpg"></a>

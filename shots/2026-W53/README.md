@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2534 fix(avatar): replace generated Coils with full-quality source hair](https://github.com/dpologdvinity/daydaze/pull/2534)
+
+Merged 2027-01-02 15:35 UTC. [5 screenshots](pr-2534-fix-avatar-replace-generated-coils-with/README.md)
+
+<a href="pr-2534-fix-avatar-replace-generated-coils-with/"><img src="pr-2534-fix-avatar-replace-generated-coils-with/coils-dye.jpg" alt="coils-dye.jpg"></a>
+
 ## [#2617 fix(avatar): fill distant eye sockets with lightweight skinned eyes](https://github.com/dpologdvinity/daydaze/pull/2617)
 
 Merged 2027-01-02 15:34 UTC. [2 screenshots](pr-2617-fix-avatar-fill-distant-eye-sockets-with/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 12:57 UTC. [2 screenshots](pr-2613-feat-city-add-physical-secr
 
 Merged 2027-01-02 11:54 UTC. [2 screenshots](pr-2580-feat-events-annual-festival-registry-clo/README.md)
 
-<a href="pr-2580-feat-events-annual-festival-registry-clo/"><img src="pr-2580-feat-events-annual-festival-registry-clo/annual-festival-calendar.jpg" alt="annual-festival-calendar.jpg"></a>
+<a href="pr-2580-feat-events-annual-festival-registry-clo/"><img src="pr-2580-feat-events-annual-festival-registry-clo/annual-festival-calendar.jpg" width="320" alt="annual-festival-calendar.jpg"></a>
 
 ## [#2590 feat(city): give City Trust a circular medallion facade accent](https://github.com/dpologdvinity/daydaze/pull/2590)
 

@@ -6,7 +6,7 @@ Merged 2027-01-02 15:34 UTC as `048e9f6`. [All weeks](../../../README.md)
 
 Issues: [#2615](https://github.com/dpologdvinity/daydaze/issues/2615)
 
-Previous: [#2613 feat(city): add physical secret clue chain and journal](../../2026-W53/pr-2613-feat-city-add-physical-secret-clue-chain/README.md)
+Previous: [#2613 feat(city): add physical secret clue chain and journal](../../2026-W53/pr-2613-feat-city-add-physical-secret-clue-chain/README.md) | Next: [#2534 fix(avatar): replace generated Coils with full-quality source hair](../../2026-W53/pr-2534-fix-avatar-replace-generated-coils-with/README.md)
 
 ## What this PR did
 
