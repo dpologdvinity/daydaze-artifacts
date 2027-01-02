@@ -8,6 +8,12 @@ Merged 2027-01-02 11:44 UTC. [2 screenshots](pr-2590-feat-city-give-city-trust-a
 
 <a href="pr-2590-feat-city-give-city-trust-a-circular-med/"><img src="pr-2590-feat-city-give-city-trust-a-circular-med/city-trust-close.jpg" alt="city-trust-close.jpg"></a>
 
+## [#2581 fix(hair): preserve Miccall high bun and tail source sculpt](https://github.com/dpologdvinity/daydaze/pull/2581)
+
+Merged 2027-01-02 11:41 UTC. [4 screenshots](pr-2581-fix-hair-preserve-miccall-high-bun-and-t/README.md)
+
+<a href="pr-2581-fix-hair-preserve-miccall-high-bun-and-t/"><img src="pr-2581-fix-hair-preserve-miccall-high-bun-and-t/hb-f.jpg" alt="hb-f.jpg"></a>
+
 ## [#2417 feat(avatar): restore full-quality Continuum curls and curly bob](https://github.com/dpologdvinity/daydaze/pull/2417)
 
 Merged 2027-01-02 10:03 UTC. [4 screenshots](pr-2417-feat-avatar-restore-full-quality-continu/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 10:03 UTC. [4 screenshots](pr-2417-feat-avatar-restore-full-qu
 
 Merged 2027-01-02 09:49 UTC. [4 screenshots](pr-2418-feat-avatar-add-full-quality-victorian-a/README.md)
 
-<a href="pr-2418-feat-avatar-add-full-quality-victorian-a/"><img src="pr-2418-feat-avatar-add-full-quality-victorian-a/va-f-angle.jpg" alt="va-f-angle.jpg"></a>
+<a href="pr-2418-feat-avatar-add-full-quality-victorian-a/"><img src="pr-2418-feat-avatar-add-full-quality-victorian-a/va-f-angle.jpg" width="320" alt="va-f-angle.jpg"></a>
 
 ## [#2357 feat(pottery): support a shelf of up to 8 pots](https://github.com/dpologdvinity/daydaze/pull/2357)
 

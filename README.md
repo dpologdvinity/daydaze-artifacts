@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 62 |
+| [2026-W53](shots/2026-W53/) | 63 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
@@ -20,6 +20,12 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 Merged 2027-01-02 11:44 UTC
 
 <a href="shots/2026-W53/pr-2590-feat-city-give-city-trust-a-circular-med/"><img src="shots/2026-W53/pr-2590-feat-city-give-city-trust-a-circular-med/city-trust-close.jpg" width="320" alt="city-trust-close.jpg"></a>
+
+### [#2581 fix(hair): preserve Miccall high bun and tail source sculpt](https://github.com/dpologdvinity/daydaze/pull/2581)
+
+Merged 2027-01-02 11:41 UTC
+
+<a href="shots/2026-W53/pr-2581-fix-hair-preserve-miccall-high-bun-and-t/"><img src="shots/2026-W53/pr-2581-fix-hair-preserve-miccall-high-bun-and-t/hb-f.jpg" width="320" alt="hb-f.jpg"></a>
 
 ### [#2417 feat(avatar): restore full-quality Continuum curls and curly bob](https://github.com/dpologdvinity/daydaze/pull/2417)
 
@@ -68,9 +74,3 @@ Merged 2027-01-02 07:06 UTC
 Merged 2027-01-02 06:58 UTC
 
 <a href="shots/2026-W53/pr-2335-feat-avatar-add-bow-braids-with-independ/"><img src="shots/2026-W53/pr-2335-feat-avatar-add-bow-braids-with-independ/bb-f-angle.jpg" width="320" alt="bb-f-angle.jpg"></a>
-
-### [#2330 feat(avatar): add full-quality Spiral Curls](https://github.com/dpologdvinity/daydaze/pull/2330)
-
-Merged 2027-01-02 06:34 UTC
-
-<a href="shots/2026-W53/pr-2330-feat-avatar-add-full-quality-spiral-curl/"><img src="shots/2026-W53/pr-2330-feat-avatar-add-full-quality-spiral-curl/sc-dye.jpg" width="320" alt="sc-dye.jpg"></a>

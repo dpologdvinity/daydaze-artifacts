@@ -6,7 +6,7 @@ Merged 2027-01-02 10:03 UTC as `dd6ea12`. [All weeks](../../../README.md)
 
 Issues: [#1126](https://github.com/dpologdvinity/daydaze/issues/1126), [#1136](https://github.com/dpologdvinity/daydaze/issues/1136)
 
-Previous: [#2418 feat(avatar): add full-quality Victorian Afro hairstyle](../../2026-W53/pr-2418-feat-avatar-add-full-quality-victorian-a/README.md) | Next: [#2590 feat(city): give City Trust a circular medallion facade accent](../../2026-W53/pr-2590-feat-city-give-city-trust-a-circular-med/README.md)
+Previous: [#2418 feat(avatar): add full-quality Victorian Afro hairstyle](../../2026-W53/pr-2418-feat-avatar-add-full-quality-victorian-a/README.md) | Next: [#2581 fix(hair): preserve Miccall high bun and tail source sculpt](../../2026-W53/pr-2581-fix-hair-preserve-miccall-high-bun-and-t/README.md)
 
 ## What this PR did
 

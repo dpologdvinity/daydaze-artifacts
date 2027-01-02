@@ -6,7 +6,7 @@ Merged 2027-01-02 11:44 UTC as `ea250db`. [All weeks](../../../README.md)
 
 Issues: [#1023](https://github.com/dpologdvinity/daydaze/issues/1023)
 
-Previous: [#2417 feat(avatar): restore full-quality Continuum curls and curly bob](../../2026-W53/pr-2417-feat-avatar-restore-full-quality-continu/README.md)
+Previous: [#2581 fix(hair): preserve Miccall high bun and tail source sculpt](../../2026-W53/pr-2581-fix-hair-preserve-miccall-high-bun-and-t/README.md)
 
 ## What this PR did
 
