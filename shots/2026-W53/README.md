@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2323 feat(avatar): add source-textured coily crop](https://github.com/dpologdvinity/daydaze/pull/2323)
+
+Merged 2027-01-02 00:27 UTC. [3 screenshots](pr-2323-feat-avatar-add-source-textured-coily-cr/README.md)
+
+<a href="pr-2323-feat-avatar-add-source-textured-coily-cr/"><img src="pr-2323-feat-avatar-add-source-textured-coily-cr/cc-dye.jpg" alt="cc-dye.jpg"></a>
+
 ## [#2320 fix(avatar): restore the final VP21 source hair fits](https://github.com/dpologdvinity/daydaze/pull/2320)
 
 Merged 2027-01-01 08:52 UTC. [8 screenshots](pr-2320-fix-avatar-restore-the-final-vp21-source/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-01 08:43 UTC. [2 screenshots](pr-2319-feat-avatar-add-tousled-flo
 
 Merged 2027-01-01 01:26 UTC. [1 screenshot](pr-2311-fix-street-furniture-stands-on-the-surfa/README.md)
 
-<a href="pr-2311-fix-street-furniture-stands-on-the-surfa/"><img src="pr-2311-fix-street-furniture-stands-on-the-surfa/room-city-at-28-5-10-5-yaw-2-36-quality-low-time-12-00.jpg" alt="room-city-at-28-5-10-5-yaw-2-36-quality-low-time-12-00.jpg"></a>
+<a href="pr-2311-fix-street-furniture-stands-on-the-surfa/"><img src="pr-2311-fix-street-furniture-stands-on-the-surfa/room-city-at-28-5-10-5-yaw-2-36-quality-low-time-12-00.jpg" width="320" alt="room-city-at-28-5-10-5-yaw-2-36-quality-low-time-12-00.jpg"></a>
 
 ## [#2310 chore(deps): upgrade three and @types/three to 0.188 and postprocessing to 6.39.7](https://github.com/dpologdvinity/daydaze/pull/2310)
 

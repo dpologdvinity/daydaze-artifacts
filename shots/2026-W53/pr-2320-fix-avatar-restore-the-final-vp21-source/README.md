@@ -6,7 +6,7 @@ Merged 2027-01-01 08:52 UTC as `7df60aa`. [All weeks](../../../README.md)
 
 Issues: [#1111](https://github.com/dpologdvinity/daydaze/issues/1111), [#1128](https://github.com/dpologdvinity/daydaze/issues/1128)
 
-Previous: [#2319 feat(avatar): add Tousled Flow hairstyle](../../2026-W53/pr-2319-feat-avatar-add-tousled-flow-hairstyle/README.md)
+Previous: [#2319 feat(avatar): add Tousled Flow hairstyle](../../2026-W53/pr-2319-feat-avatar-add-tousled-flow-hairstyle/README.md) | Next: [#2323 feat(avatar): add source-textured coily crop](../../2026-W53/pr-2323-feat-avatar-add-source-textured-coily-cr/README.md)
 
 ## What this PR did
 
