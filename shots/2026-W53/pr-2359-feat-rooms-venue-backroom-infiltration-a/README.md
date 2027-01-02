@@ -6,7 +6,7 @@ Merged 2027-01-02 07:39 UTC as `f6abbee`. [All weeks](../../../README.md)
 
 Issues: [#253](https://github.com/dpologdvinity/daydaze/issues/253)
 
-Previous: [#2348 feat(art): shiver clip from Cosindra idle-cold (#77)](../../2026-W53/pr-2348-feat-art-shiver-clip-from-cosindra-idle/README.md)
+Previous: [#2348 feat(art): shiver clip from Cosindra idle-cold (#77)](../../2026-W53/pr-2348-feat-art-shiver-clip-from-cosindra-idle/README.md) | Next: [#2360 feat(avatar): add realistic fabric surfaces and secondary cloth motion](../../2026-W53/pr-2360-feat-avatar-add-realistic-fabric-surface/README.md)
 
 ## What this PR did
 

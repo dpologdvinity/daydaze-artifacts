@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 57 |
+| [2026-W53](shots/2026-W53/) | 58 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2360 feat(avatar): add realistic fabric surfaces and secondary cloth motion](https://github.com/dpologdvinity/daydaze/pull/2360)
+
+Merged 2027-01-02 09:20 UTC
+
+<a href="shots/2026-W53/pr-2360-feat-avatar-add-realistic-fabric-surface/"><img src="shots/2026-W53/pr-2360-feat-avatar-add-realistic-fabric-surface/doll-fabric-dance.jpg" width="320" alt="doll-fabric-dance.jpg"></a>
 
 ### [#2359 feat(rooms): venue backroom infiltration and safe-cracking heists (#253)](https://github.com/dpologdvinity/daydaze/pull/2359)
 
@@ -68,9 +74,3 @@ Merged 2027-01-02 00:36 UTC
 Merged 2027-01-02 00:27 UTC
 
 <a href="shots/2026-W53/pr-2323-feat-avatar-add-source-textured-coily-cr/"><img src="shots/2026-W53/pr-2323-feat-avatar-add-source-textured-coily-cr/cc-dye.jpg" width="320" alt="cc-dye.jpg"></a>
-
-### [#2320 fix(avatar): restore the final VP21 source hair fits](https://github.com/dpologdvinity/daydaze/pull/2320)
-
-Merged 2027-01-01 08:52 UTC
-
-<a href="shots/2026-W53/pr-2320-fix-avatar-restore-the-final-vp21-source/"><img src="shots/2026-W53/pr-2320-fix-avatar-restore-the-final-vp21-source/bun-f-3q.jpg" width="320" alt="bun-f-3q.jpg"></a>

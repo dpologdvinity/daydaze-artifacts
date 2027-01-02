@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2360 feat(avatar): add realistic fabric surfaces and secondary cloth motion](https://github.com/dpologdvinity/daydaze/pull/2360)
+
+Merged 2027-01-02 09:20 UTC. [6 screenshots](pr-2360-feat-avatar-add-realistic-fabric-surface/README.md)
+
+<a href="pr-2360-feat-avatar-add-realistic-fabric-surface/"><img src="pr-2360-feat-avatar-add-realistic-fabric-surface/doll-fabric-dance.jpg" alt="doll-fabric-dance.jpg"></a>
+
 ## [#2359 feat(rooms): venue backroom infiltration and safe-cracking heists (#253)](https://github.com/dpologdvinity/daydaze/pull/2359)
 
 Merged 2027-01-02 07:39 UTC. [3 screenshots](pr-2359-feat-rooms-venue-backroom-infiltration-a/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 07:33 UTC. [2 screenshots](pr-2348-feat-art-shiver-clip-from-c
 
 Merged 2027-01-02 07:06 UTC. [2 screenshots](pr-2334-feat-avatar-bake-cosindra-standing-surre/README.md)
 
-<a href="pr-2334-feat-avatar-bake-cosindra-standing-surre/"><img src="pr-2334-feat-avatar-bake-cosindra-standing-surre/city-heist-bust.jpg" alt="city-heist-bust.jpg"></a>
+<a href="pr-2334-feat-avatar-bake-cosindra-standing-surre/"><img src="pr-2334-feat-avatar-bake-cosindra-standing-surre/city-heist-bust.jpg" width="320" alt="city-heist-bust.jpg"></a>
 
 ## [#2335 feat(avatar): add Bow Braids with independent bow color](https://github.com/dpologdvinity/daydaze/pull/2335)
 
