@@ -8,7 +8,7 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 63 |
+| [2026-W53](shots/2026-W53/) | 64 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
@@ -26,6 +26,12 @@ Merged 2027-01-02 11:44 UTC
 Merged 2027-01-02 11:41 UTC
 
 <a href="shots/2026-W53/pr-2581-fix-hair-preserve-miccall-high-bun-and-t/"><img src="shots/2026-W53/pr-2581-fix-hair-preserve-miccall-high-bun-and-t/hb-f.jpg" width="320" alt="hb-f.jpg"></a>
+
+### [#2425 feat(avatar): add source-textured Kinky Puff hairstyle](https://github.com/dpologdvinity/daydaze/pull/2425)
+
+Merged 2027-01-02 11:39 UTC
+
+<a href="shots/2026-W53/pr-2425-feat-avatar-add-source-textured-kinky-pu/"><img src="shots/2026-W53/pr-2425-feat-avatar-add-source-textured-kinky-pu/kp-f-angle.jpg" width="320" alt="kp-f-angle.jpg"></a>
 
 ### [#2417 feat(avatar): restore full-quality Continuum curls and curly bob](https://github.com/dpologdvinity/daydaze/pull/2417)
 
@@ -68,9 +74,3 @@ Merged 2027-01-02 07:33 UTC
 Merged 2027-01-02 07:06 UTC
 
 <a href="shots/2026-W53/pr-2334-feat-avatar-bake-cosindra-standing-surre/"><img src="shots/2026-W53/pr-2334-feat-avatar-bake-cosindra-standing-surre/city-heist-bust.jpg" width="320" alt="city-heist-bust.jpg"></a>
-
-### [#2335 feat(avatar): add Bow Braids with independent bow color](https://github.com/dpologdvinity/daydaze/pull/2335)
-
-Merged 2027-01-02 06:58 UTC
-
-<a href="shots/2026-W53/pr-2335-feat-avatar-add-bow-braids-with-independ/"><img src="shots/2026-W53/pr-2335-feat-avatar-add-bow-braids-with-independ/bb-f-angle.jpg" width="320" alt="bb-f-angle.jpg"></a>

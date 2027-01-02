@@ -6,7 +6,7 @@ Merged 2027-01-02 11:41 UTC as `5f0f0da`. [All weeks](../../../README.md)
 
 Issues: [#1109](https://github.com/dpologdvinity/daydaze/issues/1109), [#1126](https://github.com/dpologdvinity/daydaze/issues/1126), [#1127](https://github.com/dpologdvinity/daydaze/issues/1127)
 
-Previous: [#2417 feat(avatar): restore full-quality Continuum curls and curly bob](../../2026-W53/pr-2417-feat-avatar-restore-full-quality-continu/README.md) | Next: [#2590 feat(city): give City Trust a circular medallion facade accent](../../2026-W53/pr-2590-feat-city-give-city-trust-a-circular-med/README.md)
+Previous: [#2425 feat(avatar): add source-textured Kinky Puff hairstyle](../../2026-W53/pr-2425-feat-avatar-add-source-textured-kinky-pu/README.md) | Next: [#2590 feat(city): give City Trust a circular medallion facade accent](../../2026-W53/pr-2590-feat-city-give-city-trust-a-circular-med/README.md)
 
 ## What this PR did
 

@@ -1,0 +1,3 @@
+Adds MotionStudioArts' CC-BY 4.0 Brown Kink Hairs 08 as Kinky Puff on both body types. Both close-range models retain all 181,544 authored triangles (180,302 hair plus 1,242 scalp), original source maps and authored normals. The original source package is archived on `original-assets`. The 1024 px twins preserve geometry for texture detail selection; both 2,774-triangle crowd variants preserve the original scalp and use simplified curl geometry to meet the distant-render budget. The distant silhouette is visibly simpler than the full-detail close-up.
+
+Refs [#1147](https://github.com/dpologdvinity/daydaze/issues/1147)

@@ -14,11 +14,17 @@ Merged 2027-01-02 11:41 UTC. [4 screenshots](pr-2581-fix-hair-preserve-miccall-h
 
 <a href="pr-2581-fix-hair-preserve-miccall-high-bun-and-t/"><img src="pr-2581-fix-hair-preserve-miccall-high-bun-and-t/hb-f.jpg" alt="hb-f.jpg"></a>
 
+## [#2425 feat(avatar): add source-textured Kinky Puff hairstyle](https://github.com/dpologdvinity/daydaze/pull/2425)
+
+Merged 2027-01-02 11:39 UTC. [4 screenshots](pr-2425-feat-avatar-add-source-textured-kinky-pu/README.md)
+
+<a href="pr-2425-feat-avatar-add-source-textured-kinky-pu/"><img src="pr-2425-feat-avatar-add-source-textured-kinky-pu/kp-f-angle.jpg" alt="kp-f-angle.jpg"></a>
+
 ## [#2417 feat(avatar): restore full-quality Continuum curls and curly bob](https://github.com/dpologdvinity/daydaze/pull/2417)
 
 Merged 2027-01-02 10:03 UTC. [4 screenshots](pr-2417-feat-avatar-restore-full-quality-continu/README.md)
 
-<a href="pr-2417-feat-avatar-restore-full-quality-continu/"><img src="pr-2417-feat-avatar-restore-full-quality-continu/cb-far.jpg" alt="cb-far.jpg"></a>
+<a href="pr-2417-feat-avatar-restore-full-quality-continu/"><img src="pr-2417-feat-avatar-restore-full-quality-continu/cb-far.jpg" width="320" alt="cb-far.jpg"></a>
 
 ## [#2418 feat(avatar): add full-quality Victorian Afro hairstyle](https://github.com/dpologdvinity/daydaze/pull/2418)
 
