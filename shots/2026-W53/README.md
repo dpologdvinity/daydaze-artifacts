@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2418 feat(avatar): add full-quality Victorian Afro hairstyle](https://github.com/dpologdvinity/daydaze/pull/2418)
+
+Merged 2027-01-02 09:49 UTC. [4 screenshots](pr-2418-feat-avatar-add-full-quality-victorian-a/README.md)
+
+<a href="pr-2418-feat-avatar-add-full-quality-victorian-a/"><img src="pr-2418-feat-avatar-add-full-quality-victorian-a/va-f-angle.jpg" alt="va-f-angle.jpg"></a>
+
 ## [#2357 feat(pottery): support a shelf of up to 8 pots](https://github.com/dpologdvinity/daydaze/pull/2357)
 
 Merged 2027-01-02 09:20 UTC. [1 screenshot](pr-2357-feat-pottery-support-a-shelf-of-up-to-8/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 09:20 UTC. [6 screenshots](pr-2360-feat-avatar-add-realistic-f
 
 Merged 2027-01-02 07:39 UTC. [3 screenshots](pr-2359-feat-rooms-venue-backroom-infiltration-a/README.md)
 
-<a href="pr-2359-feat-rooms-venue-backroom-infiltration-a/"><img src="pr-2359-feat-rooms-venue-backroom-infiltration-a/room-arcade-bar.jpg" alt="room-arcade-bar.jpg"></a>
+<a href="pr-2359-feat-rooms-venue-backroom-infiltration-a/"><img src="pr-2359-feat-rooms-venue-backroom-infiltration-a/room-arcade-bar.jpg" width="320" alt="room-arcade-bar.jpg"></a>
 
 ## [#2348 feat(art): shiver clip from Cosindra idle-cold (#77)](https://github.com/dpologdvinity/daydaze/pull/2348)
 

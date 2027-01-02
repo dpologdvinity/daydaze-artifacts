@@ -1,0 +1,3 @@
+Fit tijerin_art's CC-BY Victorian Afro on both doll bodies, preserving all 78,836 source hair triangles, authored corner normals and the original untextured material. The reference mannequin head is fit-only. Removed the generated near scalp overlay and stopped projecting buried source roots onto the forehead, so the authored ringlets remain visible. The separately simplified crowd models have 2,127 source triangles plus 680 root-coverage triangles each (2,807 total).
+
+The original download and license are preserved on original-assets and match the archive checksums. Includes a chooser tile and both accessory anchor sets.

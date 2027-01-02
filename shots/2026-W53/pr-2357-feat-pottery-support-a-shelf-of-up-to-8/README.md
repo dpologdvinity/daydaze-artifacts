@@ -6,7 +6,7 @@ Merged 2027-01-02 09:20 UTC as `8035203`. [All weeks](../../../README.md)
 
 Issues: [#215](https://github.com/dpologdvinity/daydaze/issues/215), [#889](https://github.com/dpologdvinity/daydaze/issues/889)
 
-Previous: [#2360 feat(avatar): add realistic fabric surfaces and secondary cloth motion](../../2026-W53/pr-2360-feat-avatar-add-realistic-fabric-surface/README.md)
+Previous: [#2360 feat(avatar): add realistic fabric surfaces and secondary cloth motion](../../2026-W53/pr-2360-feat-avatar-add-realistic-fabric-surface/README.md) | Next: [#2418 feat(avatar): add full-quality Victorian Afro hairstyle](../../2026-W53/pr-2418-feat-avatar-add-full-quality-victorian-a/README.md)
 
 ## What this PR did
 

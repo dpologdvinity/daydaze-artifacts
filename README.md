@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 59 |
+| [2026-W53](shots/2026-W53/) | 60 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2418 feat(avatar): add full-quality Victorian Afro hairstyle](https://github.com/dpologdvinity/daydaze/pull/2418)
+
+Merged 2027-01-02 09:49 UTC
+
+<a href="shots/2026-W53/pr-2418-feat-avatar-add-full-quality-victorian-a/"><img src="shots/2026-W53/pr-2418-feat-avatar-add-full-quality-victorian-a/va-f-angle.jpg" width="320" alt="va-f-angle.jpg"></a>
 
 ### [#2357 feat(pottery): support a shelf of up to 8 pots](https://github.com/dpologdvinity/daydaze/pull/2357)
 
@@ -68,9 +74,3 @@ Merged 2027-01-02 00:57 UTC
 Merged 2027-01-02 00:50 UTC
 
 <a href="shots/2026-W53/pr-2325-feat-avatar-add-the-vp08-braided-mohawk/"><img src="shots/2026-W53/pr-2325-feat-avatar-add-the-vp08-braided-mohawk/bm-far.jpg" width="320" alt="bm-far.jpg"></a>
-
-### [#2324 feat(avatar): add source-textured Choppy Layers](https://github.com/dpologdvinity/daydaze/pull/2324)
-
-Merged 2027-01-02 00:36 UTC
-
-<a href="shots/2026-W53/pr-2324-feat-avatar-add-source-textured-choppy-l/"><img src="shots/2026-W53/pr-2324-feat-avatar-add-source-textured-choppy-l/cl-f-3q.jpg" width="320" alt="cl-f-3q.jpg"></a>
