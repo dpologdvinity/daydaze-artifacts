@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2325 feat(avatar): add the VP08 braided mohawk](https://github.com/dpologdvinity/daydaze/pull/2325)
+
+Merged 2027-01-02 00:50 UTC. [3 screenshots](pr-2325-feat-avatar-add-the-vp08-braided-mohawk/README.md)
+
+<a href="pr-2325-feat-avatar-add-the-vp08-braided-mohawk/"><img src="pr-2325-feat-avatar-add-the-vp08-braided-mohawk/bm-far.jpg" alt="bm-far.jpg"></a>
+
 ## [#2324 feat(avatar): add source-textured Choppy Layers](https://github.com/dpologdvinity/daydaze/pull/2324)
 
 Merged 2027-01-02 00:36 UTC. [4 screenshots](pr-2324-feat-avatar-add-source-textured-choppy-l/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 00:27 UTC. [3 screenshots](pr-2323-feat-avatar-add-source-text
 
 Merged 2027-01-01 08:52 UTC. [8 screenshots](pr-2320-fix-avatar-restore-the-final-vp21-source/README.md)
 
-<a href="pr-2320-fix-avatar-restore-the-final-vp21-source/"><img src="pr-2320-fix-avatar-restore-the-final-vp21-source/bun-f-3q.jpg" alt="bun-f-3q.jpg"></a>
+<a href="pr-2320-fix-avatar-restore-the-final-vp21-source/"><img src="pr-2320-fix-avatar-restore-the-final-vp21-source/bun-f-3q.jpg" width="320" alt="bun-f-3q.jpg"></a>
 
 ## [#2319 feat(avatar): add Tousled Flow hairstyle](https://github.com/dpologdvinity/daydaze/pull/2319)
 

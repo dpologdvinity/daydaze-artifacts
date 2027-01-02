@@ -1,0 +1,3 @@
+Add Vincent Page's Braided Mohawk on both bodies. The close-up fits keep all 11,016 authored triangles and the original opaque, dyeable material, including the source's neutral color. The archive has no texture maps. The shaved sides match the source, and no generated scalp cap covers them.
+
+Both crowd fits have 2,203 triangles. Added a closet tile and hat and accessory anchors. The unmodified source and CC-BY 4.0 license match their SHA-256 checksums on `original-assets`. Curly Taper's crowd fit needs a separate pass to preserve its nape.

@@ -6,7 +6,7 @@ Merged 2027-01-02 00:36 UTC as `c02c765`. [All weeks](../../../README.md)
 
 Issues: [#1143](https://github.com/dpologdvinity/daydaze/issues/1143)
 
-Previous: [#2323 feat(avatar): add source-textured coily crop](../../2026-W53/pr-2323-feat-avatar-add-source-textured-coily-cr/README.md)
+Previous: [#2323 feat(avatar): add source-textured coily crop](../../2026-W53/pr-2323-feat-avatar-add-source-textured-coily-cr/README.md) | Next: [#2325 feat(avatar): add the VP08 braided mohawk](../../2026-W53/pr-2325-feat-avatar-add-the-vp08-braided-mohawk/README.md)
 
 ## What this PR did
 
