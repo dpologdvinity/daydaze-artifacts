@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 54 |
+| [2026-W53](shots/2026-W53/) | 55 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2334 feat(avatar): bake Cosindra standing surrender mocap for hands-up](https://github.com/dpologdvinity/daydaze/pull/2334)
+
+Merged 2027-01-02 07:06 UTC
+
+<a href="shots/2026-W53/pr-2334-feat-avatar-bake-cosindra-standing-surre/"><img src="shots/2026-W53/pr-2334-feat-avatar-bake-cosindra-standing-surre/city-heist-bust.jpg" width="320" alt="city-heist-bust.jpg"></a>
 
 ### [#2335 feat(avatar): add Bow Braids with independent bow color](https://github.com/dpologdvinity/daydaze/pull/2335)
 
@@ -68,9 +74,3 @@ Merged 2027-01-01 08:43 UTC
 Merged 2027-01-01 01:26 UTC
 
 <a href="shots/2026-W53/pr-2311-fix-street-furniture-stands-on-the-surfa/"><img src="shots/2026-W53/pr-2311-fix-street-furniture-stands-on-the-surfa/room-city-at-28-5-10-5-yaw-2-36-quality-low-time-12-00.jpg" width="320" alt="room-city-at-28-5-10-5-yaw-2-36-quality-low-time-12-00.jpg"></a>
-
-### [#2310 chore(deps): upgrade three and @types/three to 0.188 and postprocessing to 6.39.7](https://github.com/dpologdvinity/daydaze/pull/2310)
-
-Merged 2027-01-01 01:18 UTC
-
-<a href="shots/2026-W53/pr-2310-chore-deps-upgrade-three-and-types-three/"><img src="shots/2026-W53/pr-2310-chore-deps-upgrade-three-and-types-three/room-city-at-10-5-time-22-00.jpg" width="320" alt="room-city-at-10-5-time-22-00.jpg"></a>

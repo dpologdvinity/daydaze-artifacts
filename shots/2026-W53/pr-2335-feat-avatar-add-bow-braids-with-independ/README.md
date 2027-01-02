@@ -6,7 +6,7 @@ Merged 2027-01-02 06:58 UTC as `608a1ea`. [All weeks](../../../README.md)
 
 Issues: [#1126](https://github.com/dpologdvinity/daydaze/issues/1126), [#1129](https://github.com/dpologdvinity/daydaze/issues/1129)
 
-Previous: [#2330 feat(avatar): add full-quality Spiral Curls](../../2026-W53/pr-2330-feat-avatar-add-full-quality-spiral-curl/README.md)
+Previous: [#2330 feat(avatar): add full-quality Spiral Curls](../../2026-W53/pr-2330-feat-avatar-add-full-quality-spiral-curl/README.md) | Next: [#2334 feat(avatar): bake Cosindra standing surrender mocap for hands-up](../../2026-W53/pr-2334-feat-avatar-bake-cosindra-standing-surre/README.md)
 
 ## What this PR did
 

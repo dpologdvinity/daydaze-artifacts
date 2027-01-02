@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2334 feat(avatar): bake Cosindra standing surrender mocap for hands-up](https://github.com/dpologdvinity/daydaze/pull/2334)
+
+Merged 2027-01-02 07:06 UTC. [2 screenshots](pr-2334-feat-avatar-bake-cosindra-standing-surre/README.md)
+
+<a href="pr-2334-feat-avatar-bake-cosindra-standing-surre/"><img src="pr-2334-feat-avatar-bake-cosindra-standing-surre/city-heist-bust.jpg" alt="city-heist-bust.jpg"></a>
+
 ## [#2335 feat(avatar): add Bow Braids with independent bow color](https://github.com/dpologdvinity/daydaze/pull/2335)
 
 Merged 2027-01-02 06:58 UTC. [4 screenshots](pr-2335-feat-avatar-add-bow-braids-with-independ/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 06:34 UTC. [3 screenshots](pr-2330-feat-avatar-add-full-qualit
 
 Merged 2027-01-02 00:57 UTC. [3 screenshots](pr-2326-feat-avatar-add-the-vp08-curly-taper/README.md)
 
-<a href="pr-2326-feat-avatar-add-the-vp08-curly-taper/"><img src="pr-2326-feat-avatar-add-the-vp08-curly-taper/ct-far.jpg" alt="ct-far.jpg"></a>
+<a href="pr-2326-feat-avatar-add-the-vp08-curly-taper/"><img src="pr-2326-feat-avatar-add-the-vp08-curly-taper/ct-far.jpg" width="320" alt="ct-far.jpg"></a>
 
 ## [#2325 feat(avatar): add the VP08 braided mohawk](https://github.com/dpologdvinity/daydaze/pull/2325)
 
