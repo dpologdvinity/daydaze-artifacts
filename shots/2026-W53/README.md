@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2417 feat(avatar): restore full-quality Continuum curls and curly bob](https://github.com/dpologdvinity/daydaze/pull/2417)
+
+Merged 2027-01-02 10:03 UTC. [4 screenshots](pr-2417-feat-avatar-restore-full-quality-continu/README.md)
+
+<a href="pr-2417-feat-avatar-restore-full-quality-continu/"><img src="pr-2417-feat-avatar-restore-full-quality-continu/cb-far.jpg" alt="cb-far.jpg"></a>
+
 ## [#2418 feat(avatar): add full-quality Victorian Afro hairstyle](https://github.com/dpologdvinity/daydaze/pull/2418)
 
 Merged 2027-01-02 09:49 UTC. [4 screenshots](pr-2418-feat-avatar-add-full-quality-victorian-a/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 09:20 UTC. [1 screenshot](pr-2357-feat-pottery-support-a-shelf
 
 Merged 2027-01-02 09:20 UTC. [6 screenshots](pr-2360-feat-avatar-add-realistic-fabric-surface/README.md)
 
-<a href="pr-2360-feat-avatar-add-realistic-fabric-surface/"><img src="pr-2360-feat-avatar-add-realistic-fabric-surface/doll-fabric-dance.jpg" alt="doll-fabric-dance.jpg"></a>
+<a href="pr-2360-feat-avatar-add-realistic-fabric-surface/"><img src="pr-2360-feat-avatar-add-realistic-fabric-surface/doll-fabric-dance.jpg" width="320" alt="doll-fabric-dance.jpg"></a>
 
 ## [#2359 feat(rooms): venue backroom infiltration and safe-cracking heists (#253)](https://github.com/dpologdvinity/daydaze/pull/2359)
 

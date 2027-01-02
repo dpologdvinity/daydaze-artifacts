@@ -6,7 +6,7 @@ Merged 2027-01-02 09:49 UTC as `3763934`. [All weeks](../../../README.md)
 
 Issues: [#1126](https://github.com/dpologdvinity/daydaze/issues/1126), [#1129](https://github.com/dpologdvinity/daydaze/issues/1129)
 
-Previous: [#2357 feat(pottery): support a shelf of up to 8 pots](../../2026-W53/pr-2357-feat-pottery-support-a-shelf-of-up-to-8/README.md)
+Previous: [#2357 feat(pottery): support a shelf of up to 8 pots](../../2026-W53/pr-2357-feat-pottery-support-a-shelf-of-up-to-8/README.md) | Next: [#2417 feat(avatar): restore full-quality Continuum curls and curly bob](../../2026-W53/pr-2417-feat-avatar-restore-full-quality-continu/README.md)
 
 ## What this PR did
 

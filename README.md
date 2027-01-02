@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 60 |
+| [2026-W53](shots/2026-W53/) | 61 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2417 feat(avatar): restore full-quality Continuum curls and curly bob](https://github.com/dpologdvinity/daydaze/pull/2417)
+
+Merged 2027-01-02 10:03 UTC
+
+<a href="shots/2026-W53/pr-2417-feat-avatar-restore-full-quality-continu/"><img src="shots/2026-W53/pr-2417-feat-avatar-restore-full-quality-continu/cb-far.jpg" width="320" alt="cb-far.jpg"></a>
 
 ### [#2418 feat(avatar): add full-quality Victorian Afro hairstyle](https://github.com/dpologdvinity/daydaze/pull/2418)
 
@@ -68,9 +74,3 @@ Merged 2027-01-02 06:34 UTC
 Merged 2027-01-02 00:57 UTC
 
 <a href="shots/2026-W53/pr-2326-feat-avatar-add-the-vp08-curly-taper/"><img src="shots/2026-W53/pr-2326-feat-avatar-add-the-vp08-curly-taper/ct-far.jpg" width="320" alt="ct-far.jpg"></a>
-
-### [#2325 feat(avatar): add the VP08 braided mohawk](https://github.com/dpologdvinity/daydaze/pull/2325)
-
-Merged 2027-01-02 00:50 UTC
-
-<a href="shots/2026-W53/pr-2325-feat-avatar-add-the-vp08-braided-mohawk/"><img src="shots/2026-W53/pr-2325-feat-avatar-add-the-vp08-braided-mohawk/bm-far.jpg" width="320" alt="bm-far.jpg"></a>
