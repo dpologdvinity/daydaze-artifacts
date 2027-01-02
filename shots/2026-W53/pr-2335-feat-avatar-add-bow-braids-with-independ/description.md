@@ -1,0 +1,3 @@
+Add teacherap123's Braids with Bows on both bodies. Each close-up fit keeps all 7,678 hair triangles, the separate 196-triangle bow mesh and the original hair normal map byte for byte. The source ships without a diffuse texture. The hair and bows can be dyed independently. Older looks keep the original bow color until a new color is saved.
+
+Includes 2,516- and 2,517-triangle crowd meshes, a chooser tile, accessory anchors and the CC-BY 4.0 attribution. The unmodified download and its license match the archive checksums on `original-assets`.

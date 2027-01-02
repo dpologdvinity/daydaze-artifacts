@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2335 feat(avatar): add Bow Braids with independent bow color](https://github.com/dpologdvinity/daydaze/pull/2335)
+
+Merged 2027-01-02 06:58 UTC. [4 screenshots](pr-2335-feat-avatar-add-bow-braids-with-independ/README.md)
+
+<a href="pr-2335-feat-avatar-add-bow-braids-with-independ/"><img src="pr-2335-feat-avatar-add-bow-braids-with-independ/bb-f-angle.jpg" alt="bb-f-angle.jpg"></a>
+
 ## [#2330 feat(avatar): add full-quality Spiral Curls](https://github.com/dpologdvinity/daydaze/pull/2330)
 
 Merged 2027-01-02 06:34 UTC. [3 screenshots](pr-2330-feat-avatar-add-full-quality-spiral-curl/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 00:57 UTC. [3 screenshots](pr-2326-feat-avatar-add-the-vp08-cu
 
 Merged 2027-01-02 00:50 UTC. [3 screenshots](pr-2325-feat-avatar-add-the-vp08-braided-mohawk/README.md)
 
-<a href="pr-2325-feat-avatar-add-the-vp08-braided-mohawk/"><img src="pr-2325-feat-avatar-add-the-vp08-braided-mohawk/bm-far.jpg" alt="bm-far.jpg"></a>
+<a href="pr-2325-feat-avatar-add-the-vp08-braided-mohawk/"><img src="pr-2325-feat-avatar-add-the-vp08-braided-mohawk/bm-far.jpg" width="320" alt="bm-far.jpg"></a>
 
 ## [#2324 feat(avatar): add source-textured Choppy Layers](https://github.com/dpologdvinity/daydaze/pull/2324)
 

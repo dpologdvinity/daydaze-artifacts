@@ -6,7 +6,7 @@ Merged 2027-01-02 06:34 UTC as `6ef5a0b`. [All weeks](../../../README.md)
 
 Issues: [#1126](https://github.com/dpologdvinity/daydaze/issues/1126), [#1144](https://github.com/dpologdvinity/daydaze/issues/1144)
 
-Previous: [#2326 feat(avatar): add the VP08 curly taper](../../2026-W53/pr-2326-feat-avatar-add-the-vp08-curly-taper/README.md)
+Previous: [#2326 feat(avatar): add the VP08 curly taper](../../2026-W53/pr-2326-feat-avatar-add-the-vp08-curly-taper/README.md) | Next: [#2335 feat(avatar): add Bow Braids with independent bow color](../../2026-W53/pr-2335-feat-avatar-add-bow-braids-with-independ/README.md)
 
 ## What this PR did
 

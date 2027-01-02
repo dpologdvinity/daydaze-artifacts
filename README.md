@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 53 |
+| [2026-W53](shots/2026-W53/) | 54 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2335 feat(avatar): add Bow Braids with independent bow color](https://github.com/dpologdvinity/daydaze/pull/2335)
+
+Merged 2027-01-02 06:58 UTC
+
+<a href="shots/2026-W53/pr-2335-feat-avatar-add-bow-braids-with-independ/"><img src="shots/2026-W53/pr-2335-feat-avatar-add-bow-braids-with-independ/bb-f-angle.jpg" width="320" alt="bb-f-angle.jpg"></a>
 
 ### [#2330 feat(avatar): add full-quality Spiral Curls](https://github.com/dpologdvinity/daydaze/pull/2330)
 
@@ -68,9 +74,3 @@ Merged 2027-01-01 01:26 UTC
 Merged 2027-01-01 01:18 UTC
 
 <a href="shots/2026-W53/pr-2310-chore-deps-upgrade-three-and-types-three/"><img src="shots/2026-W53/pr-2310-chore-deps-upgrade-three-and-types-three/room-city-at-10-5-time-22-00.jpg" width="320" alt="room-city-at-10-5-time-22-00.jpg"></a>
-
-### [#2304 feat(avatar): add source-faithful braided pigtails](https://github.com/dpologdvinity/daydaze/pull/2304)
-
-Merged 2027-01-01 00:53 UTC
-
-<a href="shots/2026-W53/pr-2304-feat-avatar-add-source-faithful-braided/"><img src="shots/2026-W53/pr-2304-feat-avatar-add-source-faithful-braided/pt-angle.jpg" width="320" alt="pt-angle.jpg"></a>
