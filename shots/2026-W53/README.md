@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2357 feat(pottery): support a shelf of up to 8 pots](https://github.com/dpologdvinity/daydaze/pull/2357)
+
+Merged 2027-01-02 09:20 UTC. [1 screenshot](pr-2357-feat-pottery-support-a-shelf-of-up-to-8/README.md)
+
+<a href="pr-2357-feat-pottery-support-a-shelf-of-up-to-8/"><img src="pr-2357-feat-pottery-support-a-shelf-of-up-to-8/apartment.jpg" alt="apartment.jpg"></a>
+
 ## [#2360 feat(avatar): add realistic fabric surfaces and secondary cloth motion](https://github.com/dpologdvinity/daydaze/pull/2360)
 
 Merged 2027-01-02 09:20 UTC. [6 screenshots](pr-2360-feat-avatar-add-realistic-fabric-surface/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 07:39 UTC. [3 screenshots](pr-2359-feat-rooms-venue-backroom-i
 
 Merged 2027-01-02 07:33 UTC. [2 screenshots](pr-2348-feat-art-shiver-clip-from-cosindra-idle/README.md)
 
-<a href="pr-2348-feat-art-shiver-clip-from-cosindra-idle/"><img src="pr-2348-feat-art-shiver-clip-from-cosindra-idle/doll-shiver-men.jpg" alt="doll-shiver-men.jpg"></a>
+<a href="pr-2348-feat-art-shiver-clip-from-cosindra-idle/"><img src="pr-2348-feat-art-shiver-clip-from-cosindra-idle/doll-shiver-men.jpg" width="320" alt="doll-shiver-men.jpg"></a>
 
 ## [#2334 feat(avatar): bake Cosindra standing surrender mocap for hands-up](https://github.com/dpologdvinity/daydaze/pull/2334)
 

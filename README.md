@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 58 |
+| [2026-W53](shots/2026-W53/) | 59 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2357 feat(pottery): support a shelf of up to 8 pots](https://github.com/dpologdvinity/daydaze/pull/2357)
+
+Merged 2027-01-02 09:20 UTC
+
+<a href="shots/2026-W53/pr-2357-feat-pottery-support-a-shelf-of-up-to-8/"><img src="shots/2026-W53/pr-2357-feat-pottery-support-a-shelf-of-up-to-8/apartment.jpg" width="320" alt="apartment.jpg"></a>
 
 ### [#2360 feat(avatar): add realistic fabric surfaces and secondary cloth motion](https://github.com/dpologdvinity/daydaze/pull/2360)
 
@@ -68,9 +74,3 @@ Merged 2027-01-02 00:50 UTC
 Merged 2027-01-02 00:36 UTC
 
 <a href="shots/2026-W53/pr-2324-feat-avatar-add-source-textured-choppy-l/"><img src="shots/2026-W53/pr-2324-feat-avatar-add-source-textured-choppy-l/cl-f-3q.jpg" width="320" alt="cl-f-3q.jpg"></a>
-
-### [#2323 feat(avatar): add source-textured coily crop](https://github.com/dpologdvinity/daydaze/pull/2323)
-
-Merged 2027-01-02 00:27 UTC
-
-<a href="shots/2026-W53/pr-2323-feat-avatar-add-source-textured-coily-cr/"><img src="shots/2026-W53/pr-2323-feat-avatar-add-source-textured-coily-cr/cc-dye.jpg" width="320" alt="cc-dye.jpg"></a>

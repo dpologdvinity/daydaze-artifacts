@@ -6,7 +6,7 @@ Merged 2027-01-02 09:20 UTC as `6cc4762`. [All weeks](../../../README.md)
 
 Issues: [#240](https://github.com/dpologdvinity/daydaze/issues/240)
 
-Previous: [#2359 feat(rooms): venue backroom infiltration and safe-cracking heists (#253)](../../2026-W53/pr-2359-feat-rooms-venue-backroom-infiltration-a/README.md)
+Previous: [#2359 feat(rooms): venue backroom infiltration and safe-cracking heists (#253)](../../2026-W53/pr-2359-feat-rooms-venue-backroom-infiltration-a/README.md) | Next: [#2357 feat(pottery): support a shelf of up to 8 pots](../../2026-W53/pr-2357-feat-pottery-support-a-shelf-of-up-to-8/README.md)
 
 ## What this PR did
 
