@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2613 feat(city): add physical secret clue chain and journal](https://github.com/dpologdvinity/daydaze/pull/2613)
+
+Merged 2027-01-02 12:57 UTC. [2 screenshots](pr-2613-feat-city-add-physical-secret-clue-chain/README.md)
+
+<a href="pr-2613-feat-city-add-physical-secret-clue-chain/"><img src="pr-2613-feat-city-add-physical-secret-clue-chain/room-city-at-264-4-16.jpg" alt="room-city-at-264-4-16.jpg"></a>
+
 ## [#2580 feat(events): annual festival registry, clock, calendar and previews](https://github.com/dpologdvinity/daydaze/pull/2580)
 
 Merged 2027-01-02 11:54 UTC. [2 screenshots](pr-2580-feat-events-annual-festival-registry-clo/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 11:44 UTC. [2 screenshots](pr-2590-feat-city-give-city-trust-a
 
 Merged 2027-01-02 11:41 UTC. [4 screenshots](pr-2581-fix-hair-preserve-miccall-high-bun-and-t/README.md)
 
-<a href="pr-2581-fix-hair-preserve-miccall-high-bun-and-t/"><img src="pr-2581-fix-hair-preserve-miccall-high-bun-and-t/hb-f.jpg" alt="hb-f.jpg"></a>
+<a href="pr-2581-fix-hair-preserve-miccall-high-bun-and-t/"><img src="pr-2581-fix-hair-preserve-miccall-high-bun-and-t/hb-f.jpg" width="320" alt="hb-f.jpg"></a>
 
 ## [#2425 feat(avatar): add source-textured Kinky Puff hairstyle](https://github.com/dpologdvinity/daydaze/pull/2425)
 

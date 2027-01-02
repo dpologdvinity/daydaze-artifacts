@@ -8,12 +8,18 @@ every CI run is also kept as a [release](https://github.com/dpologdvinity/daydaz
 
 | Week | PRs |
 | --- | --- |
-| [2026-W53](shots/2026-W53/) | 65 |
+| [2026-W53](shots/2026-W53/) | 66 |
 | [2026-W52](shots/2026-W52/) | 135 |
 | [2026-W51](shots/2026-W51/) | 27 |
 | [2026-W50](shots/2026-W50/) | 1 |
 
 ## Latest 10 PRs
+
+### [#2613 feat(city): add physical secret clue chain and journal](https://github.com/dpologdvinity/daydaze/pull/2613)
+
+Merged 2027-01-02 12:57 UTC
+
+<a href="shots/2026-W53/pr-2613-feat-city-add-physical-secret-clue-chain/"><img src="shots/2026-W53/pr-2613-feat-city-add-physical-secret-clue-chain/room-city-at-264-4-16.jpg" width="320" alt="room-city-at-264-4-16.jpg"></a>
 
 ### [#2580 feat(events): annual festival registry, clock, calendar and previews](https://github.com/dpologdvinity/daydaze/pull/2580)
 
@@ -68,9 +74,3 @@ Merged 2027-01-02 09:20 UTC
 Merged 2027-01-02 07:39 UTC
 
 <a href="shots/2026-W53/pr-2359-feat-rooms-venue-backroom-infiltration-a/"><img src="shots/2026-W53/pr-2359-feat-rooms-venue-backroom-infiltration-a/room-arcade-bar.jpg" width="320" alt="room-arcade-bar.jpg"></a>
-
-### [#2348 feat(art): shiver clip from Cosindra idle-cold (#77)](https://github.com/dpologdvinity/daydaze/pull/2348)
-
-Merged 2027-01-02 07:33 UTC
-
-<a href="shots/2026-W53/pr-2348-feat-art-shiver-clip-from-cosindra-idle/"><img src="shots/2026-W53/pr-2348-feat-art-shiver-clip-from-cosindra-idle/doll-shiver-men.jpg" width="320" alt="doll-shiver-men.jpg"></a>

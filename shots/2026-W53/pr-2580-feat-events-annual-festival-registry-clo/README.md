@@ -6,7 +6,7 @@ Merged 2027-01-02 11:54 UTC as `5f0bbab`. [All weeks](../../../README.md)
 
 Issues: [#2370](https://github.com/dpologdvinity/daydaze/issues/2370)
 
-Previous: [#2590 feat(city): give City Trust a circular medallion facade accent](../../2026-W53/pr-2590-feat-city-give-city-trust-a-circular-med/README.md)
+Previous: [#2590 feat(city): give City Trust a circular medallion facade accent](../../2026-W53/pr-2590-feat-city-give-city-trust-a-circular-med/README.md) | Next: [#2613 feat(city): add physical secret clue chain and journal](../../2026-W53/pr-2613-feat-city-add-physical-secret-clue-chain/README.md)
 
 ## What this PR did
 
