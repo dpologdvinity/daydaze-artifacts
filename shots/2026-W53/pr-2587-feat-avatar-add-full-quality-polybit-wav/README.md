@@ -6,7 +6,7 @@ Merged 2027-01-02 15:37 UTC as `fabaad7`. [All weeks](../../../README.md)
 
 Issues: [#1126](https://github.com/dpologdvinity/daydaze/issues/1126), [#1145](https://github.com/dpologdvinity/daydaze/issues/1145)
 
-Previous: [#2367 feat(avatar): expand swim and lounge wardrobe and improve posed fits](../../2026-W53/pr-2367-feat-avatar-expand-swim-and-lounge-wardr/README.md)
+Previous: [#2586 fix(hair): restore Wavy Fringe original sculpt and texture](../../2026-W53/pr-2586-fix-hair-restore-wavy-fringe-original-sc/README.md)
 
 ## What this PR did
 

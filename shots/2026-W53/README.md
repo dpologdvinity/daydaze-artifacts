@@ -8,6 +8,12 @@ Merged 2027-01-02 15:37 UTC. [8 screenshots](pr-2587-feat-avatar-add-full-qualit
 
 <a href="pr-2587-feat-avatar-add-full-quality-polybit-wav/"><img src="pr-2587-feat-avatar-add-full-quality-polybit-wav/pp-fangle.jpg" alt="pp-fangle.jpg"></a>
 
+## [#2586 fix(hair): restore Wavy Fringe original sculpt and texture](https://github.com/dpologdvinity/daydaze/pull/2586)
+
+Merged 2027-01-02 15:37 UTC. [4 screenshots](pr-2586-fix-hair-restore-wavy-fringe-original-sc/README.md)
+
+<a href="pr-2586-fix-hair-restore-wavy-fringe-original-sc/"><img src="pr-2586-fix-hair-restore-wavy-fringe-original-sc/wf-f.jpg" alt="wf-f.jpg"></a>
+
 ## [#2367 feat(avatar): expand swim and lounge wardrobe and improve posed fits](https://github.com/dpologdvinity/daydaze/pull/2367)
 
 Merged 2027-01-02 15:36 UTC. [8 screenshots](pr-2367-feat-avatar-expand-swim-and-lounge-wardr/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-02 15:36 UTC. [8 screenshots](pr-2367-feat-avatar-expand-swim-and
 
 Merged 2027-01-02 15:35 UTC. [5 screenshots](pr-2534-fix-avatar-replace-generated-coils-with/README.md)
 
-<a href="pr-2534-fix-avatar-replace-generated-coils-with/"><img src="pr-2534-fix-avatar-replace-generated-coils-with/coils-dye.jpg" alt="coils-dye.jpg"></a>
+<a href="pr-2534-fix-avatar-replace-generated-coils-with/"><img src="pr-2534-fix-avatar-replace-generated-coils-with/coils-dye.jpg" width="320" alt="coils-dye.jpg"></a>
 
 ## [#2617 fix(avatar): fill distant eye sockets with lightweight skinned eyes](https://github.com/dpologdvinity/daydaze/pull/2617)
 

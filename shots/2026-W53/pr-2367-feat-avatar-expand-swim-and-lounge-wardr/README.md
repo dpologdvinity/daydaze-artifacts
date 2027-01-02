@@ -6,7 +6,7 @@ Merged 2027-01-02 15:36 UTC as `76ec34b`. [All weeks](../../../README.md)
 
 Issues: [#236](https://github.com/dpologdvinity/daydaze/issues/236)
 
-Previous: [#2534 fix(avatar): replace generated Coils with full-quality source hair](../../2026-W53/pr-2534-fix-avatar-replace-generated-coils-with/README.md) | Next: [#2587 feat(avatar): add full-quality Polybit waves and low ponytail](../../2026-W53/pr-2587-feat-avatar-add-full-quality-polybit-wav/README.md)
+Previous: [#2534 fix(avatar): replace generated Coils with full-quality source hair](../../2026-W53/pr-2534-fix-avatar-replace-generated-coils-with/README.md) | Next: [#2586 fix(hair): restore Wavy Fringe original sculpt and texture](../../2026-W53/pr-2586-fix-hair-restore-wavy-fringe-original-sc/README.md)
 
 ## What this PR did
 

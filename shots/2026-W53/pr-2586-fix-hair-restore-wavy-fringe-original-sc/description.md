@@ -1,0 +1,5 @@
+Refs [#1127](https://github.com/dpologdvinity/daydaze/issues/1127), [#1109](https://github.com/dpologdvinity/daydaze/issues/1109), [#1126](https://github.com/dpologdvinity/daydaze/issues/1126).
+
+Restore Miccall's Wavy fringe long on both bodies with its original full sculpt and exact original color texture. Use the source pack's shared Straight bangs head reference to preserve proportions and a whole-sculpt affine fit for forehead and rear clearance. This leaves every source triangle and its UVs intact and correctly transforms the authored normals. The original source color is selectable and the same texture can be dyed in-game.
+
+Each near model retains all **9,317 authored triangles** and the byte-identical 512 px diffuse PNG. No generated scalp layer is needed. The distant variants have 2,700 feminine and 2,701 masculine triangles. The chosen source-color closet tile and both-body hair anchors were regenerated. The CC-BY 4.0 source is archived on `original-assets` at 274d8375f2ba113647e217df901aa209cb7a2124.
