@@ -6,7 +6,7 @@ Merged 2027-01-02 00:27 UTC as `422d314`. [All weeks](../../../README.md)
 
 Issues: [#1143](https://github.com/dpologdvinity/daydaze/issues/1143)
 
-Previous: [#2320 fix(avatar): restore the final VP21 source hair fits](../../2026-W53/pr-2320-fix-avatar-restore-the-final-vp21-source/README.md)
+Previous: [#2320 fix(avatar): restore the final VP21 source hair fits](../../2026-W53/pr-2320-fix-avatar-restore-the-final-vp21-source/README.md) | Next: [#2324 feat(avatar): add source-textured Choppy Layers](../../2026-W53/pr-2324-feat-avatar-add-source-textured-choppy-l/README.md)
 
 ## What this PR did
 

@@ -2,6 +2,12 @@
 
 [All weeks](../../README.md)
 
+## [#2324 feat(avatar): add source-textured Choppy Layers](https://github.com/dpologdvinity/daydaze/pull/2324)
+
+Merged 2027-01-02 00:36 UTC. [4 screenshots](pr-2324-feat-avatar-add-source-textured-choppy-l/README.md)
+
+<a href="pr-2324-feat-avatar-add-source-textured-choppy-l/"><img src="pr-2324-feat-avatar-add-source-textured-choppy-l/cl-f-3q.jpg" alt="cl-f-3q.jpg"></a>
+
 ## [#2323 feat(avatar): add source-textured coily crop](https://github.com/dpologdvinity/daydaze/pull/2323)
 
 Merged 2027-01-02 00:27 UTC. [3 screenshots](pr-2323-feat-avatar-add-source-textured-coily-cr/README.md)
@@ -18,7 +24,7 @@ Merged 2027-01-01 08:52 UTC. [8 screenshots](pr-2320-fix-avatar-restore-the-fina
 
 Merged 2027-01-01 08:43 UTC. [2 screenshots](pr-2319-feat-avatar-add-tousled-flow-hairstyle/README.md)
 
-<a href="pr-2319-feat-avatar-add-tousled-flow-hairstyle/"><img src="pr-2319-feat-avatar-add-tousled-flow-hairstyle/tf-far.jpg" alt="tf-far.jpg"></a>
+<a href="pr-2319-feat-avatar-add-tousled-flow-hairstyle/"><img src="pr-2319-feat-avatar-add-tousled-flow-hairstyle/tf-far.jpg" width="320" alt="tf-far.jpg"></a>
 
 ## [#2311 fix(street): furniture stands on the surface and its contact pad hugs the same base](https://github.com/dpologdvinity/daydaze/pull/2311)
 
